@@ -1,0 +1,3040 @@
+{
+ "version": 1,
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T17:45:33Z",
+ "mode": "collector",
+ "sources": [
+  {
+   "id": "ign",
+   "ok": true,
+   "count": 20,
+   "error": null
+  },
+  {
+   "id": "deepmind",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "hf_blog",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "google_research",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "importai",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  }
+ ],
+ "items": [
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/rayman-legends-retold-review",
+   "title": "Rayman Legends Retold Review",
+   "published_at": "2026-12-02T12:05:00Z",
+   "excerpt": "A stunning remake that embellishes an already brilliant game.",
+   "content_text": "When Rayman Legends was released in 2013, I was enamoured. Its painted visuals, intense platforming, and adorable heroes made it easy to ditch my newly earned adult responsibilities in favour of collecting Lums and smacking cartoon creatures. Thirteen years later, Ubisoft has wonderfully reimagined this beloved 2.5D platformer with a fully 3D art style and a batch of new levels. While initially sceptical Retold might be little more than nostalgia bait, after spending 12 hours dashing through its refreshed realms, I’ve found it’s actually a beautifully designed joyride that carefully adapts and embellishes the original while reviving an iconic, often underappreciated protagonist in the process. Safe to say I’m ignoring my adult responsibilities once again. The story in Rayman Legends Retold largely mirrors the original: Realms across a mythical land called the Glade of Dreams have been corrupted, and their guardians controlled by a cohort of evil magicians called Dark Teensies. To restore balance, you (and up to three friends in optional co-op) must bounce through a cascade of vibrant worlds, chaining clever combinations of kicks, jumps, and dashes to solve puzzles, free trapped critters, and take down each area's big boss in grand battles. The added twist for Retold is that a shadowy force is also tainting the Glade alongside those pesky mages, corrupting a brand-new realm for Rayman and his buddies to fix. The DreamWorks-esque cutscenes keep the tone appropriately goofy while framing your jaunt across an eclectic mix of stages nicely. What we said about the original Rayman Legends (2013) Rayman Legends is a delightful platformer, and one of the best I’ve ever played. Thanks to clever level design that toys with genre conventions, it gets incredible mileage out of four basic moves. And with great local co-op and dozens of unlockables – including stages from Rayman Origins, special character skins, and mini-games – there’s a lot to do. The difficulty is so smoothly balanced that it can be played with with kids or adult friends and still have a great time. - Jose Otero, August 26, 2013 Score: 9.5 Legends' best feature was never really its story, but rather its gameplay. I was thrilled to see that, for Retold, both the level designs and the limbless hero's momentum-based movement have been maintained, even with the new look. Rayman is far more fluid and floaty than fellow mascot platformers like Mario or Sonic, embodying a unique movement style that takes practice to master. Almost like a rhythm game, controlling him requires the right cadence as you chain hops into kicks and accurately judge when to hold the jump button to engage his helicopter hair and hover across gaps. Balancing these moves can be frustrating at times, particularly during boss battles when misjudging a platform's distance or throwing a kick just out of range costs you dearly. Still, that difficulty is rewarding rather than unfair, and when you finally find your flow and nail a tricky sequence, victory is oh so sweet. Complicating the finger gymnastics further, you’ll occasionally get an assist from your froggy companion Murphy (formerly Murfy), who appears periodically to slice through ropes or spread oozing guacamole onto tortilla chips on your command. It’s just one extra button to consider, and Murphy only appears every few levels, and yet his help caught me off guard almost every time. Sometimes I’d tap too early, and he’d accidentally cut a Teensie loose in a ravine. Other times, I’d forget to keep pressing it and get walloped by an ogre who’s no longer distracted by his tickles. As with the main moveset, though, Murphy’s assists simply take some practice to get right – and when you inevitably do fly through a sequence unscathed, it’s hard not to feel like an Olympic gold medalist. Every single area in Rayman Legends Retold is a feast for the eyes. It helps that every single area in Rayman Legends Retold is a feast for the eyes, with greebles and detail hiding in every nook and cranny. Thanks to the added dimension, set pieces like burning buildings blaze convincingly, and cakes are adorned with appropriately goopy globs of frosting. Moreover, the camera angles frequently tilt and shift as you move, giving you the impression you’re really running through the space rather than bouncing on top of a picture of it. Retold’s designs are so convincing and dreamlike they hit that ideal remake sweet spot of feeling like my memory of the original rather than a strict modernization of what it actually looked like at the time. As you unlock more levels, you’ll quickly realise it’s not just classic platforming, as there’s solid variety to its challenges. There are infectious musical sequences where you speed-slide and punch to a beat, and nail-biting timed trials where a shadowy, violent version of Rayman chases you. There’s even an entirely separate minigame called Kung Foot EVO, best described as Super Smash Bros. meets soccer, where you and your friends fight tooth and nail across platforms to nab a ball and pelt it into the goal. Together, these diversions keep the roughly 10-hour campaign from feeling repetitive. A wholly new addition to Retold, however, is a set of intense dragon-riding levels. Instead of side-scrolling as Rayman, here you take the reins of a chubby, cookie-loving dragon on a rail-shooter course that feels surprisingly similar to riding an interactive roller coaster. As these levels start, the camera pulls you forward, leaving you to dodge flying forks and avoid whirring gears while simultaneously blasting obstacles away with fiery breath. Rather than collecting Teensies along the way, you start with a gaggle in tow, and every knockback bounces a few off your dragon. This twist is surprisingly effective, and I can’t describe the guilt I felt as I watched my first Teensy fly away with an echoey yelp… never again. These stages appear sparingly, but still deliver fast-paced bursts of Panzer Dragoon energy I really enjoyed. Unfortunately, not every detail of the remake is a total slam dunk. While I’m keen not to spoil the new storyline, I was disappointed to find it felt slightly disconnected and unfinished by the time I hit the credits, like a tacked-on addition rather than a meaningful enrichment of what was already here. It's a huge shame, not only because the additional realm connected to them is so intricately decorated and mechanically challenging, but also due to the large amount of screen time Retold spends waxing lyrical about Rayman, his friends, and his place within the universe without much payoff. Speaking of friends, while Retold is great in single-player, it’s even more amusing with someone else along for the ride. For example, when playing couch co-op, my partner and I quickly realised that both players can trigger Murphy’s movements when he appears to help out. Almost immediately, we started to play an accidental game of tug-of-war, triggering a platform shift right as the other was about to jump onto it and vice versa. As the levels grew in complexity, these kinds of run-ins only escalated into hilarious squabbles over silly mistakes. Thankfully, when you die, you form into a bubble, and the other player simply needs to smack it to bring you back. Still, I appreciate a multiplayer that leaves room for that kind of playful friendly fire.",
+   "title_en": "Rayman Legends Retold Review",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 8.3
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
+   "title": "The Man With the Bag Review",
+   "published_at": "2026-12-02T08:01:00Z",
+   "excerpt": "Review: Alan Ritchson is winning as the bad dad in need of rad dad redemption, and Arnold Schwarzenegger's Santa is an earnest swing-and-a-miss, but mostly The Man With the Bag is a bunch of funny people with comedic muzzles on.",
+   "content_text": "The Man with the Bag premieres December 2 on Prime Video. Arnold IS Santa! Outside of the plot, that's the selling point, or what's considered the selling point, for Prime Video's The Man With the Bag. A close second, gimmick wise, is the idea of two generations of muscle men colliding, as Reacher 's Alan Ritchson (who I saw astutely referred to online as \"ethically sourced Chris Pratt\") joins Arnold Schwarzenegger for this flick, which is a sadly undercooked holiday adventure. It's fun to see Ritchson color outside the lines of a gruff, stoic clobberer like Reacher, and Schwarzenegger gives us his darnedest remix on Elf's overly cheerful/naive/optimistic goofball, Buddy, but The Man With the Bag is comedically flat. Arnold's had successful comedies in the past, but it was despite himself. They were projects that knew how to use someone with his build and accent, and who's also not a natural comedic performer. The Man With the Bag mostly highlights how weak Arnold's comedy chops are. He's got charisma, and always has, but he was never a revelation like fellow swoll dudes John Cena or Dave Bautista when it comes to wit and timing. Ritchson is the \"reactor\" in The Man With the Bag, and he does that fairly well, though the whole script needed one or two more joke passes so that he wasn't saddled with generic NPC responses. Do streaming movies even get punch-ups? Does anyone care that much about improving the zingers of online \"content?\" Who knows? It's a shame because outside of Ritchson and Schwarzenegger, you have actual funny people in this – like Awkwafina, Kyle Mooney, Michael Cyril Creighton, Liza Koshy, and Jane Krakowski (as herself) – and they're given scraps to say. Even the ad libs land with a thud. There's a montage where Arnold's Santa has kids on his lap, all telling him what they want for Christmas, and not one moment of it is funny. And we've seen him have funny moments with kids in Kindergarten Cop, so we know it can work. The centerpiece here is Ritchson, who plays Vance, a well-meaning dad who's just out of prison and is somehow getting custody of his estranged young daughter, Emma (Berkeley James), for a week leading up to Christmas (best to not logic police this one). Having just beefed a big jewel heist, Vance, who also apparently wasn't reformed at all by four years in prison, desperately needs a new naughty gig in order to afford the holidays. Enter Arnold's Santa, who convinces Vance to help him retrieve his stolen magic bag of Christmas gifts. The Man With the Bag mostly highlights how weak Arnold's comedy chops are. The New York-set caper that ensues teaches Vance how to be a better man, bonds him with his daughter, and ticks off all the usual boxes one expects from a Christmas movie. But that's the bulk of the movie: checking off good cheer items on a list. Most holiday movies are designed to be harmless and benign and it's the reason why we haven't had an agreed-upon Christmas classic since, what? Elf? Which was over 20 years ago? It's hard to be genuinely clever and funny in a way that actually appeals to both kids and grown-ups, and it's even more challenging to slap a Christmas sheen on top of it. Elf was lightning in a bottle, truly. Most of the time, Christmas rotation movies are decided on by a generation growing up and and looking back on what they saw as kids, good or bad, with nostalgia goggles. Christmas Vacation was that way and we're currently seeing this happen with the Jim Carrey Grinch movie. And speaking of 2000's How the Grinch Stole Christmas, it helps if your Christmas movie has a bit of cool, subversive messaging. Like how all the Whos in Whoville were greedy, materialistic bullies. The Man With the Bag actually has a decent message outside of the expected, which is basically that the naughty list is bullshit. The film doesn't fully rail against the evils of prosperity theology, but it comes closer than you'd think. For that, I applaud it. That's right: YOU learn a lesson, Santa. Part of me feels bad for even reviewing The Man with the Bag because 80% (or more?) of streaming movies don't really require reviews, right? There are exceptions, sure, but the overall cost/entry point for people at home just popping on some streaming movie to watch is near zero. I know the hope here is that families gather around the hearth of TV's warming glow to watch this one, but that's just one slice of the pie chart of how these types of movies are consumed. As a movie that either has to hold a someone's actual attention for two hours or as a movie that can just be put on in the background at any point, it's sort of obliged to deliver nothing. Let's call it \"drab leisure.\"",
+   "title_en": "The Man With the Bag Review",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
+   "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
+   "published_at": "2026-12-02T08:00:00Z",
+   "excerpt": "GTA 6 players can't buy clear glasses from stores, so they're sharing the best random NPCs you can rob to get theirs.",
+   "content_text": "GTA 6 is full of so many customisation options that it's easy to lose yourself in them . Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees. However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat. But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs. For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently. The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses. sighs dreamily https://t.co/MyX7DoStoS — yz ☃️ (@whyyyzed) November 30, 2026 This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store. \"That poor fella is about to get decked endlessly for this tweet,\" said @AbeStopPlayin. \"Bouta put this guy in a coffin for his fit,\" added @OKiZEMEdoki . This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly. more jason with glasses #GTAVI https://t.co/jzlKmR1WRH — kaz (@1941crowley) November 30, 2026 For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands. hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN — lari (@bisuh0) November 23, 2026 It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened. @huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy — hody | حسن 🇵🇸 (@ih0dy) December 1, 2026 The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim. @sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye — スティーブン (@Steven_VP1) November 25, 2026 So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but right now, it looks like the devs are just focused on bug fixes . We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "title_en": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+   "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+   "published_at": "2026-12-01T23:37:15Z",
+   "excerpt": "New footage of Agent Spider in Invincible VS has revealed a horrific and hilarious parody of Gwen Stacy's death scene from the Spider-Man comics.",
+   "content_text": "New footage of Agent Spider in Invincible VS has revealed a horrific and hilarious parody of Gwen Stacy's death scene from the Spider-Man comics. Arguably one of the most famous moments in comic book history is the death of Gwen Stacy. During a fight between Spider-Man and the Green Goblin, Gwen Stacy gets thrown off of a bridge. Spider-Man shoots a web at Gwen in a desperate attempt to save her, but the abrupt stop ends up snapping her neck. The scene was also brutally and faithfully adapted in The Amazing Spider-Man 2, leading to an iconic full-circle moment for Andrew Garfield's Peter Parker in Spider-Man: No Way Home. Now, any time a Spidey love interest falls from a great height, fans immediately fear it is going to end terribly. Now, Invincible is parodying the death scene in its 3v3 tag fighting game, Invincible VS. On December 8, the game will add Agent Spider, Skybound's legally distinct version of Marvel's webhead, as a playable character. A trailer highlighting the character's moves and dialogue parodies a bunch of Spidey's iconic moments and lines, but the one that stands out the most is the death of Gwen Stacy. Near the end of the trailer, Agent Spider refers to the legendary \"With great power comes great responsibility\" line while laying the hurt down on Atom Eve. She eventually begins to plummet to her doom, causing Agent Spider to panic and shoot a line of web at her... snapping her spine. It's a clever finishing move for a fighting game and one that Marvel would never allow for in something like Marvel vs. Capcom or Marvel Tokon. Invincible's entire schtick is rooted in a world where superheroes die, get brutalized, and don't pull their punches. So naturally, it makes sense to utilize some of the most horrific moments from other major comics as inspiration for humor in Invincible VS.",
+   "title_en": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/slopaganda-is-oxfords-word-of-the-year",
+   "title": "'Slopaganda' Is Oxford's Word of the Year",
+   "published_at": "2026-12-01T22:36:59Z",
+   "excerpt": "As 2026 draws to a close, Oxford University has revealed its word of the year: Slopaganda.",
+   "content_text": "As 2026 draws to a close, Oxford University has revealed its word of the year: Slopaganda. As told by its official blog post on the subject, Oxford defines slopaganda as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media.” It’s a combination of the term slop, which, in this context, means “low-quality material produced by AI,” and propaganda, “information disseminated in a biased or misleading way in order to promote a particular cause or point of view, often a political agenda.” In an age of AI slop proliferating social media, advertisements, technology, and entertainment, it’s certainly a timely term to use — but it isn’t an entirely new one. Oxford explained that the word ‘slopaganda’ was first used in the 1920s to describe “something poorly made or lacking thoughtfulness and analysis.” The word 'slop' exists on its own as a term for soft, low-quality food, which is also used as the name for what farmers use to feed pigs (hence the phrase, ‘slopping the pigs’). CONFIRMED: 'Slopaganda' is the Oxford Word of the Year 2026. Referring to low-quality AI-generated propaganda spread online, the word has seen a 1,300% rise in usage over the past year. #OxfordWOTY https://t.co/GHEzA49327 — University of Oxford (@UniofOxford) December 1, 2026 With the rise of AI slop, slopaganda has taken on a new meaning. Oxford states that, “In its modern sense, slopaganda refers to propaganda amplified by AI, enabling content to be automated and distributed.” In a helpful graph, Oxford’s blog post also revealed that the word has risen in usage by 1,300% compared to last year, reflecting the proliferation of AI-generated content, political or otherwise, that has tumbled into people’s daily lives since January. Although slopaganda may have won word of the year, Oxford revealed three other words made it to the final round: doomerism, microdrama, and postliterate. As told by Merriam-Webster , a doomer “refers to a person who is extremely pessimistic, whether in general or regarding a particular issue” — doomerism is the definition of this particular mindset. Microdramas are short-form vertical video soap operas created for smartphones in the age of TikTok; postliterate means “relating to or occurring after the introduction of the electronic media.” Casper Grathwohl, the president of Oxford Languages, said that the word slopaganda “captures growing concerns about how AI is being deployed to create emotionally persuasive content, churned out at a speed and scale we’ve never seen before.\" “We are drowning in a sea of online content that feels increasingly desperate for our attention,” he said in a statement. “Much of it is now AI-generated, motivated not just by dollars for clicks, but also to sway our opinions through manipulating our feelings. Unlike traditional deepfakes and fake news meant to deceive with lies, slopaganda often depicts absurd images that elicit deep-rooted reactions meant to influence our underlying views. Think Canada geese with human hands toting machine guns marching on Lake Ontario.” While slopaganda is Oxford’s word of the year, other dictionaries have opted for other slang terms that have taken over social media over the last twelve months. In early November, the Collins Dictionary crowned the term ‘mogging’ as its word of the year, as well as added the word ‘ friendslop ’ to its dictionary. Speaking of AI slop, Valve recently canceled Steam Next Fest after players complained of an influx of AI-generated games that crowded out human-made titles from last year's event. Users say they simply want an AI label , and it's unclear if Valve will finally implement this long-awaited change. Image Credits: Zach M via Unsplash.com",
+   "title_en": "'Slopaganda' Is Oxford's Word of the Year",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+   "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
+   "published_at": "2026-12-01T22:27:30Z",
+   "excerpt": "All three BioShock games are coming to Xbox Game Pass later this month, and the timing may be more than coincidence.",
+   "content_text": "All three BioShock games are coming to Xbox Game Pass later this month, and the timing may be more than coincidence. Earlier today, Microsoft announced all of the games coming to Xbox Game Pass this month in a blog post. It's quite comprehensive, but for some reason, it left off three of the most notable titles: the remastered BioShock trilogy. Instead, players found out they were coming via the Game Pass page on the Xbox Store. Xbox fan account Klobrille noted that these would be added on December 10, but I was unable to find where that date came from. Nevertheless, the fact that this information was buried is a bit interesting, and if the December 10 date is true, it could hint at something even more significant. If these games become available on that day, it will overlap with The Game Awards. We've known since 2019 that a new BioShock game is in the works and that it has experienced a wide variety of internal setbacks , but the team behind the title has assured fans that it will see the light of day eventually . With nearly a decade of development time, assuming it was in progress well before we found out about it in 2019, it seems like an announcement can't be too far off. Maybe the arrival of the first three games on Game Pass will help catch people up to speed on the franchise following a big reveal at The Game Awards. We can only speculate, but the fact Microsoft isn't advertising these games yet does raise some eyebrows. Either way, it seems like we can expect some of the most respected FPS/immersive sims out there on Game Pass imminently. If you've never played them, they're masterful titles worthy of your time, especially as the holiday season leads to some folks having a bit more free time on their hands. IGN has given each game in the series a 9 or above, and they're some of the most critically acclaimed titles of all time even, beyond our own reviews.",
+   "title_en": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/bambu-p2s-3d-printer-deal-december-2026",
+   "title": "Save $100 Off the Bambu P2S Combo Multi-Color 3D Printer Ahead of the Holiday Season",
+   "published_at": "2026-12-01T22:10:00Z",
+   "excerpt": "The Bambu Lab printer I'd recommend to most people.",
+   "content_text": "Bambu Lab is a respected 3D printer brand and its P1S printer is one of its most popular and recommended models. For Cyber Week, Best Buy is offering the current generation Bambu P2S Combo 3D Printer, which includes the Automatic Material System for multi-color printing, for just $649.99 with free shipping after a $100 off instant discount. The P2S was releaced in October of 2025 and is the successor to the venerable P1S. Bambu P2S 3D Printer AMS Combo for $650 Bambu Lab is a well-respected brand and its P2S printer is what I'd recommend to most people. This is a mid-range model that offer several useful premium features at a reasonable cost. The Bambu P2S features a fully enclosed chamber, which is necessary to stabilize temperature and ambient conditions in order to produce more consistent results. The combo kit comes with the AMS 2 Pro multi-filament system with active cooling for both multi-color and multi-material printing. Here's a list of upgrades over its P1S predecessor: Larger colorized 5\" touchscreen display and more powerful processor 70% more extrusion force (higher flow-rate extrusion stability) Active flowrate compensation Active temperature regulation Higher resolution (1080p) camera with AI error detection Hardened steel nozzles with 30 second nozzle swaps Brighter LED illumination with better LiveView clarity Combo includes AMS 2 Pro multi-filament system with active cooling How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "Save $100 Off the Bambu P2S Combo Multi-Color 3D Printer Ahead of the Holiday Season",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/four-worlds-one-canvas-petit-planet-cartoon-saloon-story-of-seasons-and-terraria-paint-their-ideal-worlds",
+   "title": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
+   "published_at": "2026-12-01T22:00:00Z",
+   "excerpt": "",
+   "content_text": "True artists are uniquely capable of expressing similar concepts and themes in very different but equally beautiful ways. They pour their passion and creativity into the art they create, giving all of us a glimpse into their hearts and how they view the world. Four creative teams recently illustrated exactly that, as they exchanged original artwork that shows their vision of the ideal world. Called \"Somewhere Else,\" it includes the creative teams of video games Petit Planet, Story of Seasons, and Terraria, and animation studio Cartoon Saloon. The idea originated with CiCi, the producer of Petit Planet, a cozy life sim game that releases December 4 and is focused on offering players a peaceful and comforting place where they can relax and recharge after a long day. That's Petit Planet's concept of the ideal world, but they wanted to see what other creators envisioned. So CiCi invited the other three teams to take part, and each piece of art gives us a glimpse into what the members of each team value and provides context for their other creative endeavors. When Worlds Collide Cartoon Saloon is an Academy Award-nominated animation studio whose films had a profound impact on CiCi and played a large part in the development of the producer's fairytale-inspired art style, which is why they were invited to take part in this art exchange. The studio's contribution to the exchange, personally drawn by Cartoon Saloon director and co-founder Tomm Moore, combines the worlds seen in three of its films: The Secret of Kells, Song of the Sea, and Wolfwalkers. While each film has its own story, characters, lore, and artistic languages, the illustration explores what would happen if the boundaries between those worlds were removed. \"My ideal 'somewhere else' would be imagining what might happen if the universes of my three films collided and merged,\" Moore said. CiCi personally drew Petit Planet's response illustration, which focused on one of those films: The Secret of Kells. It was inspired by a specific poster that drew CiCi to the film and led to research into the Celtic traditions behind it, which became an important influence on the producer's taste in art. The composition of the piece is based on that original poster, but replaces its characters with Oumuamua and Archibo from Petit Planet. CiCi's concept casts Oumuamua as a messenger from a distant star, arriving in the world of Celtic art. It represents both an encounter between worlds and the personal journey of CiCi's art over time. Cartoon Saloon's work opened the door to that creativity years ago, and CiCi is honoring that inspiration with original creations and imbuing them with the spirit intended for the game. Ultimately, the theme is one of hope and togetherness, recognizing that different cultures and identities can enrich one another. When you're open to experiencing new things and welcoming people from different backgrounds, you can learn more about the world and be richer for it. A World of Kindness and Companionship Story of Seasons is a long-running farming sim series well known for its cozy worlds that depict stress-free pastoral life, and the Story of Seasons team's artwork contribution to the exchange reflects those same values. It depicts a calm, simple life where people form unbreakable bonds with animal companions and the nature that surrounds them. Its message is obvious: The ideal life isn't one that requires some extraordinary quest or grand achievement. You can find it by simply being in tune with your environment and appreciating what you have. Story of Seasons producer Hikaru Nakano shared his view of the ideal world: \"Story of Seasons is a game in which a young farmer arrives in an unfamiliar town, starts from scratch, grows into an independent farmer, and gradually becomes part of the local community, allowing players to experience another life of their own. In that sense, I believe that life itself is what Story of Seasons is all about. And the greatest joy of living as a farmer is being surrounded by farm animals such as cows, chickens, chicks, horses, and dogs, and experiencing the simple happiness of being in the company of these fluffy little friends.\" CiCi's response illustration shows a similar sentiment, depicting Glenn (a merchant from Petit Planet) visiting the Story of Seasons countryside and meeting its characters and animals. While they may be from different worlds, treating the beings around us with kindness allows companionship to build naturally. And treating your environment with respect and love leads to happiness for everyone, people and animals alike. \"Social interaction doesn't necessarily have to be between people,\" CiCi said. \"You can have that kind of experience with animals, too.\" The Beauty of Freedom Terraria is a sandbox action-adventure game from development studio Re-Logic that turns you loose to do what you want without a set goal in mind. You explore procedurally generated worlds, where you fight enemies, gather resources, and use them to craft gear and build settlements. It's all about the freedom to walk your own path and create what interests you, and that same spirit extends to their submission to the art exchange. The Re-Logic team's artwork combines a welcoming home with mysterious underground caves, hidden treasures to discover, and adventurous challenges. These reflect the different values of individual players. Some enjoy building a home, others value exploration and discovery, and others prefer the thrill of battle. So Re-Logic's view of the ideal world is one where all of these preferences can coexist, where each person has control over their own journey through life, or as the studio put it, \"A world where we can dig, fight, and build in our own way.\" In return, CiCi personally drew artwork that depicts a character from Petit Planet wearing Terraria's signature silver armor while exploring beneath a small planet. While Petit Planet itself doesn't have underground exploration like Terraria does, it still encourages freedom of expression by giving you several gameplay tools and letting you choose whichever resonates with you. That reflects the ultimate message of the exchange between Terraria and Petit Planet. The ideal world they imagine is one where you have freedom to choose what you do and how you live. Different Visions of a Shared Ideal While the four creative teams involved in this exchange showcased different visions for the ideal world, they all had things in common. Mainly, the key to an ideal world is freedom, openness to new people and experiences, and being kind to those around you. This is a reflection of what's possible in our own world, which is full of different kinds of people, cultures, and priorities. But these differences don't have to drive us apart, they can be the basis for meaningful relationships. Because kindness doesn't require a shared background, interests, or even a common language. That sentiment inspired the design philosophy of Petit Planet, which allows you to shape your planet and decorate your home how you choose. You'll live alongside adorable Neighbors with distinct personalities and stories who add to the joyful nature of your planet. \"It's small, so it doesn't make you feel overwhelmed. But at the same time, it's a planet of your very own,\" CiCi said. When you feel like exploring, you can travel across the vast Starsea and gather resources as you reach uncharted locations. Or you can meet up with fellow players in the Galactic Bazaar to trade, play, or simply enjoy each other's company. The focus of Petit Planet is allowing you to go your speed without the pressure of competing with other players or meeting specific expectations. After a stressful day, it's a great way to slow down and take a breather before returning to your everyday life. \"You really start treating others with the kindness of a child, and you find that other players are kind to you as well,\" CiCi said. \"I hope this world can give players a sense of kindness, beauty, relaxation, and something genuinely wonderful.\" This collaboration leaves us with one important message that we can all take home with us: The ideal world doesn't require that everyone shares the same dream. In fact, it welcomes people with different dreams and goals. It treats them with kindness, empathy, and acceptance. And in so doing, you form long-lasting bonds, find meaningful companionship, and create your own ideal world. Petit Planet, the cozy galactic life sim by HoYoverse, is set to officially launch on iOS, Android, and PC on Friday, December 4, 2026 (UTC+8), with a Nintendo Switch™ 2 version planned for release in 2027. Pre-download the game now and start designing your own planet when Petit Planet officially launches on December 4 (UTC+8)!",
+   "title_en": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
+   "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+   "published_at": "2026-12-01T21:50:20Z",
+   "excerpt": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians.",
+   "content_text": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians. Rockstar’s latest game is being praised as a technological marvel; its graphics are so lifelike that many players have a hard time telling the difference between screenshots from GTA 6 and photos taken from real life, not to mention the extreme depth of its map and its oodles of realistic NPCs. In fact, some experts in extremely specific fields say the team at Rockstar paid such close attention to detail that they even got the smallest, most easily-overlooked parts of the game’s environment correct. One of these experts is a content creator and tower technician who goes by the screenname ‘MrMcg92’ on YouTube, who went viral after his excited analysis of a random tower in the game took social media by storm. The technician praised Rockstar for earthing each of the tower’s legs — which, in layman’s terms, means providing cables of a low-resistance electrical current into the ground to give stronger currents an easy outlet into the earth. This is helpful when lightning strikes the tower or a fault occurs in the line, as it helps protect the rest of the equipment and reduces harmful voltages around the base of the tower. Everything from the lug nuts to the clamps and the light at the top of the tower were accurate to real life, leaving the YouTuber stunned. Rockstar could have simply made its best possible approximation to a general tower and called it a day; the sheer amount of things they got right with a tiny thing like this goes to show how closely they paid attention to their real-world resources. “This looks impeccable,” the technician said. “The detail is insane. These boys are cooking — they’ve even got the fiber optic sign on it. This looks great.” I've now seen both a Tower Technician and a Doctor of Geology demonstrate how GTA VI was made with a level of care and attention to detail that most of us can't even begin to comprehend. https://t.co/LkYA6N4f99 — Del (@TheCartelDel) December 1, 2026 A geologist has also praised the game for its realistic rock formations; Luisa the Scottish Geologist did a deep dive on GTA 6’s landscapes in Mount Kalaga, North Kelly County, and Manifest Canyon, praising their layers of Limestone and Sandstone deposits, which reflect the actual bedrock of Florida. “The detail in the geology here is absolutely amazing,” she said. Other experts, however, were left confused by some of Rockstar’s inconsistencies where other fields are concerned. For instance, a plumber went viral after critiquing a confusing water heater in the game, and you’ve probably heard people bellyaching on social media over Jason’s cringe-worthy home improvement skills. (As someone with extensive experience in renovating homes, I’m astounded that Jason not only failed to mix the paint, but that he didn’t put up any masking tape to protect the outlets in his bedroom — and don’t get me started on those shingles!) That being said, Jason isn’t an expert in these things, so in a way, it actually is accurate to someone who doesn’t really know what they’re doing. Regardless, it's clear that Rockstar put tons of time and effort into getting as much of the game's environment as accurate to real life as they could, which accounts for its lengthy development. It was time and effort well spent, as the game has officially become the single largest entertainment launch in history, raking in over $3.79 billion in its first day , alone. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "title_en": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+   "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+   "published_at": "2026-12-01T21:30:00Z",
+   "excerpt": "Catch up on the complete first season of Avatar: Seven Havens.",
+   "content_text": "Paramount's Black Friday and Cyber Monday deal might be over, but there's a better deal available for people who intend to stay with the streaming service for the long haul. For a limited time, you can save 50% off a 12-month Paramount+ Premium subscription , now just $69.99, when you apply coupon code \" 712ZCSHH80Q \" during checkout. You're essentially paying just $5.83 per month. The Premium tier, which normally costs $13.99 per month, is ad-free and includes Showtime. Note that with Paramount+ codes, your mileage may vary (meaning it may not work for everyone). Check out what's coming to Paramount+ in December . 1 Year of Paramount+ Premium with Showtime for $69.99 This is a great opportunity to catch up on season one of Avatar: Seven Havens Avatar: Seven Havens recently finished airing all thirteen episodes of its first Book 1 season, with its finale Chapter 13: The Root Chakra\" released on October 30. IGN's Alex Zalben gave Avatar: Seven Havens a glowing review , although I'd suggest taking his word forit and watching the show first to avoid any spoilers. It streams exclusively on Paramount+. In fact, some of the IGN staff signed up just to watch this TV series alone. Paramount's 2026 fall lineup includes new seasons of Tulsa King and Dexter: Resurrection, as well as the second half of the final season of All the Queen's Men. For UFC fans, there will be two numbered events for the month of October: UFC 332: Silva vs. Wang on October 3 and UFC 333: Volkanovski vs. Evloev on October 24. Paramount+ is one of the better populated streaming services available, especially if you're on the ad-free plan. Several high-profile movies are currently streaming exclusively on Paramount+, including The Running Man , The Naked Gun , and Primate . Its extensive library of media has been bolstered with the addition of Showtime, making it a great service for those who enjoy movies, original shows, live sports, and news. Popular TV shows include Dexter: Resurrection , Marshals (a recent spinoff of Yellowstone), Landman, Star Trek: Strange New Worlds, Tulsa King, Halo, and Yellowjackets. If you're a UFC fan, then signing up for Paramount+ is a no-brainer. Dubbed \"the home of UFC\", your Paramount+ subscription gives you access to all UFC numbered events and Fight Nights on demand, from prelims to main cards. If you watch American football, then you'll be stoked to hear that the regular season starts up on September 9. Paramount doesn't stream very many pre-season games, but that should change during the regular season as more NFL games start airing on your local CBS network. The two free months won't get you through an entire football season, but hopefully there's another streaming deal floating around by then. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/lego-walmart-cash-deal-december-2026",
+   "title": "Select LEGO Sets Now Come With Up to $27 in Free Walmart Cash",
+   "published_at": "2026-12-01T21:14:56Z",
+   "excerpt": "",
+   "content_text": "Traditionally, the deals end when Cyber Monday is over. This year, however, several new and noteworthy sales and promotions have just gone live. One is a “Buy 2, Get 1 Free” sale on select video games at Amazon and Best Buy. Another is this LEGO promotion that gets you free Walmart Cash when you buy select sets . In some cases, the LEGO sets are already on sale, so the free Walmart money is basically icing on the cake. Let’s take a look. Free Walmart Cash with Select Sets To get the free Walmart Cash with your purchase, you’ll need to make sure you check the box on the listing page. You’ll see an “Add $__ reward” box above the “Add to cart” button. Many of the sets eligible for the promotion are pretty great. There’s the LEGO Fortnite Tomatohead , which normally costs $17.99 but is on sale for $9.99. It comes with $4.50 Walmart Cash. If you can spend that credit easily, you’re effectively getting the set for $5.50 once the dust settles – which is practically unheard-of when it comes to LEGO sets. The only LEGO item I can think of that costs less is an individual minifigure, which typically comes in a blind box and costs $4.99 . Also included in the promotion are a number of Smart Play sets, of both the Pokémon and Star Wars themes. A handful of LEGO One Piece sets are there, as are some LEGO Harry Potter sets and even some Bluey BrickHeadz. If you’re wondering what, exactly, Walmart Cash is, it’s basically just Walmart credit that gets automatically added to your account after checkout. It doesn’t expire, and it can be used both online and in-store. Here’s the Walmart Cash FAQ for anyone who likes to read the fine print. For more, check out the awesome, just-announced LEGO Dune Sandworm set . And take a look at our running list of every upcoming LEGO set announced so far.",
+   "title_en": "Select LEGO Sets Now Come With Up to $27 in Free Walmart Cash",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/sonos-era-100-smart-speaker-deal-december-2026",
+   "title": "Save 40% Off the Popular Sonos Era 100 Smart Speaker Through the Sonos' Official Recertified Store",
+   "published_at": "2026-12-01T20:50:00Z",
+   "excerpt": "The speaker is in pristine condition with the exact same warranty as buying new.",
+   "content_text": "It takes more than a single speaker to reproduce an entire soundstage. That's where Sonos' Era 100 smart speaker comes in. This versatile bookshelf speaker works seamlessly with other Sonos speakers (including itself) to fill out any audio gaps in your room. It's normally listed at $219 brand new, but you can pick it up in Sonos' recertified section for just $134 with free shipping. That's a pretty massive 40% off in savingsand $40 cheaper than the best price during Black Friday. If you're on the fence solely because this is a refurb item, don't be. Sonos recertified products go through rigorous testing; they come with all accessories, manuals, and documentation and are reshipped in \"pristine\" packaging. Most importantly, Sonos includes the same 1-year warranty as buying new . Save 40% Off the Sonos Era 100 Smart Speaker The Era 100 is Sonos' most popular and most versatile speaker. Despite its compact size, the Era 100 houses two tweeters, a mid-woofer, and three class-D digital amplifiers to produce precise, distortion-free audio even at high volumes. The omnidirectional design allows it to project sound in all directions, which also makes positioning it much easier. The Era 100 also has a built-in microphone for smart functionality. At this price, it's cheaper getting this than the recently released Era 100 SL which takes out the mic. Because of its flexibility, the Era 100 can be used solo, as a multi-channel system with other Era speakers, or as satellites for a soundbar like an Arc or Arc Ultra . How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time..",
+   "title_en": "Save 40% Off the Popular Sonos Era 100 Smart Speaker Through the Sonos' Official Recertified Store",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/rappers-who-play-gta-6s-real-dimez-throw-party-dedicated-to-their-characters",
+   "title": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
+   "published_at": "2026-12-01T20:36:51Z",
+   "excerpt": "The voice actors and real-life rappers behind GTA 6’s rap duo Real Dimez threw a party at a club in honor of their characters.",
+   "content_text": "The voice actors and real-life rappers behind GTA 6’s rap duo Real Dimez threw a party at a club in honor of their characters. If you’ve been playing GTA 6 , you’re likely familiar with the Real Dimez. This musical duo makes their appearance in Chapter 3, where Jason and Lucia get roped into a few missions involving them and their feud with fellow music artist DWNPLY. The Real Dimez are made up of fictional characters Bae-Luxe and Roxy Rashad, but their voice actors are real rappers from Miami: Hood Brat and Krissy Celess. These two artists have been excitedly sharing the news of their involvement in Rockstar’s latest game on social media, and Krissy Celess has even been streaming herself playing it on her Kick channel. &amp; we had a time — bomb ass (@KrissyCeless1) December 1, 2026 In fact, Krissy even live streamed a party themed after the Real Dimez, which was held at the Dream Restaurant and Hookah Lounge in Hollywood, Florida, complete with signs featuring artwork of her and Hood Brat’s GTA 6 characters. Hood Brat also streamed the party on her own Kick channel, which looks just like a scene from the game — especially given that the DJs played music from the Real Dimez that the rap duo made specifically for the game. Hood Brat even teased potential appearances at conventions like Comic Con, and Krissy Celess showed up on stream with popular broadcaster DDG during his playthrough of the game (during which she accidentally leaked the appearance of another rapper in the game, much to his chagrin ). Warning: Spoilers for GTA 6 ahead! Players are first introduced to the Real Dimez in Chapter 3, where Jason's friend and label owner, Dre'Quan, asks him to help the group choose a hook for their new song. Depending on which hook you choose, that version of the song will continue to show up throughout the rest of the game in clubs and radio stations. Hood Brat and Krissy Celess are just one of several real-life artists who play a role in GTA 6. Rapper Sexyy Red also shows up in a mission where she plays herself; Denzel Curry plays DWNPLAY, the rival of the Real Dimez. Kodak Black is another big name who plays a character in the game, who even hosts a secret, unlockable radio station. Including Kodak Black, a slew of other high-profile music artists serve as hosts for the various radio stations players can listen to as they make their way through Leonida: Bad Bunny, JT, Burna Boy, Trick Daddy, Trina, and Lana Del Rey are just a few of the celebrities who lent their voice to these stations. You can read the game's full credits here , but be warned: they might include spoilers for the game. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "title_en": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/police-department-reports-drop-in-crime-related-calls-following-gta-6-release",
+   "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+   "published_at": "2026-12-01T20:29:27Z",
+   "excerpt": "A local police department says emergency calls dropped noticeably after the GTA 6 launch, joking that residents are too busy playing Rockstar's new release.",
+   "content_text": "After decades of video games being blamed for real-world crime, one police department is entertaining the possibility that the release of Grand Theft Auto 6 might actually be having the opposite effect. The Greensboro Police Department in North Carolina has shared some interesting statistics on its official X account, revealing a drop in calls for service across several categories in the week following the release of Rockstar's latest game. Calls relating to auto theft were down 33%, robbery was down 50%, vehicle burglary was down 6%, vandalism was down 25%, and fights were down 50%. Apparently, it's much more convenient to steal a car from the comfort of your own sofa. For the record, we cannot confirm if GTA 6 𝙒𝘼𝙎 the cause, but it's awfully suspicious. 🤔 In a few key metrics, our calls for service dropped after GTA 6 was released last week...which is good. Thank you for taking the time to help Lucia get her chores done and get Jason's house in Key Lento fixed up. — Greensboro Police Department (@GSO_Police) December 1, 2026 \"For the record, we cannot confirm if GTA 6 WAS the cause, but it's awfully suspicious,\" the department wrote. \"Thank you for taking the time to help Lucia get her chores done and get Jason's house in Key Lento fixed up.\" It would appear there are a few GTA fans among Greensboro's finest, too. The department has been regularly referencing the game on social media since its release, including chastising someone for running a red light while officers were trying to watch a GTA 6 walkthrough. In another post, the department asked anyone who had taken their newfound knowledge of the narcotics trade into the real world to come in and share their business plan. Of course, a week's worth of data from one city is hardly enough to establish a link between the release of GTA 6 and a reduction in criminal activity, however entertaining the theory might be. That being said, a Virginia man claimed to be one of the game's dual protagonists, Jason Duval, when he was caught in the middle of a crime spree on Thanksgiving morning, having carjacked a Lyft driver's vehicle and robbed two homes before getting cuffed by local authorities. Still, given how much time I've spent sneaking into the back of liquor stores for a grand jackpot of $93, selling Randy mangled super cars and getting anime tattoos, I can certainly see how someone might struggle to find the time to commit any actual crimes. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "title_en": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.2
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/doja-cat-stars-in-new-ps5-ad-packed-with-playstation-easter-eggs",
+   "title": "Doja Cat Stars in New PS5 Ad Packed With PlayStation Easter Eggs",
+   "published_at": "2026-12-01T20:19:06Z",
+   "excerpt": "Sony teams up with Doja Cat for a new PS5 commercial featuring PlayStation Easter eggs, current hits, and a look at upcoming 2027 releases.",
+   "content_text": "Sony has recruited another superstar for its PlayStation 5 marketing efforts, with American rapper Doja Cat starring in a new commercial packed with nods to some of the console's biggest games. Set to the unmistakable theme tune from Knight Rider, the flashy new trailer features references to everything from Ghost of Yotei to Helldivers 2, and there's plenty for eagle-eyed PlayStation fans to pick apart. Doja Cat isn't the first global music star Sony has recruited this year. Blackpink's Lisa became a global ambassador for PlayStation in 2026 , with the partnership extending to an exclusive merchandise collection and a limited-edition DualSense controller. The latter even made an appearance in the music video for her October single Tarantino. The two artists are already well acquainted, having collaborated with British singer Raye on the 2025 single Born Again. While celebrity endorsements are hardly new territory for PlayStation, Doja Cat has some fairly substantial gaming credentials of her own. In an interview with Elle , the rapper revealed that she spends some of her downtime playing Fortnite Blitz Royale and livestreaming on Twitch under the frankly excellent username Dojacattington. She even has her own Fortnite skin, Mother of Thorns. Fortnite isn't her only virtual outing, either. Back in 2022, Doja Cat collaborated with developer Eek! Games to appear in its decidedly NSFW adventure game House Party. The rapper voiced her digital counterpart, contributed to the storyline, and brought some of her music, including Kiss Me More, to the game. \"It was exciting to see the behind-the-scenes process - seeing all the steps it took to bring my character to life and reviewing all the story concepts and visuals when they came in,\" she told Revolt at the time. She also recently shared her disappointment about not making it onto the playlist for GTA 6, writing “Eat my dick all yall, I love your stupid f**kin’ bitch-ass game.” Now, she's got her lick back... but there's still hope that she can join the game's cast in a future expansion.",
+   "title_en": "Doja Cat Stars in New PS5 Ad Packed With PlayStation Easter Eggs",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.2
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/kirby-and-the-world-beyond-is-up-for-preorder-and-physical-copies-are-game-key-cards",
+   "title": "Kirby and the World Beyond Is Up for Preorder – but Physical Copies Are Game-Key Cards",
+   "published_at": "2026-12-01T20:15:11Z",
+   "excerpt": "",
+   "content_text": "Kirby and the World Beyond is set to release exclusively for Nintendo Switch 2 on March 4, 2027 . It’s the pink puffball's first open-world 3D adventure, and preorders are now live ( see it at Amazon ) . Notably, physical copies are Game-Key Cards rather than cartridges containing the game itself (more about that below). And if you're looking to add more color to your Switch 2 setup, pink Kirby Edition Joy-Con 2 ( see at Nintendo ) are also out the same day. Let’s dive in. Kirby and the World Beyond Physical Copy (Game-Key Card) - $79.99 Get it at Amazon Get it at Nintendo Store Digital Copy - $69.99 Get it at Nintendo Store - $69.99 As Nintendo has been doing for a while now, physical copies of Kirby and the World Beyond cost $10 more than digital copies. I'll add more retailers above as the listings go live. Joy-Con 2 Kirby Edition Get at Nintendo Store - $109.99 These Kirby Edition Joy-Con 2 controllers are out the same day. They’re pink and covered in subtle stars, with a little Kirby on the bottom of the left half. They’re not cheap, though, at $110 for a pair – that's $10 more than usual. A Game-Key Card? Really? Yes, really. The 'physical' version of Kirby and the World Beyond is a Game-Key Card. That means that while you need the cartridge to play, it doesn't actually contain the game; you'll still have to download it the first time you insert the card. Between this and Pokémon Pokopia , which also came on a Game-Key Card, Nintendo is starting to dabble in releasing first-party games on Game-Key Cards. Other than those, its physical carts have always, you know, contained the game. I’m not sure why this one doesn't, seeing as Kirby and the World Beyond is only listed at 9.7GB. Releasing larger-file-size games on GKCs makes sense, since more storage makes cartridges more expensive. I always assumed that's why many third-party physical releases come out as Game-Key Cards. But at 9.7GB, this isn’t a big game at all. For comparison, Kirby Air Riders, whose cart includes the full game, is 21.9GB. Despite that this is a Game-Key Card, Nintendo is still charging $10 more for physical copies . What Is Kirby and the World Beyond? In Kirby and the World Beyond, Kirby discovers a giant wall surrounding Dream Land. So he teams up with “the mysterious” Thelecia to figure out what’s going on beyond the wall. It turns out, some villainous characters are destroying Dream Land beyond the wall, so it's up to you to stop them. This is a Kirby game, so of course you can use Kirby’s vacuum breath to suck up enemies and absorb their powers. This time around, Nintendo says, you can also “transform certain Copy Abilities with Star Energy to give them even greater power.” The examples Nintendo has shown so far include the Ultra Sword Star Form, which gives you an enormous sword that lets you destroy the walls dividing Dream Land and slash through giant trees. Then there’s Titan Star Form, which has you become a giant boulder that can crush obstacles and enemies alike. More Preorder Guides",
+   "title_en": "Kirby and the World Beyond Is Up for Preorder – but Physical Copies Are Game-Key Cards",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/the-playstation-5-pro-console-is-going-in-and-out-of-stock-at-amazon",
+   "title": "The PlayStation 5 Pro Console Is Going In and Out of Stock at Amazon",
+   "published_at": "2026-12-01T20:05:00Z",
+   "excerpt": "You'll need a combination of perseverance and luck to score one.",
+   "content_text": "The PlayStation 5 Pro will certainly not be discounted on Black Friday. In fact, you'd be lucky just to find one for retail price. Fortunately, Amazon appears to be restocking PlayStation 5 Pro consoles on a very sporadic basis. You can't just buy the console alone, you'll need to select a bundle. The least expensive bundle is the PS5 Pro with charging station for $928.99 with free shipping. Don't be surprised if you click on the link and the console is out of stock again. Keep checking back and your perserverance (and luck) might eventually pay off. PlayStation 5 Pro Going In and Out of Stock at Amazon The PlayStation 5 Pro console was released on November of 2024. This is a more powerful version of the standard PS5 console. Normally you would have to choose between \"Quality mode\" with true 4K graphics and a lower 30fps max framerate or a \"Performance mode\" with upscaled 1440p (or lower) graphics with up to 60fps max framerate. However, thanks to the power of the new PS5 Pro console, you can get native 4K resolution and up to 60fps max framerate in many if not most games. It doesn't include a disc drive as standard. You'd need to buy an add-on disc drive unit for $79. Grand Theft Auto 6 score a 10/10 at IGN After thirteen years of waiting, GTA 6 is finally out. IGN's Luke Reilly gave it a well-deserved 10/10 \"Masterpiece\" rating . I'm pretty convinced that no other game will be played on PlayStation or Xbox consoles in the days following. According to Jackie's GTA 6 performance analysis , the PS5 Pro is currently the best way to play the game. Just note that you're still locked at 30fps, but you'll benefit from the additional horsepower along with ray tracing and VRR tech. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "The PlayStation 5 Pro Console Is Going In and Out of Stock at Amazon",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/avengers-doomsday-will-give-steve-rogers-a-massive-power-up-courtesy-of-thors-odinforce-ability",
+   "title": "Avengers: Doomsday Will Give Steve Rogers a Massive Power Up Courtesy of Thor's Odinforce Ability",
+   "published_at": "2026-12-01T20:00:46Z",
+   "excerpt": "New Avengers: Doomsday footage shows Steve Rogers utilizing Thor's powerful Odinforce against Doctor Doom, which has sent fans into a frenzy.",
+   "content_text": "New Avengers: Doomsday footage shows Steve Rogers utilizing Thor's powerful Odinforce against Doctor Doom, which has sent fans into a frenzy. We're officially in the month of Avengers: Doomsday and Marvel has managed to keep a tight lid on a lot of the secrets of the film. Collectively, we've seen a lot of the same sequences across all of the marketing, which seems to be the studio's way of giving fans something to chew on without having to reveal too much. There are reportedly entire major characters who are in the movie that have yet to be properly revealed, showing just how much effort Marvel has gone to for the sake of surprising the audience. With that said, we can obviously expect a big battle between Doom and the heroes, one of which appears to take place in some kind of throne room. In a new clip from the film, Thor powers up Steve Rogers using his Odinforce ability, allowing Rogers to become extremely powerful against Doom. This is obviously building upon the fact that Rogers was deemed worthy enough to wield Mjolnir at the end of Avengers: Endgame, and Doomsday will lean heavily on this to give him the best fighting chance against Doctor Doom. STEVE ROGERS IS LITERALLY A GOD NOW! Thor transferring the Odin Force to Mjolnir and Steve Rogers wielding the Odin Force is absolutely insane. Captain America is about to become a literal god. https://t.co/IaNvGCbImO — Marvel Mania (@Sksj002) December 1, 2026 Odinforce goes well beyond Thor's typical lightning strikes, and instead gives him cosmic powers that can revive the dead, change reality as we know it, and of course, be used to channel crippling attacks. Such intense power also means that it can be quite draining for whoever utilizes it, so it'll be interesting to see how it works in Doomsday. The power was first properly teased for the film last month in a poster , but this is the first time we're seeing it used across multiple characters. Of course, regardless of whatever happens in Doomsday, this isn't the end of this story. Avengers: Secret Wars will continue this story and seems to suggest that Doctor Doom may win, à la Thanos at the end of Infinity War. Presumably there will be some kind of twist to ensure it doesn't feel like an exact copy of the Infinity War/Endgame playbook, but we'll just have to wait and see. Currently, that movie is slated to release in December 2027, but there's speculation it could be delayed since production isn't expected to begin until early next year.",
+   "title_en": "Avengers: Doomsday Will Give Steve Rogers a Massive Power Up Courtesy of Thor's Odinforce Ability",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/sonos-arc-ultra-soundbar-deal-december-2026",
+   "title": "Save $350 Off the Sonos Arc Ultra Soundbar During the Sonos Recertified Sale",
+   "published_at": "2026-12-01T19:40:00Z",
+   "excerpt": "The speaker is in pristine condition with the exact same warranty as buying new.",
+   "content_text": "Sonos' flagship Arc Ultra soundbar is currently on sale for less than what I saw during Black Friday or Cyber Monday. For a very limited time, the Sonos store is offering a certified refurbished Arc Ultra for just $749. That's $350 off retail price and, in fact, the lowest price I've ever seen for this soundbar. If you're on the fence solely because this is a refurb item, don't be. Sonos recertified products go through rigorous testing; they come with all accessories, manuals, and documentation and are reshipped in \"pristine\" packaging. Most importantly, Sonos includes the same 1-year warranty as buying new . Save $350 Off the Refurbished Sonos Arc Ultra Soundbar Same 1-year warranty as buying brand new Given the number of upgrades, the Sonos Arc Ultra should be considered more as a new class of flagship soundbar than a mere update of the original Arc. At first glance, both look similar, with the same 46\" long profile, but the internals are totally different. Whereas the Arc featured a 5.0.2ch setup with eleven speakers and no sub, the Arc Ultra boasts an expanded 9.4.1ch setup with fourteen speakers including a four-motor, dual-membrane Sound Motion woofer for better bass response and low end. This is a pretty significant upgrade alone if you don't plan on adding a discrete subwoofer. The Arc Ultra also supports Dolby Atmos thanks to two dedicated up-firing tweeters for spatial audio and new AI enhancement technology to isolate and boost the clarity of dialogue and voices. It has a built-in microphone so that it can be controlled using voice commands using your favorite smart assistant. Check out our own Sonos Arc Ultra review . The Sonos Sub (Gen 4) subwoofer is also on sale for $619 The audio savvy knows that a single speaker isn't enough to reproduce an entire soundstage. If you could pick only one other speaker, then a subwoofer would make the most meaningful impact. The Sonos Sub 4 has hit a new price low during the recertified sale. It's currently priced at $619, a savings of 31%. The Sub 4 features dual inward-facing 5\"x8\" woofers and a traditional ported design that allows for a louder and deeper low-end. It also has much more power than the Sub Mini and can reverberate the walls of any size room in your house. Save $800 Off the Sonos Ultimate Immersive Set with Arc Ultra If you prefer brand new (non refurb) items,this pre-matched Black Friday bundle is still available. It includes: Sonos Arc Ultra soundbar ($1,099) Sub (Gen 4) subwoofer (normally $899) 2 x Era 300 speakers (normally $998 for both) The total Black Friday price comes to $2,199 with free delivery. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "Save $350 Off the Sonos Arc Ultra Soundbar During the Sonos Recertified Sale",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/two-new-dire-wolf-puppies-are-born-as-biotech-company-colossal-continues-its-efforts-to-resurrect-extinct-species",
+   "title": "Two New Dire Wolf Puppies Are Born as Biotech Company Colossal Continues Its Efforts to Resurrect Extinct Species",
+   "published_at": "2026-12-01T19:21:38Z",
+   "excerpt": "Colossal has ‘resurrected’ two more dire wolf puppies in its ongoing efforts to bring the species back from extinction.",
+   "content_text": "Colossal Biosciences has ‘resurrected’ two more dire wolf puppies in its ongoing efforts to bring the species back from extinction. Baer and Ghost are the newest dire wolf puppies to join Colossal’s growing ranks of formerly-extinct animals. Baer, born on September 18, 2026, and Ghost, born October 30, 2026, join their older ‘siblings’ Romulus, Remus, and Khaleesi, who were born in early 2025. Dire wolves, much like their famous counterparts in Game of Thrones , were large canines that roamed the Americas approximately 125,000 – 10,000 years ago, during the Late Pleistocene and Early Holocene epochs. While Game of Thrones portrays the animals as especially massive, fossil evidence suggests that they weren’t that much bigger than modern gray wolves, though their skulls were sufficiently larger. You can take a look at what dire wolves most likely looked like on Colossal’s social media pages, which show photos and videos of the first dire wolf trio they brought back from extinction last year. To preface, these aren’t one-for-one copies of the original dire wolf; rather, they are a Frankenstein’d approximation of the species taken from the DNA of a 13,000-year-old tooth and a 72,000-year-old skull of actual dire wolf pups, combined with modified DNA from modern gray wolves. Scientists at Colossal edited the gray wolf genes to reflect characteristics of the extinct dire wolf — their large bodies, wide heads, and strong jaws capable of crushing bone. While Romulus, Remus, and Khaleesi’s births and puppyhood were kept under strict secrecy, Colossal is bringing the general public along for the ride this go ‘round. They’ll be sharing all sorts of information in the form of social media posts, videos, and more, documenting these newest pups' lives from birth. To a dire wolf, anything that fits in its mouth is technically a treat. We are very careful with our fingers. (1/3) https://t.co/7DkwTZFijs — Colossal Biosciences® (@colossal) November 26, 2026 According to a report from Complex , these newest puppies were created using DNA from a different, unrelated gray wolf donor — meaning that they aren’t from the same strain that created their older counterparts. Either way, they’re all super cute (and I must admit that the first trio of Colossal’s dire wolves look adorably goofy). This is just one of Colossal’s many efforts in restoring the earth’s extinct animal species. Perhaps their most infamous goal is bringing back the Wooly Mammoth, which you can read all about on the biotech company’s official website . Colossal envisions a future for this type of science that begins with protecting existing species and reviving extinct ones, ending with the ‘commercialization’ of the technology analogous to NASA’s Apollo mission. Their exact words are: “Much like the Apollo mission led to modern day mobile phones, our de-extinction discoveries will lead to a commercial evolution.” For now, Romulus, Remus, Khaleesi, Baer, and Ghost (named after Jon Snow’s pet dire wolf in Game of Thrones) are the latest living examples of an ancient species resurrected in the modern age. And while it’s certainly cool, we can’t help but think of Jeff Goldblum’s famous quote from Jurassic Park : \"Your scientists were so preoccupied with whether or not they could, they didn't stop to think if they should.\" Image Credits: Colossal Biosciences",
+   "title_en": "Two New Dire Wolf Puppies Are Born as Biotech Company Colossal Continues Its Efforts to Resurrect Extinct Species",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "published_at": "2026-12-01T17:01:46Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "published_at": "2026-12-01T16:58:29Z",
+   "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "content_text": "",
+   "title_en": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.9
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "published_at": "2026-11-24T13:07:53Z",
+   "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "content_text": "",
+   "title_en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "published_at": "2026-11-23T16:59:40Z",
+   "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "content_text": "",
+   "title_en": "Finding faster quantum algorithms with agents and formal verification",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "title": "Introducing Gemini 4 Neon",
+   "published_at": "2026-11-18T21:35:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Neon",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "published_at": "2026-11-18T21:35:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "title": "Genie 4 is now available",
+   "published_at": "2026-11-18T18:13:42Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Genie 4 is now available",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "title": "Introducing Gemini 4 Hydrogen",
+   "published_at": "2026-11-12T18:00:50Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Hydrogen",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "published_at": "2026-11-11T15:00:15Z",
+   "excerpt": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+   "content_text": "",
+   "title_en": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "title": "Gemini 4 Carbon is now available",
+   "published_at": "2026-11-10T16:03:47Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Carbon is now available",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "published_at": "2026-11-10T12:02:28Z",
+   "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+   "content_text": "",
+   "title_en": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "title": "Opening the datasets behind our AI weather models",
+   "published_at": "2026-11-10T11:13:04Z",
+   "excerpt": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+   "content_text": "",
+   "title_en": "Opening the datasets behind our AI weather models",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "published_at": "2026-11-09T19:51:47Z",
+   "excerpt": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+   "content_text": "",
+   "title_en": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "published_at": "2026-11-05T17:05:16Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "title": "Agentic cheminformatics with Google Antigravity",
+   "published_at": "2026-11-03T17:01:49Z",
+   "excerpt": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+   "content_text": "",
+   "title_en": "Agentic cheminformatics with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+   "title": "Speeding up planning decisions with AI",
+   "published_at": "2026-10-30T14:18:30Z",
+   "excerpt": "Google DeepMind and UK government work together to reduce planning assessment times",
+   "content_text": "",
+   "title_en": "Speeding up planning decisions with AI",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+   "title": "Gemini 4 Carbon: Our next frontier model",
+   "published_at": "2026-10-28T17:00:58Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Carbon: Our next frontier model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "title": "Genie 4: A new generation of world simulation",
+   "published_at": "2026-10-27T16:01:38Z",
+   "excerpt": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+   "content_text": "",
+   "title_en": "Genie 4: A new generation of world simulation",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+   "title": "Beyond tree cover: mapping the world’s forest types",
+   "published_at": "2026-10-22T14:30:24Z",
+   "excerpt": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+   "content_text": "",
+   "title_en": "Beyond tree cover: mapping the world’s forest types",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+   "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+   "published_at": "2026-10-15T16:08:03Z",
+   "excerpt": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+   "content_text": "",
+   "title_en": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+   "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+   "published_at": "2026-10-14T02:00:14Z",
+   "excerpt": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+   "content_text": "",
+   "title_en": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+   "title": "Developing Gemini 4 Argon responsibly and safely",
+   "published_at": "2026-10-13T19:43:07Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Developing Gemini 4 Argon responsibly and safely",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+   "title": "Gemini 4 Argon for Robotics",
+   "published_at": "2026-10-13T16:01:58Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon for Robotics",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+   "title": "Gemini 4 Argon: Built to solve your hardest problems",
+   "published_at": "2026-10-13T16:01:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon: Built to solve your hardest problems",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+   "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+   "published_at": "2026-10-06T19:57:04Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+   "title": "Gemini 4 Argon: our next era of frontier intelligence",
+   "published_at": "2026-09-30T20:01:45Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon: our next era of frontier intelligence",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+   "title": "Introducing SynthID Bio",
+   "published_at": "2026-09-30T15:03:07Z",
+   "excerpt": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+   "content_text": "",
+   "title_en": "Introducing SynthID Bio",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+   "title": "Introducing Gemini 3.8 Live with Live Avatar",
+   "published_at": "2026-09-24T16:20:39Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Live with Live Avatar",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
+   "title": "Advancing Private AI Compute with secure, server-side memory",
+   "published_at": "2026-09-23T16:00:57Z",
+   "excerpt": "Introducing private, server-side memory to Private AI Compute for personal AI.",
+   "content_text": "",
+   "title_en": "Advancing Private AI Compute with secure, server-side memory",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
+   "title": "Gemini 3.8 text-to-speech says hello",
+   "published_at": "2026-09-23T15:25:14Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 3.8 text-to-speech says hello",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
+   "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+   "published_at": "2026-09-15T17:05:57Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+   "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+   "published_at": "2026-09-08T14:00:15Z",
+   "excerpt": "AlphaGenome Atlas maps the molecular effects of 9 billion single-letter DNA variants across the human genome.",
+   "content_text": "",
+   "title_en": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
+   "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+   "published_at": "2026-09-03T15:02:08Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises/",
+   "title": "Proactive cyber defense for governments and enterprises",
+   "published_at": "2026-09-02T16:24:24Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Proactive cyber defense for governments and enterprises",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
+   "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+   "published_at": "2026-09-02T16:18:31Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/",
+   "title": "Introducing agentic video understanding with Gemini",
+   "published_at": "2026-09-01T17:08:51Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing agentic video understanding with Gemini",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/",
+   "title": "Gemini Omni 1.1 Flash lets you build with more control",
+   "published_at": "2026-08-27T16:11:32Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Omni 1.1 Flash lets you build with more control",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+   "title": "Piloting the world's first double-blind AI evaluations",
+   "published_at": "2026-08-27T12:59:16Z",
+   "excerpt": "Piloting the world's first double-blind AI evaluations",
+   "content_text": "",
+   "title_en": "Piloting the world's first double-blind AI evaluations",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/",
+   "title": "Intelligent transcription with Gemini 3.5 Transcribe",
+   "published_at": "2026-08-26T17:01:00Z",
+   "excerpt": "Now you can get more intelligent speech-to-text transcription with Gemini 3.5 Transcribe.",
+   "content_text": "",
+   "title_en": "Intelligent transcription with Gemini 3.5 Transcribe",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+   "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+   "published_at": "2026-08-21T11:59:48Z",
+   "excerpt": "Google DeepMind partners with game studios to prototype breakthrough AI gameplay.",
+   "content_text": "",
+   "title_en": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-7-flash/",
+   "title": "Introducing Gemini 3.7 Flash",
+   "published_at": "2026-08-13T17:04:18Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.7 Flash",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+   "title": "Putting sign language AI into users’ hands",
+   "published_at": "2026-08-12T14:01:59Z",
+   "excerpt": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
+   "content_text": "",
+   "title_en": "Putting sign language AI into users’ hands",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+   "published_at": "2026-08-06T15:06:15Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/",
+   "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+   "published_at": "2026-07-30T15:00:59Z",
+   "excerpt": "Gemini Robotics ER 2 helps robots reason, collaborate, and solve real-world tasks. It represents a step change in video understanding, tool orchestration, and multi-robot collaboration for robotic applications.",
+   "content_text": "",
+   "title_en": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
+   "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+   "published_at": "2026-07-29T16:02:10Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+   "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+   "published_at": "2026-07-28T13:21:37Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Robotics 2 brings whole body intelligence to robots",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission/",
+   "title": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+   "published_at": "2026-07-22T13:38:54Z",
+   "excerpt": "Google commits $40M in AI tokens and credits for the Genesis Mission",
+   "content_text": "",
+   "title_en": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber/",
+   "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+   "published_at": "2026-07-21T15:16:30Z",
+   "excerpt": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber/",
+   "title": "Introducing Gemini 3.5 Flash Cyber",
+   "published_at": "2026-07-17T15:00:11Z",
+   "excerpt": "Google introduces Gemini 3.5 Flash Cyber, a lightweight cybersecurity model to find and patch vulnerabilities.",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.5 Flash Cyber",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/our-approach-to-bioresilience/",
+   "title": "Our approach to bioresilience",
+   "published_at": "2026-07-16T09:30:42Z",
+   "excerpt": "Google DeepMind and Isomorphic Labs are sharing our joint approach to bioresilience and AI models.",
+   "content_text": "",
+   "title_en": "Our approach to bioresilience",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi/",
+   "title": "Empowering India’s next generation of innovators with ATL Saathi",
+   "published_at": "2026-07-13T12:37:28Z",
+   "excerpt": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
+   "content_text": "",
+   "title_en": "Empowering India’s next generation of innovators with ATL Saathi",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership/",
+   "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+   "published_at": "2026-07-03T14:25:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash/",
+   "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+   "published_at": "2026-06-30T16:02:40Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash/",
+   "title": "Introducing computer use in Gemini 3.5 Flash",
+   "published_at": "2026-06-24T16:30:01Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing computer use in Gemini 3.5 Flash",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning/",
+   "title": "Unlocking UK house-building with AI-accelerated planning",
+   "published_at": "2026-06-16T21:29:50Z",
+   "excerpt": "UK government partners with Google DeepMind to build a new AI-powered prototype aimed at faster housing decisions.",
+   "content_text": "",
+   "title_en": "Unlocking UK house-building with AI-accelerated planning",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
+   "title": "Securing the future of AI agents",
+   "published_at": "2026-06-16T15:46:31Z",
+   "excerpt": "Securing internal systems with an AI Control Roadmap, combining traditional safeguards and real-time monitoring.",
+   "content_text": "",
+   "title_en": "Securing the future of AI agents",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/diffusiongemma-4x-faster-text-generation/",
+   "title": "DiffusionGemma: 4x faster text generation",
+   "published_at": "2026-06-10T16:24:11Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "DiffusionGemma: 4x faster text generation",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
+   "title": "Investing in multi-agent AI safety research",
+   "published_at": "2026-06-10T10:21:19Z",
+   "excerpt": "Google DeepMind and partners announce a $10M funding call for multi-agent safety research.",
+   "content_text": "",
+   "title_en": "Investing in multi-agent AI safety research",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/fluid-natural-voice-translation-with-gemini-35-live-translate/",
+   "title": "Fluid, natural voice translation with Gemini 3.5 Live Translate",
+   "published_at": "2026-06-09T15:16:25Z",
+   "excerpt": "Gemini 3.5 Live Translate brings near real-time, natural speech translation to Google AI Studio, Google Translate and Google Meet.",
+   "content_text": "",
+   "title_en": "Fluid, natural voice translation with Gemini 3.5 Live Translate",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemma-4-12b-a-unified-encoder-free-multimodal-model/",
+   "title": "Introducing Gemma 4 12B: a unified, encoder-free multimodal model",
+   "published_at": "2026-06-09T14:10:19Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemma 4 12B: a unified, encoder-free multimodal model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "published_at": "2026-12-02T15:59:23Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "published_at": "2026-12-02T15:06:47Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "published_at": "2026-12-01T15:50:26Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "published_at": "2026-11-30T22:15:02Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "State of Open Source on Hugging Face: Fall 2026",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "published_at": "2026-11-30T15:10:01Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "published_at": "2026-11-30T13:56:10Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "AutoFA: Towards Targeted AI Improvement",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "title": "Edge AI in wonderland",
+   "published_at": "2026-11-30T11:16:32Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Edge AI in wonderland",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "published_at": "2026-11-27T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "published_at": "2026-11-26T11:37:17Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "published_at": "2026-11-26T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "published_at": "2026-11-25T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "title": "How to build and maintain an agentic evaluation",
+   "published_at": "2026-11-23T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "How to build and maintain an agentic evaluation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/inkling2mini",
+   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "published_at": "2026-11-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "published_at": "2026-11-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "published_at": "2026-11-18T19:54:56Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+   "title": "Why your fine-tuning job takes longer than the FLOPs say",
+   "published_at": "2026-11-18T18:53:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Why your fine-tuning job takes longer than the FLOPs say",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/moe-expert-streaming",
+   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "published_at": "2026-11-18T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/rumble-2-flash",
+   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "published_at": "2026-11-18T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/openrouter",
+   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "published_at": "2026-11-16T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+   "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "published_at": "2026-11-12T19:07:35Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/3d-lora-finetuning",
+   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "published_at": "2026-11-12T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/qvac/botpsy",
+   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "published_at": "2026-11-11T05:01:16Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/token-pooling",
+   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "published_at": "2026-11-11T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+   "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "published_at": "2026-11-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/decision",
+   "title": "Decision Models in Hugging Face",
+   "published_at": "2026-11-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Decision Models in Hugging Face",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+   "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "published_at": "2026-11-09T12:34:29Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "published_at": "2026-11-06T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/phonon-tts",
+   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "published_at": "2026-11-05T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+   "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+   "published_at": "2026-11-04T17:50:10Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+   "title": "Palette: teaching a small model to build decks in your design language",
+   "published_at": "2026-11-03T16:35:36Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Palette: teaching a small model to build decks in your design language",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/cwe-bench",
+   "title": "CWE-bench v2: More coverage, quality, and transparency",
+   "published_at": "2026-11-03T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "CWE-bench v2: More coverage, quality, and transparency",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/transformers-mic",
+   "title": "Transformers Model Integration Contracts",
+   "published_at": "2026-11-03T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Transformers Model Integration Contracts",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+   "title": "Granite Switch 4.1.1 — Update models like you update software",
+   "published_at": "2026-10-29T13:37:07Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Granite Switch 4.1.1 — Update models like you update software",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/announcing-project-protostar",
+   "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/mistral-large4",
+   "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/anydecisionmodel",
+   "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+   "title": "Build specialized multimodal models with LFM3",
+   "published_at": "2026-10-27T17:16:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Build specialized multimodal models with LFM3",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+   "title": "Does Your Model Run on AWS Trainium? Look It Up",
+   "published_at": "2026-10-23T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Does Your Model Run on AWS Trainium? Look It Up",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+   "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+   "published_at": "2026-10-22T22:24:34Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+   "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+   "published_at": "2026-10-21T17:35:36Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+   "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+   "published_at": "2026-10-21T16:04:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hf-torchtpu",
+   "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+   "published_at": "2026-10-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
+   "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+   "published_at": "2026-10-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/mps-pytorch-2-15",
+   "title": "MPS in PyTorch 2.15",
+   "published_at": "2026-10-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "MPS in PyTorch 2.15",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hf-torchneuron",
+   "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+   "published_at": "2026-10-19T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/reflection-beam",
+   "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+   "published_at": "2026-10-16T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Beam: a 501B open model you can own, customize, and scale",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+   "title": "Apertus 1.5 Release Notes",
+   "published_at": "2026-10-15T09:08:45Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Apertus 1.5 Release Notes",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/meta-muse-spark-open",
+   "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+   "published_at": "2026-10-15T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/flux-3",
+   "title": "Welcome FLUX.3 Image Klein in Diffusers",
+   "published_at": "2026-10-15T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome FLUX.3 Image Klein in Diffusers",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+   "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+   "published_at": "2026-10-13T17:05:48Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/building-with-ml-intern",
+   "title": "The model that didn't exist, so you made it yourself",
+   "published_at": "2026-10-08T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "The model that didn't exist, so you made it yourself",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
+   "title": "Introducing Falcon ASR",
+   "published_at": "2026-10-07T13:21:03Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Falcon ASR",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/microsoft/thinkingbox",
+   "title": "The Agent Said It Was Done. The Database Disagreed.",
+   "published_at": "2026-10-03T22:56:48Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "The Agent Said It Was Done. The Database Disagreed.",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+   "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+   "published_at": "2026-10-02T04:01:31Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "AutoSynthData: Generating Training Data for Enterprise Agents",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/open-tts-leaderboard",
+   "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
+   "published_at": "2026-09-30T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+   "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+   "published_at": "2026-09-29T13:07:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Hcompany/holo4",
+   "title": "Holo4: powering generalist computer-use agents",
+   "published_at": "2026-09-28T09:44:05Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Holo4: powering generalist computer-use agents",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/rl-environments",
+   "title": "Welcome RL Environments to the hub",
+   "published_at": "2026-09-28T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome RL Environments to the hub",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/evaleval-aisi",
+   "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+   "published_at": "2026-09-22T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/transformers-llama-cpp-quants",
+   "title": "Transformers now runs llama.cpp quants",
+   "published_at": "2026-09-22T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Transformers now runs llama.cpp quants",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "published_at": "2026-11-30T19:25:53Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Bringing climate risk into focus with GenFocal",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "published_at": "2026-11-25T17:10:27Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Verifiable Social Reasoning for LLM Assistants",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "title": "Supercharging transformer residual connections",
+   "published_at": "2026-11-23T17:21:12Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Supercharging transformer residual connections",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+   "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "published_at": "2026-11-20T23:30:30Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+   "title": "A game you cannot win unless you have a quantum computer",
+   "published_at": "2026-11-19T20:03:00Z",
+   "excerpt": "Quantum",
+   "content_text": "",
+   "title_en": "A game you cannot win unless you have a quantum computer",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+   "title": "Advancing science & engineering with Antigravity’s /teamwork",
+   "published_at": "2026-11-13T20:47:18Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "Advancing science & engineering with Antigravity’s /teamwork",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+   "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "published_at": "2026-11-11T19:54:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
+   "title": "Exploring the world's languages with Language Explorer",
+   "published_at": "2026-11-09T20:29:39Z",
+   "excerpt": "Natural Language Processing",
+   "content_text": "",
+   "title_en": "Exploring the world's languages with Language Explorer",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+   "title": "Detecting signs of hypertension using wearable sensors",
+   "published_at": "2026-11-05T16:01:08Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Detecting signs of hypertension using wearable sensors",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+   "title": "Agile Deliberation: How AI helps humans define the gray areas",
+   "published_at": "2026-11-04T18:07:05Z",
+   "excerpt": "Data Mining & Modeling",
+   "content_text": "",
+   "title_en": "Agile Deliberation: How AI helps humans define the gray areas",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+   "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "published_at": "2026-10-27T17:35:00Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+   "title": "Bringing foundational models to the front lines of TB screening",
+   "published_at": "2026-10-23T18:51:33Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Bringing foundational models to the front lines of TB screening",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
+   "title": "Empowering frontline maternal care with AI-assisted ultrasound",
+   "published_at": "2026-10-21T16:23:53Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Empowering frontline maternal care with AI-assisted ultrasound",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+   "published_at": "2026-10-16T18:11:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
+   "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
+   "title": "Analyzing technical documents with Deep Review",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Analyzing technical documents with Deep Review",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
+   "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/does-better-work-always-mean-better-workers/",
+   "title": "Does better work always mean better workers?",
+   "published_at": "2026-10-07T20:19:57Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Does better work always mean better workers?",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
+   "title": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+   "published_at": "2026-10-06T15:05:11Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
+   "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+   "published_at": "2026-10-05T21:08:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
+   "title": "Toward provably private learning from federated data",
+   "published_at": "2026-10-02T14:57:41Z",
+   "excerpt": "Mobile Systems",
+   "content_text": "",
+   "title_en": "Toward provably private learning from federated data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
+   "title": "How Diffusion Controller unifies and simplifies AI image generation",
+   "published_at": "2026-09-29T18:38:27Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "How Diffusion Controller unifies and simplifies AI image generation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/coherent-long-form-video-generation/",
+   "title": "Automating coherent long-form video generation",
+   "published_at": "2026-09-24T19:40:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Automating coherent long-form video generation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
+   "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
+   "published_at": "2026-09-18T17:46:09Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "MilleMiglia: A realistic instance generator for middle-mile logistics",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/",
+   "title": "The future of practice: Enabling teachers to create learning interactives with generative UI",
+   "published_at": "2026-09-17T20:45:00Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "The future of practice: Enabling teachers to create learning interactives with generative UI",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/",
+   "title": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+   "published_at": "2026-09-15T20:00:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients/",
+   "title": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
+   "published_at": "2026-09-10T22:50:22Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations/",
+   "title": "Transfer learning for genomic prediction in underrepresented populations",
+   "published_at": "2026-09-03T18:20:31Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Transfer learning for genomic prediction in underrepresented populations",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
+   "title": "A connectomics milestone: Mapping the complete male fruit fly brain",
+   "published_at": "2026-09-03T16:00:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "A connectomics milestone: Mapping the complete male fruit fly brain",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/mapping-global-methane-emissions-from-space-with-deep-learning/",
+   "title": "Mapping global methane emissions from space with deep learning",
+   "published_at": "2026-09-01T18:40:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Mapping global methane emissions from space with deep learning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+   "title": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+   "published_at": "2026-08-31T17:19:00Z",
+   "excerpt": "Data Management",
+   "content_text": "",
+   "title_en": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/planetary-prediction-engine-automating-global-models-via-earth-ai/",
+   "title": "Planetary prediction engine: Automating global models via Earth AI",
+   "published_at": "2026-08-27T17:37:00Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Planetary prediction engine: Automating global models via Earth AI",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/glucofm-foundation-model-for-continuous-glucose-monitoring/",
+   "title": "GlucoFM: Foundation model for continuous glucose monitoring",
+   "published_at": "2026-08-26T18:42:43Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "GlucoFM: Foundation model for continuous glucose monitoring",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/agenthands-generating-interactive-hand-gestures-for-spatially-grounded-agent-conversations-in-xr/",
+   "title": "AgentHands: Generating interactive hand gestures for spatially grounded agent conversations in XR",
+   "published_at": "2026-08-25T19:10:59Z",
+   "excerpt": "Human-Computer Interaction and Visualization",
+   "content_text": "",
+   "title_en": "AgentHands: Generating interactive hand gestures for spatially grounded agent conversations in XR",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/an-ai-tool-for-prioritizing-candidate-biomarkers-from-wearable-sensor-data/",
+   "title": "An AI tool for prioritizing candidate biomarkers from wearable sensor data",
+   "published_at": "2026-08-21T17:02:24Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "An AI tool for prioritizing candidate biomarkers from wearable sensor data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place/",
+   "title": "How mobility gives language models a deeper understanding of place",
+   "published_at": "2026-08-21T10:54:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "How mobility gives language models a deeper understanding of place",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery/",
+   "title": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
+   "published_at": "2026-08-17T10:34:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality/",
+   "title": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+   "published_at": "2026-08-12T09:51:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/",
+   "title": "Advancing AMIE towards expert-level audio-visual clinical consultations",
+   "published_at": "2026-08-11T17:04:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Advancing AMIE towards expert-level audio-visual clinical consultations",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence/",
+   "title": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+   "published_at": "2026-07-30T20:36:36Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment/",
+   "title": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+   "published_at": "2026-07-22T21:32:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/",
+   "title": "Towards a quantum computer that learns from its errors",
+   "published_at": "2026-07-22T18:40:21Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "Towards a quantum computer that learns from its errors",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models/",
+   "title": "Towards demystifying the creativity of diffusion models",
+   "published_at": "2026-07-15T18:06:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Towards demystifying the creativity of diffusion models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data/",
+   "title": "SensorFM: Towards a general intelligence and interface for wearable health data",
+   "published_at": "2026-07-09T09:56:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "SensorFM: Towards a general intelligence and interface for wearable health data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion/",
+   "title": "The power of collaboration: How we can reduce traffic congestion",
+   "published_at": "2026-07-07T16:42:08Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "The power of collaboration: How we can reduce traffic congestion",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/expanding-our-heat-resilience-data-to-50-global-cities/",
+   "title": "Expanding our Heat Resilience data to 50+ global cities",
+   "published_at": "2026-06-30T17:03:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Expanding our Heat Resilience data to 50+ global cities",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/",
+   "title": "Introducing TabFM: A zero-shot foundation model for tabular data",
+   "published_at": "2026-06-30T10:26:00Z",
+   "excerpt": "Data Management",
+   "content_text": "",
+   "title_en": "Introducing TabFM: A zero-shot foundation model for tabular data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction/",
+   "title": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
+   "published_at": "2026-06-26T18:30:00Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/optimizing-cloud-economics-with-linear-elastic-caching/",
+   "title": "Optimizing cloud economics with linear elastic caching",
+   "published_at": "2026-06-25T10:03:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Optimizing cloud economics with linear elastic caching",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms/",
+   "title": "Thinking to recall: How reasoning unlocks parametric knowledge in LLMs",
+   "published_at": "2026-06-24T16:51:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Thinking to recall: How reasoning unlocks parametric knowledge in LLMs",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration/",
+   "title": "From pixels to planning: Earth AI for nature restoration",
+   "published_at": "2026-06-16T17:30:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "From pixels to planning: Earth AI for nature restoration",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/research-into-how-ai-can-help-users-understand-skin-conditions/",
+   "title": "Research into how AI can help users understand skin conditions",
+   "published_at": "2026-06-12T17:52:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Research into how AI can help users understand skin conditions",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-low-carbon-computing-platform-from-your-retired-phones/",
+   "title": "A low-carbon computing platform from your retired phones",
+   "published_at": "2026-06-12T17:37:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "A low-carbon computing platform from your retired phones",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/new-framework-for-auditing-machine-unlearning/",
+   "title": "New framework for auditing machine unlearning",
+   "published_at": "2026-06-10T17:34:55Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "New framework for auditing machine unlearning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/unlocking-dependable-responses-with-gemini-enterprise-agent-platforms-agentic-rag/",
+   "title": "Unlocking dependable responses with Gemini Enterprise Agent Platform’s Agentic RAG",
+   "published_at": "2026-06-05T11:26:00Z",
+   "excerpt": "Data Management",
+   "content_text": "",
+   "title_en": "Unlocking dependable responses with Gemini Enterprise Agent Platform’s Agentic RAG",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/towards-passive-heart-health-monitoring-via-smartphone-camera/",
+   "title": "Towards passive heart health monitoring via smartphone camera",
+   "published_at": "2026-06-04T19:47:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Towards passive heart health monitoring via smartphone camera",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-next-chapter-in-flood-resilience-open-sourcing-googles-hydrology-framework/",
+   "title": "The next chapter in flood resilience: Open sourcing Google’s hydrology framework",
+   "published_at": "2026-06-03T18:37:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "The next chapter in flood resilience: Open sourcing Google’s hydrology framework",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-new-era-of-innovation-google-research-at-io-2026/",
+   "title": "A New Era of Discovery: Google Research at I/O 2026",
+   "published_at": "2026-05-28T20:58:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "A New Era of Discovery: Google Research at I/O 2026",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/private-analytics-via-zero-trust-aggregation/",
+   "title": "Private analytics via zero-trust aggregation",
+   "published_at": "2026-05-27T16:56:00Z",
+   "excerpt": "Security, Privacy and Abuse Prevention",
+   "content_text": "",
+   "title_en": "Private analytics via zero-trust aggregation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/empirical-research-assistance-era-from-nature-publication-to-catalyzing-computational-discovery/",
+   "title": "Empirical Research Assistance (ERA): From Nature publication to catalyzing Computational Discovery",
+   "published_at": "2026-05-19T17:52:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Empirical Research Assistance (ERA): From Nature publication to catalyzing Computational Discovery",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  }
+ ]
+}
