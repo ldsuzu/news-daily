@@ -1,0 +1,3040 @@
+{
+ "version": 1,
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T16:10:53Z",
+ "mode": "collector",
+ "sources": [
+  {
+   "id": "ign",
+   "ok": true,
+   "count": 20,
+   "error": null
+  },
+  {
+   "id": "deepmind",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "hf_blog",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "google_research",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "importai",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  }
+ ],
+ "items": [
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/rogue-trooper-trailer-duncan-jones-interview",
+   "title": "Rogue Trooper: Exclusive Trailer Debut and Interview With Director Duncan Jones",
+   "published_at": "2026-12-15T14:00:00Z",
+   "excerpt": "IGN recently spoke with director Duncan Jones about making his animated film debut with Rogue Trooper, based on the classic 2000 AD comic book. We also have the brand new official trailer for the acerbic sci-fi/war film.",
+   "content_text": "IGN can exclusively debut the new trailer for Rogue Trooper , an upcoming animated action film from Moon and Source Code director Duncan Jones . The trailer can be viewed via the player embedded below. Jones’ film adapts the classic UK comic Rogue Trooper , created by Gerry Finley-Day and Dave Gibbons and first published in 2000 AD in 1981. (For readers outside of the UK, 2000 AD is the British sci-fi comic publication that introduced Judge Dredd to the world .) Rogue Trooper is a sci-fi/war comic set on the planet of Nu-Earth, which has been utterly ravaged by chemical and biological warfare and yet the surviving population continues to fight over it. The futility of the war is a source of the book’s dark humor and political commentary. The war is waged between two factions: the fascist Norts and the democratic Southers. The Southers create Biochipped Genetic Infantrymen engineered to survive on the surface of Nu-Earth without the protection of chemsuits. The surviving population live under domes that protect them from the toxic surface world and must wear chemsuits when traveling outside of the dome. Watch the exclusive teaser trailer below for Rogue Trooper: The film’s story follows Rogue (voiced by Dunkirk’s Aneurin Barnard), the last surviving member of the GI Regiment who goes AWOL to hunt down the Traitor General who betrayed the Regiment and let all of Rogue’s comrades perish. The Genetic Infantrymen are outfitted with biochips, a tech that allow the uploaded personalities of his fallen comrades Gunnar, Helm and Bagman to communicate with him during his quest via his gun, helmet and backpack. The rest of Rogue Trooper’s voice cast includes Jack Lowden, Daryl McCormack, Reece Shearsmith, Jemaine Clement, Matt Berry, Diane Morgan, Alice Lowe, Asa Butterfield and Sean Bean. Hayley Atwell voices Venus Bluegenes, a G.I. Doll or female counterpart to the Genetic Infantrymen. I recently spoke with Duncan Jones about making his animated film debut with Rogue Trooper. The following interview has been edited for clarity. IGN: I knew of the 2000 AD line, but I didn't read Rogue Trooper. I think a lot of American audiences have probably heard the name but they might not know the title. Duncan Jones: They may not even have heard the name. I mean, that's one of those interesting things about comic book movies is that we're so aware of the DC titles and the Marvel titles, but 2000 AD really does have an amazing catalog of characters and stories that they've been telling for decades. And I grew up on them. A lot of people from the UK grew up on them. Obviously, Judge Dredd is the one that's probably the best well known. But then there's Sláine and Rogue Trooper, who's the one that I was a big fan of and a load of others. Yeah, I was a big fan of Rogue Trooper, which was retro, old World War II, Vietnam-era war stories, but told in a science fiction setting. So that's why I just found it particularly fun and interesting. IGN: From my research, and maybe this speaks to the tone of your movie too, I understand it to be an angry kind of comic, but funny. It's like an angry kind of satire of war. Duncan Jones: It is. It's pretty acerbic. I mean, most 2000 AD stuff is. It's always wearing its politics pretty clearly on its sleeve. And I think Rogue Trooper was their take on the Hollywood war stories and doing a very 2000 AD approach to it, which is full of dark humor and then their underlying politics and just having something to say about wars, why they're fought, and what the true costs are. IGN: So there are two different protagonists in the comics. There was Rogue and then they rebooted the series with Friday. Which version is your movie? Duncan Jones: I mean, to be honest, we did magpie a little bit from different versions, but the Gerry Finley-Day/Dave Gibbons origins of the comic, which was where it started, we take the first line of stories that they told in the comic and use that [to] at least pick from a lot of the characters. And then there's a couple of elements from some of the different iterations of that character along the years that we pulled together. And the good news is that we had the chance to show Gerry and Dave the movie and they loved it. And we've already shown quite a few fans and they all feel like it really integrates a lot of these different versions of Rogue that were told over the years. So it's not clearly one Rogue from the comic books, but it takes the best of all of them. One of the things we've got for sure is the biochips, which are basically Rogue's buddies who live on these little chips that exist on the weapons and the helmet and the backpack of the character. So he travels with his three buddies from his squad who he's able to save, who are basically these biochips that live in their heads that he has to dig out and put into his equipment so he can save them and take them with him so he can hopefully at some point put them back into bodies. IGN: Tell me about the voice actors playing them. I assume Jack Lowden is one of them. Duncan Jones: Jack Lowden is actually natively Scottish himself and he performs with his native accent, with his Scottish accent as a character called Gunnar, who is basically a pretty angry machine gun. So Daryl McCormack plays Helm, who's this quite cerebral thoughtful character who's the squad leader, and he ends up getting installed in a chip in a helmet. And then Reece Shearsmith, who's an amazing, hilarious actor and comedian and writer who plays Bagman, who is just the spirit and soul of the group. IGN: From the trailer, it looks like we're going to see the betrayal of the GIs. And so the gist of the plot then will be basically Rogue trying to track down the Traitor General. Is that the thrust of the story? Duncan Jones: Yeah. I mean, we try to keep it pretty simple. In the past, I've been known to try and bite off too much in a story, and this is very much a pretty simple origin story with a lot of crazy characters, [an] amazing cast of British and New Zealand and other comedians from around the world. It is, I think, pretty funny. Also, [there is] a lot of action in it. Graphically, I think we've captured something very unique. It looks like the artwork of some of the great 2000 AD comic books … almost like a watercolor. It's got a beautiful look to it. You'll see that in the teaser. You'll get a little glimpse of that. You'll get to know these characters when you watch the film, but there's basically two main armies, the Norts and the Southers. Rogue Trooper and his compatriots are basically part of the Souther Army. They're almost a last-ditch [of a] special weapon to send these Genetic Infantry soldiers into battle to try and turn the tide. So a lot of the cast of characters are the Souther command, the various generals and brass that are in charge of that mission. And then we meet a couple of the opposition as well. IGN: You used Unreal Engine and motion-capture. What's the ratio there? Duncan Jones: It was a long process and it really did get developed as we were making the film. We had some hope that we would be able to do the film exclusively in the Unreal Engine when we started, but over the course of making the film over the four years that we were making it, we realized that it wasn't quite ready for that yet. So we brought it back into some more traditional animation techniques. But we've definitely come up with a novel pipeline for the kind of look that we were going for that allowed us to use the Unreal Engine for some things, but then more traditional animation techniques and rendering in other engines. IGN: In the comics, didn't they have purely white eyes? Duncan Jones: Yeah. Again, when we were trying to work out what we wanted to take from the comic over the years, the white eyes was something we always wanted to have, but I was concerned that having white eyes throughout the film, it's quite dehumanizing and the eyes are the windows to the soul and you want the audience to be able to empathize and really connect with our characters. So I think we came up with a solution that was used by... There's a particular version of Rogue Trooper that was actually first published, I think, in Heavy Metal called “War Machine.” And in that one, the eyes were almost these reptilian lids that would come across when they were needed like in toxic environments. And that's what we decided to do is we used it like that. So they were something we could bring on when we wanted them on and then take them off when we wanted the audience to be able to just see the eyes. IGN: Are you trying to set up a larger universe here to tell more stories from 2000 AD? Duncan Jones: It would be amazing. 2000 AD, like I said, has got this amazing catalog of characters and stories. They did the Karl Urban Dredd movie . I thought it was a terrific film, and for whatever reason, it didn't connect with audiences. It didn't get the views for them to be able to keep making those movies, and it sucks because it really deserved it. I don't know if we'll be able to break the curse, but we are very proud of our film. It is a true British independent science fiction movie. Basically, that's the way we made Moon . We made Moon as an independent British science fiction movie, and we're making this film the same way, which is a pretty unusual thing for an animated movie. I mean, I can't really think of any other independent British animated movies. So we're treading pretty rare ground here, so hopefully audiences will connect with it, and we're incredibly proud of it. We hope people come and see it. IGN: Do you feel bitten by the bug to do more animation after this? Duncan Jones: I would definitely like to be able to bounce between the two. I miss being on a set. It's fun to work with actors and actually have the time to build up those relationships and work out ideas that organically grow while you're shooting. That's always so much fun, and it doesn't work quite that way when you're doing an animated movie like this. I think we ended up doing our motion-capture process, which was really just the faces, because we were only recording the actors' faces and their voices. That was over six days or something. So it was a very, very rapid schedule for that. And because of the process, because we were just doing faces, we were able to get through 14 pages a day. It was crazy. But you don't have the same time to get to know people and to just root yourself into a project in that way. So the time that you spend really becomes much more on the post side of things with working with the animators and working with that side of it. So yeah, I would love to go and do some live-action stuff, and then I would love to come back and do another animated movie, but I need a little break first. IGN: 14 pages a day? That's like soap opera shooting right there. Duncan Jones: Yeah, it's crazy. I mean, it works because like a soap opera, you don't have all of the camera setups or things like that. You don't have all the things you have to worry about on a live-action shoot because the cameras are just attached to the visors that the actors are wearing, and the sound is pretty much set up for anywhere they go. So we would have almost like a play or something. We would have an area where we were working in, and we would just rehearse and work out what we wanted to do, and then we would just record it, and we were able to get through so many pages a day because you didn't have to worry about lighting or makeup or costume or anything else. None of that was relevant. IGN: How did the actors respond to that? It must have been nice to not be waiting around all day to shoot. Duncan Jones: I think the only one who was really having to carry a lot of weight was Aneurin, because he was obviously the lead actor, and he had pages and pages a day that he had to learn. Everyone else was just dipping in. The other guys who were playing the [bio]chips, most of the time, could actually read their lines from pages. And then every two days we would have a bunch of new comedians who would come in, who would just be there for a day or two of work, and then they'd go, and then the next bunch of comedians would come in because it's quite episodic in that way. So it was a lot of fun. We even had time to do quite a lot of improv. So yeah, it was great. Matt Berry and Jemaine Clement came in and did their bit, and then Al Murray and Henning Wehn and Alice Lowe. Just an amazing group of people were coming in every day and just making the experience exciting and fun and unexpected every day. IGN: Can you say who Matt and Jemaine are playing? Duncan Jones: Yeah, they're playing two characters called Mr. Bland and Mr. Brass, and essentially they sell military equipment that they find on the battlefield. So they travel around after combat, after everyone's been killed off, and they pick and choose the bits that they think are the most valuable, and they put them in their massive vehicle and trundle around Nu Earth looking for things that they can buy and sell. Jemaine is Mr. Brass, and Matt Berry is Mr. Bland. They're a little/large pairing in real life, but also as characters. A bit like Abbott and Costello. Laurel and Hardy, Abbott and Costello. Matt Berry, Jemaine Clement. IGN: And then there’s Venus Bluegenes. Duncan Jones: Yes. That's Hayley Atwell's character. Hayley comes into that. She's fantastic. IGN: Venus has a relationship with Helm in the comic, right? Duncan Jones: I don't want to give away too much because it is really good fun, but it's an unexpected relationship, and one would traditionally assume that the main protagonist is going to be the center of the relationship, but in this case, it isn't. It's one of his buddies. IGN: How long did Hayley shoot for in this? Duncan Jones: I think she was there for maybe three days. Again, it was so quick. It was so quick. The process was so quick. And then every once in a while when we were deep in post, because it's animation if we weren't quite happy with something or if we had a really great new idea, we could add it months and months down the line, or even a year down the line. We would say, \"Oh, you know what would be great at this beat, we could do this.\" And then Hayley would either come, one of the performers would come and put on the face mask, or sometimes we would even just use iPhone cameras and allow the animators to do it based on a performance that they'd seen from video capture. It was very bespoke and just we were working it out, all these different ways of solving things as we went along. So it was a lot of fun. Got a bunch of pirates on the scene working on this movie. IGN: My final question is about that Bear McCreary song in the trailer. It's got a very Queen, 1980s vibe. Duncan Jones: I have this song, for whatever reason, I just got hooked on called “I Am the One and Only,” which I've used in every one of my movies. So it was in Moon as an alarm clock, it was in Source Code as a phone, as a ringtone. I put it in Warcraft , I put it in Mute , and now it's in this film too. So I have an affinity for it. It just makes me laugh because I like it. And Bear did an amazing version of it, and we did talk about, look, it should feel like a big Queen stadium version of that song, and he absolutely nailed it. He also did an amazing military march, which is very, very catchy, which you'll hear as well when the film comes out. Produced by Rebellion and Liberty Films Entertainment and animated by Treehouse Digital, director Duncan Jones’ Rogue Trooper will open in UK cinema screens on April 9, 2027 through Vue Lumiere.",
+   "title_en": "Rogue Trooper: Exclusive Trailer Debut and Interview With Director Duncan Jones",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.1
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/divinity-potential-companion-spotted-concept-art",
+   "title": "Larian Sort of Revealed a Divinity Character in Its Latest Video, and Fans Already Want To Know if We Can Romance Them",
+   "published_at": "2026-12-15T13:19:14Z",
+   "excerpt": "Some folks at Larian suggest that the latest Divinity teaser included a brief shot of an important character, and fans are already interested.",
+   "content_text": "Yesterday, Larian gave us some big Divinity news: a gameplay reveal is on the way . The Baldur's Gate 3 developer is set to hold a live demo at PAX East on April 22, 2027, taking us through more than an hour of the game complete with audience interaction. Despite this huge reveal, we didn't actually see much of Divinity in yesterday's update. However, we did get a few shots of the devs hard at work, and there's one moment in particular where you can see an artist drawing a character. Now, with so little to go on, Larian fans are already hyping up this random guy. We can't see their face. We have no idea how significant they will be to the plot, if at all. But that hasn't stopped fans having their fun. Some are even wondering if they will be romanceable, and if so, this could be our first look at one of the eligible bachelors. from larian’s divinity community update video……this character they’re working on looks so sexy, if this is a companion imma kiss swen’s bald ass head https://t.co/z8zT4x5fyI — himbo lover (@yandjoshi) December 14, 2026 \"If he's a companion, I've been here since the beginning, okay? Investment,\" said one fan. \"I spy with my little eye my next romance hyperfixation,\" said another. Others think he's somewhat reminicent of a Baldur's Gate 3 character they wanted to romance. \"They're creating Gortash 2.0,\" said one fan. \"Finally, the 'handsome young human man' they promised us.\" A couple of folks from Larian have seen the love this character is getting already, and have heavily suggested that they're right to get invested this early. \"im hoping everyone will love him as i have loved him,\" said Aki Ling, the Larian concept artist who is drawing him in the video. Senior cinematic artist Elodie Ceselli added fuel to the fire, telling fans: \"You've seen nothing yet.\" In any case, it does seem that this guy is pretty important. If so, there's a very real chance we'll see him in action in the gameplay reveal next year. And if it's anything like the chaotic Baldur's Gate 3 previews before that game launched in 2023, we might even see the player get down and dirty with him. We can't say for sure what will go down in the gameplay reveal, but if there is romance to be had, I trust the audience to find it. Excitement is certainly building for Divinity, and Larian has started hyping it up. Earlier this month, Larian said Divinity will be even more massive and interactive than the already massive and interactive Baldur's Gate 3 . And, during this week's announcement, Larian founder and game director, Swen Vincke, said Divinity will \"dwarf Baldur’s Gate 3 on pretty much all fronts.\" \"We have so many new toys to play with, so many new ideas, and there’s so much stuff we can do now that we couldn’t do before,\" he said. \"We also learned a lot. The sheer quantity of choice and consequence present in Divinity makes Baldur’s Gate 3 look like it was a linear game. “Development has been going well, and we can’t wait to show you what we’ve been cooking at PAX East in Boston with a live audience in April. No trailers, no trickery, just pure, unedited live gameplay in which nothing is going to go wrong. Probably. Showing the game directly to our players has always been one of my favourite parts of development, and the team and I can't wait to hear what you think.”",
+   "title_en": "Larian Sort of Revealed a Divinity Character in Its Latest Video, and Fans Already Want To Know if We Can Romance Them",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.1
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/every-ign-mcu-movie-review",
+   "title": "Every IGN MCU Movie Review",
+   "published_at": "2026-12-15T13:15:00Z",
+   "excerpt": "We've reviewed every Marvel film since 2008's Iron Man, but what score did we give to each? Here's every IGN MCU movie review.",
+   "content_text": "Doomsday is upon us. It’s been a long, long road, but finally Victor Von Doom is stepping into the Marvel Cinematic Universe. Since 2008’s Iron Man, over 30 films have been released, and we’ve reviewed every single one of them. So, what score have we given each and what have we said about them? We’ve put every MCU movie review we’ve ever written in one place for you, so you can see the whole history of the series, and how its quality has varied over time. There’s not much more to say, really. Let’s start at the very beginning. Iron Man – 8 All in all, Iron Man is a very good movie, which means that all the next one needs to do in order to be truly great is grow up a little bit. In other words (to borrow a page from Stark's blueprints, perhaps), Downey, Favreau and Co. seem to have crafted a working version of the superhero movie they wanted to see, but what audiences will be really excited to see is how much they improve and refine it the next time around – Todd Gilchrist The Incredible Hulk – 8 In the end, The Incredible Hulk is exactly what it should be: An all-out action romp that resets the comic book icon's big screen continuity and paves the way for future installments (both in the Hulk franchise, as well as in that of the Avengers) in the newly unified Marvel movie universe – Eric Moro Iron Man 2 – 8 Despite its shortcomings, Iron Man 2 is one helluva good time. It may not have the most polished delivery in terms of story, but for the most part it attains its many narrative goals. It has fun action set-pieces, an intriguing central dilemma for its main protagonist, and a pair of compelling villains. The original film had a novelty to it that simply can't be replicated, but as far as comic book movie sequels go Iron Man 2 is a cut above most and one gloriously fun set-up for The Avengers – Jim Vejvoda Thor – 7 Thor may not be a game-changer for comic book movies, but it's a solidly entertaining one most noteworthy for taking what could have been utterly campy material and making it dramatic and relatable. There's action and otherworldly elements to appease the core fans and possibly even win over some skeptics, and enough humor and humanity to engage general audiences – Jim Vejvoda Captain America: The First Avenger – 7 Captain America: The First Avenger neither commits any terrible storytelling offenses nor takes any significant creative risks. If the director and the script took more chances with the material, Marvel could have had their best movie ever. Instead, they'll just have to settle for one of their better ones – Phil Pirrello The Avengers – 9 The Avengers is an utterly unique film both the payoff to something being set up by five other movies, yet also the launching point for its own series. Yes, with so much to deal with and so many characters, it can get a bit messy. But Whedon does an excellent job of giving nearly everyone their due and mixing and matching these amazing characters in several different ways, bouncing them off each other both physically and mentally and charting just what these heroes have to go through to find their footing as a team. It took nearly a half-century to make it happen onscreen, but The Avengers was worth the wait, pairing together the perfect cast and perfect writer/director – Eric Goldman Iron Man 3 – 9 When Shane Black was first announced as writer-director, there were doubts from fans due to his perceived lack of experience in the genre. But once again Marvel has been proved right, their left-field choice resulting in a comic-book movie that expertly melds action, comedy and drama to become the finest Iron Man movie yet – Chris Tilly Thor: The Dark World – 6.8 The result is a good Thor movie when post-Avengers we wanted a great one. Director Alan Taylor shoots a fine action sequence and the jokes come thick-and-fast. But a weak storyline and even weaker villain mean that The Dark World never quite hits the highs of its standalone predecessor, and underlines the fact that this franchise needs Loki, and lots of him – Chris Tilly Captain America: The Winter Soldier – 9 With a mix of effective character moments, viscerally thrilling action, humor, intrigue, and surprising heart, Captain America: The Winter Soldier is one of Marvel Studios' strongest entries to date – Roth Cornet Guardians of the Galaxy – 9.2 Maybe Guardians of the Galaxy would’ve been a huge risk in lesser hands, but from the opening credits to the final reel, there’s a genuine swagger about the whole film. It exudes charm and confidence throughout, and is flippant in all the best possible ways. From the moment Star-Lord dances into view, it’s almost as if James Gunn and his entire company can be heard saying, ‘What are you worrying about? We got this.” Yeah, you really have – Daniel Krupa Avengers: Age of Ultron – 8.6 Ultimately, Avengers: Age of Ultron can't recapture the charm and majesty of seeing Earth's Mightiest Heroes assembled for the first time. That said, it's still a lot of fun and offers plenty of great action and character moments – Jim Vejvoda Ant-Man – 8.7 Marvel delivers another strong standalone film with Ant-Man. As is typically the case with the more effective of the studio’s offerings, Ant-Man works within the framework of the larger Marvel Cinematic Universe, but also delivers a streamlined, fast-paced, lively and – frankly – utterly charming story – Roth Cornet Captain America: Civil War – 7.8 Featuring what's arguably the best ever screen depiction of Spider-Man as well as a cool new hero in Black Panther, Captain America: Civil War can't quite recapture the emotional and cerebral strengths of its predecessor, The Winter Soldier. Its central villain is ultimately lackluster and its final act, while dramatic, lacks the energy and effectiveness of the central action set-piece that assembles the Avengers in instant-classic fashion – Jim Vejvoda Doctor Strange – 7.7 14 movies into the MCU -- and with many other comic book movies constantly opening these days -- Doctor Strange’s basic origin story structure is a bit overly familiar, including a lot of the strengths (the charismatic lead; the exciting and fun moments where he discovers new abilities) and weaknesses (a villain that feels underwritten) we’ve come to expect. But the other realms and accompanying visuals it brings into the MCU are fascinating and thrilling, with a lot of potential for the future — Eric Goldman Guardians of the Galaxy Vol. 2 – 7.9 Guardians of the Galaxy Vol. 2 is a fun go-around with characters we love to spend time with, but the second film is far denser and has a few more pacing and story problems than the first. Still, it's a very good movie with one of the most emotionally impactful endings of any Marvel Cinematic Universe story yet. Vol. 2 does a great job developing its characters and growing them over the course of the story, and does its best to address frequent criticisms of MCU movies, including throwaway villains and a lack of true consequences – Terri Schwartz Spider-Man: Homecoming – 8.7 As with the very best of the web-slinger’s Marvel stories, Spider-Man: Homecoming is a winning combination of a fun superhero adventure tale with a heartwarming story about a regular kid dealing with some very relatable issues (well, relatable in the non-superhero sense anyway). Tom Holland’s Spidey can’t swing back onto screens again fast enough – Jim Vejvoda Thor: Ragnarok – 7.7 Thor: Ragnarok is a goofy, kitschy- but- fun romp and the most purely entertaining of the three Thor movies, marked by its distinctive designs, ‘80s synth score, and assemblage of spirited characters. It’s carried by the excellent chemistry between Thor, Hulk, and Valkyrie, who give humanity to a visual effects-heavy spectacle that finally makes good on Thor’s title of God of Thunder. But it’s also a film fragmented by its clear preference for its B storyline (Sakaar) over its A storyline (Asgard). Thor: Ragnarok’s desire to go for the gag also hurts the movie in a few key serious moments that deserved to pack more punch than they did – Jim Vejvoda Black Panther – 9 Black Panther delivers the goods as an adventure film, a political statement, and a cultural celebration. It shakes off a sluggish start thanks to a memorable cast of characters going up against Marvel’s best-realized villain in almost a decade. Some of the vibrance is drained by cartoonish visual effects that endanger the very human feel of the story, but the emotional weight of its themes and the cast’s compelling performances ultimately keep the film on track. Overall Black Panther is an exciting step forward for the MCU – Jim Vejvoda Avengers: Infinity War – 9 Using the strength of its powerful and interesting villain to set the stakes higher than ever, Avengers: Infinity War successfully brings together the past 10 years of Marvel movies into a largely effective cocktail of super-heroic dramatics. The fact that it manages to give nearly every member of its admittedly overstuffed cast at least a moment to shine is its greatest feat. Sure, it ends on a cliffhanger, but those final moments elevate the entire series in a poetic, if horrific, coup de grace – Scott Collura Ant-Man and the Wasp – 8.4 Boasting some of the most creative action scenes and finely-calibrated comedy in the Marvel universe so far, Ant-Man and The Wasp doesn’t reinvent the wheel, but it certainly knows how to make the ride even more fun. After the doom and gloom of Infinity War, this savvy sequel is a welcome change of pace, and a reminder that the MCU is malleable enough to tackle just about any genre and tone without losing its sense of identity. Needless to say, we’re eagerly ant-icipating Ant-Man and the Wasp’s next outing – Laura Prudom Captain Marvel – 8.3 Captain Marvel manages to take the best ideas of early MCU origin stories like Iron Man and Thor and use them to form something that feels both familiar and fresh. It can be a bit on-the-nose at times, and occasionally has to fast-track its exposition in ways that can feel slightly clunky, but what it lacks in grace it makes up for in charm. Brie Larson's stellar performance gives Carol Danvers a vibrant, joyful life that will fit right into the future of the MCU, whatever that future may hold – Meg Downey Avengers: Endgame – 9.5 Avengers: Endgame is easily the Marvel Cinematic Universe’s most ambitious, emotional, and affecting film to date, somehow managing to tie up more than a decade of storytelling in a confident (and mostly coherent) climax - a hurdle that many other blockbuster franchises have stumbled over in their final runs. It will inevitably provoke years of spirited debate among fans, and an overreliance on messy CGI action blunts some of its impact, but in terms of pure heart, Endgame holds nothing back. This may not have been the only way for Marvel to end the first chapter of its sprawling superhero saga, but when faced with 14,000,605 possible outcomes, it manages to be a surprising and satisfying one – Laura Prudom Spider-Man: Far From Home – 8.8 Spider-Man: Far From Home is a grandly entertaining culmination of the MCU wall-crawler’s journey so far. Thanks to its sweet humor, clever commentary, and deft action set-pieces, Far From Home continues the journey of Peter Parker from kid hero to Tony Stark’s successor. The movie sets the table for some exciting new adventures ahead for Spider-Man and his place in the MCU, pitting him against an antagonist who preys on Peter Parker’s fears and insecurities in ways no other villain quite has yet. Far From Home ends Marvel's Phase Three with a hell of a bang, thrusting its young wall-crawler into a treacherous but hugely exciting new era – Jim Vejvoda Black Widow – 7 Marvel’s long-awaited Black Widow film shakes up the classic superhero movie form. Styled like an espionage thriller, the film digs into Natasha Romanoff’s mysterious past as a trained assassin — opening up about her “family” and introducing an inventive villain, Taskmaster. But while the film is plied with eye-catching action sequences, it struggles to strike a balance between action and family drama, and reinforces some of Marvel’s tired tropes of women superheroes. It ultimately captures Natasha as a formidable fighter with unshakeable morals, making her inadequate Endgame send-off all the more bittersweet – Nicole Clark Shang-Chi and the Legend of the Ten Rings – 8 Director Destin Daniel Cretton skillfully connects Shang-Chi’s personal stakes with the larger MCU by way of an emotionally complex villain, a stellar cast with fantastic chemistry, and incredible action sequences. The visuals of a magical world like Ta Lo could look more uniform, and the lack of lore – seemingly withheld for future MCU reveals – is frustrating. But these shortcomings aren’t glaring, as the rest of the movie has so much to offer. Shang-Chi and the Legend of the Ten Rings carefully avoids the usual Asian-versus-Asian-American cultural expectations of dealing with grief and assuming responsibility by forgiving generational sins and claiming a future where destiny and choice can coexist – Francesca Rivera Eternals – 7 Eternals is huge. Centuries worth of stories and a whole team of vastly different heroes are condensed into a visually stunning and impeccably acted film. The relationships of these complicated characters keep things as fresh as they can, but the story gets unwieldy when it shifts into a cosmic scale. Had it kept the narrative closer to home, it would have played better as a standalone film, but it wouldn’t have felt like the grand Eternals introduction into the MCU had that been the case. Director Chloé Zhao was met with an impossible challenge that she took on with grace, skill, and her trademark jaw-dropping scenery – Amelia Emberwing Spider-Man: No Way Home – 8 Spider-Man: No Way Home hits all the right notes as the MCU's latest entry. Its impact on the universe as a whole, as well as the overall emotional beats, all feel earned. Stellar performances meet what feels like a Saturday morning cartoon rife with all the devastating punches we've come to expect from this sneaky universe. Though it struggles with some tired superhero tropes, everything else about it will leave fans grinning ear-to-ear – Amelia Emberwing Doctor Strange in the Multiverse of Madness – 7 Are there aspects of Sam Raimi’s Doctor Strange in the Multiverse of Madness that could be better? Definitely. The script is downright hokey sometimes, and there are odd moments that are weird for the sake of it without adding anything to the overall lore or character development. That said, it’s got a score that’s to die for, some rockin’ performances, and fans will never once be bored – Amelia Emberwing Thor: Love and Thunder – 7 Thor: Love and Thunder is largely successful in honoring Thor’s long journey towards self-actualization and rarely falters while keying into the crackling chemistry between leads Chris Hemsworth, Natalie Portman, and Tessa Thompson. It’s essentially the MCU’s first romantic comedy, and plays with those tropes in delightful ways. But while Thor and Jane’s relationship is handled well, Love and Thunder is less deft -- and a lot safer than you’d expect -- in pushing the greater MCU story forward. Christian Bale’s Gorr feels underutilized and Tessa Thompson’s King Valkyrie takes a frustrating back seat, especially as the movie goes on. Taika Waititi’s signature humor and visual style persist from Ragnarok, and are essential to buoying the movie through its cookie-cutter plot. With Hemsworth as enthusiastic an Asgardian as ever, Thor’s future with both love and thunder are bright – Tom Jorgensen Black Panther: Wakanda Forever – 7 Black Panther: Wakanda Forever had to be a sequel to a cultural juggernaut, a tease of upcoming MCU adventures, and of course, a loving farewell. There are stretches where the struggle to balance those mandates scatters the focus of the story, but nuanced and committed performances from the returning cast keep it grounded when it counts. Director/co-writer Ryan Coogler’s efforts are at their most powerful when Wakanda Forever is in conversation with the loss of T’Challa – of Chadwick Boseman. The specifics of Wakanda Forever’s long-winded plot will likely leave little impact, but that doesn’t stop the new Black Panther from standing tall – Tom Jorgensen Ant-Man and the Wasp: Quantumania – 7 Ant-Man and the Wasp: Quantumania has just enough entertaining moments and a heartfelt family story, plus knockout performances in Michelle Pfeiffer’s Janet van Dyne and Jonathan Majors’ Kang the Conqueror, to make up for its more underdeveloped aspects. The exploration of its central themes, new characters, and the Quantum Realm itself only goes skin deep, leaving it feeling high on spectacle but low on substance. Even so, Quantumania works as a culmination of the Ant-Man series, a way to start things in motion for Phase 5, and a promising roadmap of where the Multiverse Saga is going – Joshua Yehl Guardians of the Galaxy Vol. 3 – 8 The Guardians of the Galaxy deliver their swan song in Vol. 3 and it’s a rockin’ good time. Through Rocket’s tragic origin story we’re given a new appreciation for this whole family of lovable malcontents. And even though the plot has a bit too much going on, some of the humor feels stale, and Adam Warlock was woefully underused, the cast’s incredible chemistry and James Gunn’s soulful style remain unlike anything else in the MCU, and this movie sends them out on an emotional and action-packed high note – Joshua Yehl The Marvels – 8 The Marvels is a triumph. Its depth can be seen not just through its characters, but through its story as it explores war's complicated fallout; the difficulty of being a human when you are perceived as a monolith; and the hilarious and complicated virtues of family. Both funny and heartfelt, Nia DaCosta’s MCU debut will have you asking when she and her leading ladies are coming back immediately after the credits roll. It’s a pity that the villain isn’t given much to do, though – Amelia Emberwing Deadpool & Wolverine – 7 Deadpool & Wolverine is an outrageous, consistently funny superhero comedy that succeeds largely thanks to the contagious enthusiasm of leads Ryan Reynolds and Hugh Jackman, and a surprisingly classy perspective on superhero movie history. Wade and Logan’s profanity-laced adventure forces the MCU farther out of its comfort zone than it’s been in years, even though old and increasingly frustrating issues like forgettable villains and a barely there plot show that breaking the fourth wall isn’t always enough to solve a movie’s foundational problems – Tom Jorgensen Captain America: Brave New World – 5 Captain America: Brave New World feels neither brave, nor all that new. Recycling The Winter Soldier’s political thriller structure (and even specific plot points) is no way to set Sam Wilson apart from Steve Rogers on the big screen, but the actors are here to save the day. Anthony Mackie’s Cap may finally be the undisputed Star Spangled Man with a Plan, but that chip on his shoulder isn’t going anywhere anytime soon and Mackie brings each side of Sam’s personality to life well against seasoned scene partners like Harrison Ford, Carl Lumbly, and Tim Blake Nelson – Tom Jorgensen Thunderbolts – 7 Thunderbolts* is the most solid the sacred timeline has felt in a little while, providing an adventure befitting its overlooked title characters. While it very capably dabbles in a darker tone – touching on the mental health of heroes and villains alike – the filmmakers struggle to balance that dabbling with a snappy, comedic energy. While the movie as a whole left me feeling like it was a downer on the balance, it’s at least the good kind of downer, filled with characters I’m looking forward to seeing again – Clint Gage The Fantastic Four: First Steps – 7 With The Fantastic Four: First Steps, Matt Shakman directs a film that’s for sure interesting to look at even…",
+   "title_en": "Every IGN MCU Movie Review",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.7
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/new-narnia-the-magicians-nephew-trailer-shows-meryl-streeps-aslan-singing-narnia-into-life",
+   "title": "New Narnia: The Magician's Nephew Trailer Shows Meryl Streep's Aslan Singing Narnia Into Life",
+   "published_at": "2026-12-15T13:05:54Z",
+   "excerpt": "Netflix has released a new trailer for Narnia: The Magician's Nephew, showing how Meryl Streep’s Aslan sings Narnia itself to life for the first time.",
+   "content_text": "Netflix has released a new trailer for Narnia: The Magician's Nephew , showing how Meryl Streep’s Aslan sings Narnia itself to life for the first time. The Magician's Nephew is an adaptation of C. S. Lewis’ 1955 children's fantasy novel of the same name, directed by Greta Gerwig. It is the prequel to The Chronicles of Narnia set across multiple worlds. In the new trailer, we see Digory (David McKenna) and Polly (Beatrice Campbell) stumble through a hidden tunnel linking their attics into the forbidden study of Digory's Uncle Andrew, played by former Bond, Daniel Craig. Uncle Andrew is a self-proclaimed magician whose reckless experiments with magic rings send Digory and Polly into other worlds. But the highlight of the trailer - or what will certainly be the big talking point - is a first look and listen of Meryl Streep’s Aslan, who sets our young heroes on their journey across worlds. \"Welcome... to Narnia,\" Aslan says. \"This is where your journey begins. But beware... you have awakened evil.\" Then: \"It is time to fulfill your destiny. You can save Narnia.\" As for the worlds we'll visit, first up is the Wood Between the Worlds, which is described as a “hushed forest of pools that open onto other universes.” Then there’s the dying world of Charn, where they wake Jadis (Emma Mackey), the last queen of a fallen kingdom, who is hungry for a new world to rule. “An epic tale of friendship, courage, and the enduring battle between good and evil, Narnia: The Magician’s Nephew is a big-screen adventure that invites audiences of all ages to discover that magic is all around us, if we take the time to see it,” Netflix said. Narnia: The Magician’s Nephew has a global theatrical release set for February 12, 2027. “I was a child when I first read The Magician’s Nephew, and I fell in love with the gorgeously improbable but completely brilliant concept of a cosmic lion singing the world of Narnia to life,” Gerwig said. “I didn’t know that I would grow up to make films, but a universe built out of music is an idea that has always lived in my heart. It is the honor of a lifetime to be asked to imagine it into being. Because of C. S. Lewis’s The Chronicles of Narnia, I believed in magic and hidden worlds and adventure. I believed that anywhere could be enchanted, and that anyone could be swept up into an epic. That wonder and awe was available to everyone, even ordinary people like me… It transformed me.”",
+   "title_en": "New Narnia: The Magician's Nephew Trailer Shows Meryl Streep's Aslan Singing Narnia Into Life",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.7
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/sick-of-running-away-from-the-cops-in-gta-6-just-spray-everyone-with-poop",
+   "title": "Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop",
+   "published_at": "2026-12-15T12:22:48Z",
+   "excerpt": "In what might be the funniest GTA 6 discovery yet, the best way to rob a jewellery store is to cover it in manure.",
+   "content_text": "In GTA 6 , the best way to evade the cops is by not alerting them in the first place. Once they're on your trail, they can be difficult to shake. Of course, it's also very easy to get someone to call them, so if you're robbing a jewelry store or a bank, you can practically guarantee that it'll end in a high-speed chase. However, one thoughtful GTA 6 player may have found a way to guarantee that you can pull off any robbery you want without anyone alerting the police. You won't even have to bring along a partner for crowd control, as this method gets rid of the NPCs and gives you as much time as you need to pick up the goods. The secret weapon? Manure. YOU CAN USE MANURE TO ROB ANY STORE IN GTA 6! This SECRET Trick Lets You Loot Everything With NO COPS! 😳🔥 #GTA6 #GTAVI #GTA https://t.co/4XhzP36ZnI — Millzaa (@Millzaatv_) December 13, 2026 Yes, you read that right. A strat being shared around by content creator Millzaa has given us our most unique — and digusting — robbery meta: spraying a store with manure until everyone runs out screaming. I tested this out myself, and was blown away by how well it works. Just find some manure (there's plenty right next to the tractor in the farm north of Belville), and then drive it back into the city. Find a target, and start spraying. As long as some of the manure lands in the store, patrons, clerks, and security guards alike should all come rushing out. That leaves the storefront completely empty, but still unlocked, so you can walk right in and start stealing. Be sure to disable the security alarm before you start stealing, otherwise that might summon the police. This might mean quickly knocking out a security guard in the back who was blissfully unaware of the poop incident on the shop floor. But with that done, you have zero witnesses to report the crime, and no alarm system to alert the cops. They weren't even called when I left, unlike other robberies without witnesses — it really was the perfect crime. Honestly, the hardest part of this is the set-up. The tractor that Millzaa recommends picking up is a bit out of the way, in the farms north of Belville. Worse yet, the nearest jewelry store to the tractor didn't seem suited for the job, since the entrace area was quite large and full of pedestrians. Hitting them with the tractor would absolutely get the police called. But don't let that put you off, just keep going until you find a store with an entrace right up close to the road, and you're all sorted. Alas, this is one of those things I can see being made harder in updates. As fun as this is, it all hinges around the fact that spraying the streets of Vice City with manure is not, currently, considered a crime. I even did it in front of a cop, and he didn't care. I do think that warrants one star, at least. Just in case it's taken away from us soon, I thoroughly recommend you try this out. I'm yet to see if the same thing works in banks, but if so, that could be an easy money maker. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
+   "title_en": "Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.5
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/star-lord-actor-chris-pratt-outlines-vision-for-guardians-of-the-galaxy-4",
+   "title": "Star-Lord Actor Chris Pratt Outlines Vision for Guardians of the Galaxy 4",
+   "published_at": "2026-12-15T11:47:18Z",
+   "excerpt": "Star-Lord actor Chris Pratt has outlined his vision for Guardians of the Galaxy 4, should Marvel Studios move forward with it.",
+   "content_text": "Star-Lord actor Chris Pratt has outlined his vision for Guardians of the Galaxy 4, should Marvel Studios move forward with it. In October, Pratt confirmed that Star-Lord's return to the MCU was actively being figured out , three years after his last appearance, in Guardians of the Galaxy 3 . That movie ended with a mid-credits promise: “The legendary Star-Lord will return.” Given Guardians of the Galaxy writer and director James Gunn has left DC Studios, where he was spearheading the rebooted DC Universe, some are wondering if Pratt and Gunn will now join forces once again on another sequel. While we wait to find out, Pratt has described what he would like to see from Guardians of the Galaxy 4, which in his mind would revolve around Star-Lord/Peter Quill. Warning! Spoilers for the end of Guardians of the Galaxy 3 follow. Speaking to SiriusXM , Pratt said he’d be interested in seeing Peter Quill adapt to being on Earth having spent the last 30 years in space, which he said would offer plenty of opportunities for laughs. “Well listen, we ended the third Guardians of the Galaxy movie, and they said, ‘The legendary Star-Lord will return.’ And now of course, at the end of that — spoiler if you haven’t seen all three of the Guardians of the Galaxy movies — but at the end, the Guardians of the Galaxy move off and they leave Star-Lord back at home to reconcile with his grandfather and focus on that relationship,” Pratt said. “And so now he’s back on Earth that last time we saw him. And so, I’d be curious to see what that means for him. Because if he was a boy in 1989 and left Earth, and then came back in like 2020-something, the world has changed a great deal. And I think that would make for a really nice fish out of water kind of a story for a guy. “I like the idea of Star-Lord being on Earth, trying to explain to people where he’s been for 30 years and talking about a giant talking tree and a raccoon with a gun, and they’re like, ‘Yeah bro! I’ll bet!’” “I think there’s a kernel of comedy there.” It’s easy to see that sort of set-up paying off, although it’s unclear how the other members of the Guardians team would fit in. Would they turn up on Earth as part of some catastrophic, galaxy-threatening event? Would the original actors behind those characters reprise their roles? None of the Guardians are confirmed for Avengers: Doomsday — out this week — nor next year’s Avengers: Secret Wars, although there’s plenty of speculation about Star-Lord in particular making an appearance of some kind. If so, could that set up Guardians of the Galaxy 4? Just this week, Marvel Studios boss Kevin Feige said he was open to bringing James Gunn back to direct more Marvel movies after his DC Studios exit. \"Yeah, of course,\" Feige said when asked the question by New Rockstars . \"All I'll say is, I love James,\" Pratt told Moviezine a few weeks ago. \"He directed all three [Guardians of the Galaxy movies], and that's pretty rare in those types of trilogies, to have the same director through all three. If he wanted to come back and bring it back, man. I would love that.\" While you wait to find out, here’s when Avengers: Doomsday reviews are set to drop . Photo by Axelle/Bauer-Griffin/FilmMagic.",
+   "title_en": "Star-Lord Actor Chris Pratt Outlines Vision for Guardians of the Galaxy 4",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.5
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/foot-locker-holiday-gift-ideas-for-him-2026-adidas-vans-nike-more",
+   "title": "Find the Perfect Gift for Him From Foot Locker's Holiday Collection, Including Vans, Nike, Adidas and More",
+   "published_at": "2026-12-15T01:44:48Z",
+   "excerpt": "",
+   "content_text": "Editor's Note: This article is sponsored by Foot Locker. Finding the perfect gift for men can be a challenge, and buying clothes he'll actually wear can be even harder. Thankfully, Foot Locker has put together a helpful gift guide for men as part of its holiday collection , highlighting the most popular shoes, apparel, and accessories that are sure to make him smile. We've handpicked some of our favorites from top brands below to help with your holiday shopping this year. Shop All Men's Gift Ideas at Foot Locker Foot Locker has put together a gift guide of over 1,000 items that men are sure to love, from classic Jordans to modern shoes, and everything in between. Click the link above to shop the full sale. Nike Dunk Low Retro You can never go wrong with a pair of Nike Dunks. Available in a variety of different colorways, the Nike Dunk Low Retro is a timeless sneaker that looks good with just about anything. Nike Dunk Lows feature a lightweight and durable design, sheened overlays, and that classic Nike swoosh on the side. Adidas Originals Samba Old habits die hard, and the Adidas Samba has been a staple in many wardrobes dating back to its debut in the 1950s. It mixes leather and seude to provide a nice contrast in materials, with colors inspired by 80's Japan editions. Pick this shoe if you want someting you can easily dress up or dress down with any outfit. New Balance 9060 The New Balance 9060's are chunky sneakers, inspired by the looks of the early 2000s, making them a timely pick for today's fashion trends. The 9060s blend a mesh upper with pigskin suede to create a lightweight, breathable shoe that still looks great. The dual-density midsole provides necessary support and all-day comfort that are loved by kids and dads alike. More Gift Ideas There's plenty more to love with Foot Locker's holiday gift guide. You can also browse the kid's section and all women's gift ideas, including these blinged-out Sambas that IGN's Lindsey Salzer is loving and may gift to herself for Christmas: You can also find some great stocking stuffers like socks and hats which are always a safe bet.",
+   "title_en": "Find the Perfect Gift for Him From Foot Locker's Holiday Collection, Including Vans, Nike, Adidas and More",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/heres-when-avengers-doomsday-reviews-will-go-live",
+   "title": "Here's When Avengers: Doomsday Reviews Will Go Live",
+   "published_at": "2026-12-15T01:20:03Z",
+   "excerpt": "Avengers: Doomsday is almost upon us. Here’s when the review embargoes lift so you can know when to check out what we thought of the film, or avoid potential spoilers on social media until you see it for yourself.",
+   "content_text": "Avengers: Doomsday is almost upon us. Here’s when the review embargoes lift so you can know when to check out what we thought of the film, or avoid potential spoilers on social media until you see it for yourself. Marvel’s next big movie hits theaters on December 18, 2026. In what’s expected to be the biggest Avengers film since Infinity War, oodles of superheroes are linking up to put a stop to Dr. Doom and his gaggle of Latverian witches as the multiverses collide. Thus far, the plot of Doomsday has been kept under wraps, with the Russo brothers even penning an open letter to fans asking them not to spoil things for others. However, for those who want to know IGN’s impression of the movie — or at least know when social media might become a metaphorical spoiler landmine — here’s the dates and times to watch out for: Avengers: Doomsday - when reviews go live: Social Embargo: Lifts December 14 at 10pm PT / 1am ET Review Embargo: Lifts December 15 at 3pm PT / 6pm ET As always, IGN will have our review ready to go as soon as the embargo lifts on Tuesday, December 15. However, social impressions will start popping up in the hours before then, so if you’re keen on coming into the movie completely unspoiled, it might be best to take a brief sabbatical from Twitter for a few days. It’s safe to say that expectations for Doomsday are high. Marvel and Sony knocked it out of the park with Spider-Man: Brand New Day , which broke box office records and was even re-released in theaters with new footage, alongside Endgame Encore , ahead of Doomsday’s release. Doomsday itself has already experienced massive demand for ticket sales, to the point where the AMC app even suffered a slowdown as fans rushed to secure their seats. Marketing for the movie is at its peak, sparking a few viral moments online that you might’ve already seen (my favorite is the GIF of Anthony Mackie spanking himself with a pizza paddle ). For those who want to come into Doomsday fully prepared, it might be a good idea to watch this comprehensive list of 15 movies recommended by Marvel (though Joe Russo says only one film and one TV series are absolutely necessary). You can also whet your appetite with the handful of Doomsday clips that Marvel has released ahead of the movie’s release — though some fans are understandably annoyed at this, hoping to experience it all unspoiled. Avengers: Doomsday releases in theaters on December 18, 2026 with a runtime of 2 hours and 45 minutes. The next Avengers film, Secret Wars, won’t release until a year later, but we do know that Doomsday will act as a setup for it. Production for this project has actually already begun , though it won’t officially kick off until early 2027.",
+   "title_en": "Here's When Avengers: Doomsday Reviews Will Go Live",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
+   "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
+   "published_at": "2026-12-15T00:43:38Z",
+   "excerpt": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps.",
+   "content_text": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps. Speaking with IGN , Infinity Ward co-studio head Jack O'Hara revealed that the team considered leaving Shipment out of this year's game. The map has been a core part of the franchise since its debut in 2007 with Call of Duty 4, but has gotten an extra amount of love in the last seven years. It's been at the core of Infinity Ward's rebooted Modern Warfare saga, with playlists being dedicated to exclusively that map. With Modern Warfare 4 , O'Hara thought it may be wise to leave Shipment behind so they can move forward with new ideas; however, the team recongized that this could divide players who have come to love the compact map. “With Call of Duty, you're always in this mix of chasing something completely new,\" said O'Hara. \"And we have one of the biggest video game audiences in the world, I can safely say. And in that, there are the people who really want something brand new with every single Call of Duty. There's the people that are coming back because it is familiar and you're always trying to ride that fine line of both familiarity and the innovator's dilemma of let's innovate every year, let's refresh the game, and all the rest. “So when it comes to the maps, it's a bit the same where there is a broad swath of different tastes out there of people who want the small lanes, three lane maps, things that are more organic and not three lanes. And we see that there's definitely maps that are popular, maps are not popular.\" Some believe Shipment is abused by fans for camo grinding, but O'Hara downplayed that theory, noting that large groups of fans keep playing the map even after they unlock everything. \"I actually went to try and find some of those people and asked them, ‘Why do you keep [playing Shipment?’] And they're just kind of like, ‘I just enter this state of flow and it's familiar. It's like a warm blanket. I put it on, it's Shipment and it's fu**ing awesome.’ And then somebody else behind them will be like, ‘I hate that thing.’ So I have to acknowledge the divisiveness of it for sure, but it is a myth that people are just doing it to grind camos. [For] some people, that is what they enjoy. They enjoy those very small experiences where it's just live, die, repeat over and over and over again.” Some fans believe Shipment is inherrently bad for Call of Duty, as it has also inspired other small, tight maps where chaos reigns. There's a fear that it has led to too much of a focus on mindless fun and has crippled level design, the development of challenges, and more. Either way, it sounds like Shipment has at least one more year in the Call of Duty cycle. Will it be in Infinity Ward's next game several years from now? We'll have to wait and see.",
+   "title_en": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/i-didnt-know-what-the-hell-was-going-on-avengers-doomsday-cast-share-their-real-feelings-about-kai-cenats-viral-twitch-stream",
+   "title": "'I Didn't Know What the Hell Was Going On' — Avengers: Doomsday Cast Share Their Real Feelings About Kai Cenat's Viral Twitch Stream",
+   "published_at": "2026-12-15T00:38:04Z",
+   "excerpt": "The cast of Avengers: Doomsday opened up about their experience being on Kai Cenat's viral Twitch stream.",
+   "content_text": "Kai Cenat sparked a viral debate on December 12, 2026 when the cast of Avengers: Doomsday showed up on his Twitch stream. This was the grand finale of Kai’s Marvel movie marathon , which saw the streamer watch 15 films with his audience in the lead-up to Doomsday. Normally, watching major films like this would result in an instant copyright strike on a streamer’s channel; however, this was an official collaboration with Marvel that had been \"years in the making.\" Names like Marvel Studios boss Kevin Feige and actors Simu Liu, Anthony Mackie, James Marsden, and Robert Downey Jr. crowded into Kai’s streaming space, which had been renovated to resemble Dr. Doom’s Latverian throne room. While things started off normal enough, the broadcast took an awkward turn when Kai failed to wrangle his gaggle of A-List talent, causing him to shout “shut the f**k up!” at his famous guests. At the end of the stream, Robert Downey Jr. — who has traded in his Iron Man armor for Dr. Doom’s metal mask — began furiously mashing buttons on Kai’s keyboard in a hilarious (if scripted) finish. And while the broadcast certainly did its job in going viral, most onlookers couldn’t help but feel that Kai’s skills as an interviewer were lacking. The general sentiment on social media was that the stream was “awkward,” while some found Kai’s behavior towards his guests “disrespectful.” Luckily, fans didn’t have to wait long to hear what the actors actually thought about the experience; Pop Base quizzed them about the ordeal during a subsequent interview, where the actors seemed equal parts optimistic and confused by the whole thing. “I didn’t understand it,” Anthony Mackie admitted. “When I don’t understand something I try to get out of the way and observe because I didn’t know what the hell was going on. It was very interesting to see, like, as a human. It was an interesting experience to witness. Like, this is how you know your future is behind you. …Times are a-changing.” The cast of ‘AVENGERS: DOOMSDAY’ reacts to appearing on Kai Cenat’s livestream. https://t.co/LI0qmLgmgl — Pop Base (@PopBase) December 14, 2026 Sebastian Stan described the stream as a “party or a funeral,” while Vanessa Kirby explained that this was the first time in a while that much of the cast had actually been in the same room together. Channing Tatum revealed that they were all busy catching up — something that likely attributed to Kai’s frustration when they wouldn't pipe down. Other Avengers actors, however, were more familiar with the world of live streaming. Simu Liu — who made an unexpected appearance on IShowSpeed’s 2024 Singapore tour and congratulated the influencer on his success — described Kai’s stream as “actually really fun,” saying he “just really respects what he and streamers like [IShowSpeed] are doing.” “My little brothers and sisters grew up on him, watching his stuff,” Letitia Wright added later. “So that’s how I know about Kai. But he’s also culturally just important and just an amazing human being. And he got my number after we chopped it up. Yeah, it was cool. And then my little sister was like, ‘You were on Kai Cenat’s stream!’” Channing Tatum also admitted to being a fan of Kai Cenat, saying he watches the streamer’s clips with Druski occasionally. The split between streamer-savvy and completely unaware seemed to be somewhat down the middle, but the cast members who Pop Base interviewed appeared mostly optimistic about the experience, if a bit baffled. What’s more, Letitia Wright teased that fans could see more of her on Kai's streams in the future. Avengers: Doomsday releases in theaters on December 18, 2026. For more tea from the Doomsday cast, check out what Anthony Mackie and Simu Liu had to say about one of their castmates wearing a fake butt.",
+   "title_en": "'I Didn't Know What the Hell Was Going On' — Avengers: Doomsday Cast Share Their Real Feelings About Kai Cenat's Viral Twitch Stream",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+   "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+   "published_at": "2026-12-15T00:17:02Z",
+   "excerpt": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
+   "content_text": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months. Over on X, Vogel responded to a tweet from someone contemplating about how GTA 6 took about a decade to make and wondered how quickly AI could do the same job. In Vogel's opinion, it's all within reach for AI, and could be done in a matter of months. \"You’d probably want to start in February or March and then ship a few months later,\" said Vogel. \"Human validation of fun with a game of that size is probably the only thing that will require [a] meaningful number of people.\" In response to an unknown post from a privated user, Vogel added : \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI. On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe. I’m leaving a few months after to hone the fun, and with a large enough fleet of agents and hardware, you should be able to iterate on the whole game holistically and very quickly.\" As you might imagine, this elicited a wide range of responses from both fans and industry insiders. For starters, many were quick to point out that the only reason AI could maybe achieve this would be because it is simply copying GTA 6, rather than simply making something new. Is that as valuable or even interesting if there's nothing pushing it forward? GTA 6 is exciting because of its depth and possibilities; it feels fresh and innovative. But if AI is just stripping it for parts, it may not be as exciting. \"The features aren’t out of the reach of AI,\" responded video game developer David Goldfarb . \"Making them into a coherent masterpiece like GTA 6 is. You should think about how you frame these statements.\" Others noted that GTA 6 pokes fun at AI, even boasting an in-game version of an AI service called \"Slop.AI.\" Rockstar Games has taken a lot of pride in not using generative AI to build GTA 6, with Take-Two Interactive CEO Strauss Zelnick saying earlier this year that he considers it \"laughable\" that anyone thinks they could press a button and pop out something as successful as GTA 6. \"These tools may help you create assets, but that won’t help you create hits,\" he said at the time. \"There are loads of assets out there now. It doesn’t matter if you push a button to create an asset, or it takes you six weeks, at the end of the day, you have an asset. And thousands of mobile games are launched every year, and there are a handful of hits.\" He added: \"The notion that somehow new tools would allow an individual to push a button and generate a hit, market a hit, and bring it to many millions of consumers around the world — it’s a laughable notion,\" Zelnick said. \"It’s just never been the case with entertainment.\" Lucia actress Manni L. Perez also celebrated the human creativity behind GTA 6 during her acceptance speech for best performance at The Game Awards . \"Seeing how great of this cultural phenomenon GTA has become, I truly believe that it's a testament of what happens when actual artists – real people, real creatives – come together and collaborate on something,\" she said. \"Not just systems, not just AI, but people. And Rockstar has 5000-plus employees that I've got to work with – the privilege of working with – and I've seen these people work tirelessly day in and day out to make sure that this game was done. Eight years, so I want to say thank you to them, because watching their love for video games and passion made me come to work every day. So without them, I would not be up here.\" Epic Games has been on an AI arc in recent months and years, prompting no end of fan frustration with the company. CEO Tim Sweeney has been a vocal advocate of AI on social media and has begun implementing it across the studio, with some suspecting it's already being used in Fortnite . The Epic Games Launcher was recently revamped , an effort that was achieved through vibecoding, meaning it was built by AI. And perhaps most notably, Epic Games has reportedly instructed its staff to use AI prominently in the development of its upcoming Star Wars x Marvel shooter . Whether that leads to something that compels fans remains to be seen.",
+   "title_en": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/xfinity-holiday-sale-2026",
+   "title": "Lock in Fast Wireless Internet for Five Years With Xfinity’s Holiday Discounts",
+   "published_at": "2026-12-14T23:50:00Z",
+   "excerpt": "Get 300Mbps for $45/mo or 1Gbps for $60/mo with up to $200 prepaid card and Peacock Premium",
+   "content_text": "Editor's Note: This article is sponsored by Xfinity. Gaming calls for a solid internet connection. From staying online during competitive online shooters to downloading the next great RPG (and every 100GB update that comes out thereafter), gaming is no longer the insert-cartridge-and-start-playing process that it once was. As a result, bad Wi-Fi or a slow, spotty connection can really put a hamper on gaming nowadays. Fortunately, Xfinity is here to help out with a holiday discount that can get you up to speed and let you lock in competitive prices for the next five years. Xfinity Wi-Fi Starting at $45 per Month Plus Extra Signup Perks With this deal, you can grab a 300Mbps plan with for just $45 per month. That price is locked in for five years, too, but you retain the option to cancel at any time you want. With a 300Mbps connection, you can get the 210GB GTA 6 download in a bit over 90 minutes. Compared to sub-100Mbps plans, that’s the difference between making dinner while you wait for the download to finish and watching the whole night pass by before the download finishes. Xfinity also offers a 1Gbps plan locked for the same five years for $70/month. At that speed, you’re looking at closer to a half-hour to download GTA 6, so you might opt for a microwave meal instead. The value on offer here isn’t limited to just the internet connection, either. These Xfinity plans include Wi-Fi equipment, so you can get fully connected without needing to buy more hardware. Xfinity is also including a free line for a year on Xfinity Mobile, so you can stay connected on the go as well. The 300MBbps plan includes a bonus $100 Visa Prepaid Card as an introductory perk. If you opt for the Gigabit plan, Xfinity upgrades this to a $200 Visa Prepaid card and two years of Peacock Premium, which is worth $12.99/month on its own and makes the upgrade an easier choice. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok",
+   "title_en": "Lock in Fast Wireless Internet for Five Years With Xfinity’s Holiday Discounts",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/the-lord-of-the-rings-fans-react-as-the-hunt-for-gollum-teases-a-return-to-middle-earth-on-the-big-screen",
+   "title": "The Lord of the Rings Fans React as The Hunt for Gollum Teases a Return to Middle-earth on the Big Screen",
+   "published_at": "2026-12-14T23:49:59Z",
+   "excerpt": "The internet has a lot of thoughts about the first Lord of the Rings: The Hunt for Gollum teaser – and they're actually quite happy about it.",
+   "content_text": "The internet has a lot of thoughts about the first Lord of the Rings: The Hunt for Gollum teaser – and they're actually quite happy about it. Earlier today, Warner Bros. (now part of Skydance ) published an official look at its first big-screen, live-action Lord of the Rings film in more than 12 years. In addition to bringing back more than a few returning actors and their characters, the Gollum-focused movie introduced an assortment of new faces that were created just for this story. Nobody was sure how exactly the prospect of a return to Middle-earth might go over with the readers and watchers who have spent decades obsessing over J.R.R. Tolkien's work, but the reaction online – at least so far – has been mostly positive. It's the look and feel that has earned director Andy Serkis (who is, of course, also playing Gollum) the most praise, with much of The Lord of the Rings community `saying they are \"cautiously optimistic\" to see more. @warnerbros My reaction while watching the trailer: https://t.co/kCne1yuzoA — Mollie Smith (@Molliestake87) December 14, 2026 \"Practical effect orcs are a good sign, happy to see that,\" one Reddit user said , echoing the thoughts of many others. \"Aragorn casting also looks better than expected. I will be cautiously optimistic until the official trailer is released.\" \"Not going to lie, this is the best a Lord of the Rings movie or show has looked since the originals,\" another fan on X/Twitter said . \"I’m actually cautiously optimistic about this one.\" The Lord of the Rings: The Hunt for Gollum turns back the clock to before Frodo's journey to Mordor. Instead, the mind of its title character is the focus, with young versions of familiar faces back to ensure Sauron doesn't learn the location of the One Ring. AI-enhanced de-aging aside , most fans were thrilled to hear actors like Ian McKellen (Gandalf), Elijah Wood (Frodo), and Lee Pace (Thranduil) would be reprising their roles, but uncertainty started to set in when Warner Bros. revealed who would not be returning. watched the hunt for gollum trailer https://t.co/yEk1Ijk9Tl — tyler ☠︎︎ (@kingofbrethren) December 14, 2026 Specifically, Viggo Mortensen, who played Strider / Aragorn in the original The Lord of the Rings trilogy, was not brought back to play his character in The Hunt for Gollum. Playing a younger version of the Middle-earth hero is Fifty Shades of Grey and The Fall's Jamie Dornan. The actor has said it's not his wish to try to outdo Mortensen's performance , but that's done little to offset fans' fear of a new performance. What did help, though, was seeing Dornan in costume, trekking across grassy fields in today's teaser. The consensus seems to be that Serkis picked the right guy for the job, at least based on this first look. With so little of the plot itself revealed thus far, it's hard to say if Dornan can fill Aragorn's big shoes with his performance, but the fact that he at least looks the part is a strong start. (Let's just hope he doesn't break his toe kicking a helmet.) \"Impressed how much they’ve managed to make Jamie Dornan look like a younger Viggo,\" another Reddit user said . \"It’s pretty great casting in a time where most studios seem terrified of recasting instead of de-aging etc.\" I don't get why so many people are surprised that Jamie Dornan looks good as Aragorn. The Aragorn look is very much about the wig, costume and facial hair (see how different Viggo looks without those), lots of actors would look very similar. That said, I think Jamie will be great, he's a good actor by u/MissWeekend in lotr \"This might be the best recasting of all time,\" one X user agreed . \"He's almost a spitting image of Viggo Mortensen.\" One actress representing the side of the newcomers is Anya Taylor-Joy. As announced previously, she's playing the part of Seren, an elf from the Woodland Realm. It was a casting decision that The Lord of the Rings fans already had a lot to say about when it was announced back in June. Now that we've all gotten to see what she actually looks like in all blue wielding a bow, fans generally seem to still be impressed. \"Someone finally looked at Anya Taylor-Joy and said 'you should play an elf,'\" one Reddit user said . \"And they were right,\" another replied . \"She fits the part perfectly.\" genuinely cannot think of a face more suited for a tolkien elf than anya taylor-joy’s like my goddd #TheHuntForGollum https://t.co/qzotiId0xS — ★ (@POPin4k) December 14, 2026 There are, of course, those who aren't quite as thrilled with The Lord of the Rings: The Hunt for Gollum so far. However, most of the biggest complaints as far as we can find seem to be limited to the editing of the trailer itself. Some have criticized the decision to use the Ring for overly dramatic cuts between shots of the movie, though whether that kind of thing is any indication of what the editing in the finished product will feel like is unclear. Meanwhile, some still can't get over the idea of another actor playing Aragorn, with their argument being that an adventure through Middle-earth just won't be the same without Mortensen. We'll learn more about Serkis' return to one of the most famous fantasy universes as we wait for its December 17, 2027, release date. In the meantime, you can read up on every character and actor featured in today's teaser . You can also check out what Peter Jackson had to say in a recent update about another The Lord of the Rings movie in development .",
+   "title_en": "The Lord of the Rings Fans React as The Hunt for Gollum Teases a Return to Middle-earth on the Big Screen",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/audible-holiday-sale-2026",
+   "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+   "published_at": "2026-12-14T23:40:00Z",
+   "excerpt": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
+   "content_text": "Audible's new holiday deal is better than the one we saw during Black Friday and Cyber Mondayl . Starting now and running through December 28, both Amazon Prime and non-Prime members can sign up for four months of Audible Standard for $0.99 per month. In addition to the discounted membership, you also get an extra $20 in Audible credit. This deal is valid for new and previous (currently expired) subscribers, however your mileage may vary (we noticed that some this deal doesn't show up for some account). Afterwards your subscription will convert to $8.99/mo until you cancel. Audible Holiday Deal: 4 Months for $0.99/mo + $20 Audible Credit New and previous subscribers Amazon offers two Audible subscription tiers: Standard and Premium Plus. Standard is a lot less expensive - $8.95 per month compared to $14.95 per month. Standard also gets you access to nearly the same catalog of million plus audiobooks that Premium Plus does. Premium Plus does have an extra \"Plus\" catalog of about 150,000 books. The main difference, however, lies in the credits: Standard gets one free audiobook per month that you can read so long as you maintain your membership . Premium Plus gets you one free audiobook that you keep indefinitely. Unless you really want an audiobook to keep every month, then the Standard subscription is the better deal. Most of the popular audiobook series, including Dungeon Crawler Crawl, Hunger Games, The Stormlight Archive, and more, are available in the Standard collection. You'll save $72 on subscription fees per year not including this discount. Dungeon Crawler Carl audiobooks are on Audible IGN's Jacob Kienlen is a huge fan of the Dungeon Crawler Carl LitRPG series . He's written about many of the books and just recently the series' first ever graphic novel . The books are all currently available as audiobooks, all narrated by Jeff Hays, who is part of Soundbooth Theater. They also all happen to be free to listen to with an Audible membership. Catch up on the latest novel releases, audiobook style Audible is a subscription service that gives you access to over 1.1 million of the best audiobooks without ever having to purchase them. Several best-selling new and recent releases are available in an audiobook format and part of Audible's accessible library. Rebecca Yarros' The Empyrean Series romantasy novels have consistently hit the top of the New York Times' best seller list throughout all of 2025 and they're all available in audiobook format. Sunrise on the Reaping, the latest Hunger Games novel, is narrated by Jefferson White, who you may already know from Yellowstone where he played Jimmy Hudstrom. The audiobook has a listening time of about 12 hours and 48 minutes. If you're looking for something fast-paced and fun, you can also check out Matt Dinniman's popular Dungeon Crawler Carl series. It's currently the bestselling audiobook on Audible right now thanks to excellent narration from Jeff Hays. This new deal will get you the first three DCC audiobooks for only $0.99 . Ever prolific Stephen King released the Never Flinch crime novel in 2025. It's available as a nearly 15-hour long audiobook narrated by veteran Jessie Mueller. If you're a fan of fantasy , check out Brandon Sanderson's Wind and Truth , book five of the popular The Stormlight Archive series. It was released in December of 2024 and runs an epic 63 hours long. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/new-star-trek-series-in-development-for-hbo",
+   "title": "New Star Trek Series in Development for HBO",
+   "published_at": "2026-12-14T23:33:43Z",
+   "excerpt": "Star Trek is getting the prestige TV treatment with a new series in development for HBO.",
+   "content_text": "Star Trek is getting the prestige TV treatment with a new series in development for HBO. As told by a December 14 report from Deadline , president of HBO drama series and films Francesca Orsi has been conducting meetings with potential writers. We already know some of the names bringing this project to life; Chris Parnell, Paramount+'s executive vice president of originals, who Deadline describes as a \"known Star Trek aficinado,\" is reportedly \"very involved\" in HBO's new show. CBS Studios, keeper of the Star Trek IP for TV and producer of all the franchise's television series thus far, has not yet been in these meetings, but is expected to hop aboard at some point. Sources tell Deadline that HBO is looking for a \"fresh new take\" on the legacy sci-fi IP. Established writers with are being considered, though the company is open to pitches from agents. Both writers with sci-fi credentials and those who specialize in work outside of the genre have reportedly been approached for the task. This marks a significant change for the Star Trek IP, which has made its home on Paramount+ for the last nine years. Paramount has been tied to the franchise for much of its 60-year lifetime, having licensed its broadcasting rights in the late 60s. While the exact look and feel of this new Star Trek series has yet to be revealed, HBO is a prestige TV platform home to high-drama, cinematic shows like Game of Thrones and Euphoria. It could be that this \"fresh, new\" take on the beloved sci-fi property leans toward a darker verison of the Final Frontier than what we've seen so far. Deadline notes that Alex Kurtzman, who acted as a guardian of Star Trek on Paramount+ and CBS All Access since 2015, is not involved in HBO's show. He is leaving CBS Studios at the end of December to tackle other projects; he will continue to oversee Strange New Worlds and Starfleet Academy at Paramount+. News of HBO new Star Trek project hits especially hard after the death of Sir Patrick Stewart , who died at 86 years old after a brief battle with Alzheimer's and Lewy Body Dementia in November 2026. Known for portraying Jean-Luc Picard, he recorded his final performance as Charles Xavier for Marvel's forthcoming Avengers: Doomsday , which releases in theaters on December 18.",
+   "title_en": "New Star Trek Series in Development for HBO",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/marvel-has-already-shot-scenes-from-avengers-secret-wars-despite-production-not-starting-until-early-next-year",
+   "title": "Marvel Has Already Shot Scenes from Avengers: Secret Wars, Despite Production Not Starting Until Early Next Year",
+   "published_at": "2026-12-14T22:55:08Z",
+   "excerpt": "Marvel has already shot some scenes for Avengers: Secret Wars, even though the film doesn't officially begin production until early 2027.",
+   "content_text": "Marvel has already shot some scenes for Avengers: Secret Wars , even though the film doesn't officially begin production until early 2027. Marvel pulled off something rather incredible in 2018 and 2019 with two back-to-back showstoppers in the form of Avengers: Infinity War and Endgame. Although they were separate films, they were effectively a two-parter (and were even initially titled as Infinity War Part 1 and 2) and served as a culmination of the MCU at that point. Now, a little over half a decade later, Marvel is seeking to repeat the playbook with Avengers: Doomsday and Secret Wars. Avengers: Doomsday releases this weekend, and Secret Wars will release almost exactly one year from now, but the latter hasn't even entered production yet. This has caused many to fear that it will be delayed , because how could they feasibly shoot, edit, and create all of the VFX for such a gigantic movie in less than 12 months? Well, it turns out, they don't have to. When speaking to New Rockstars , Marvel Studios boss Kevin Feige confirmed that work on Secret Wars has already begun, which will officially start \"full on\" in January. He explained that Marvel Studios is using a method called crossboarding, which is often used in television. In TV, the method allows production to shoot two episodes at once, often for the purpose of using locations, sets, or actors that they may not have access to later down the line. The aim is to be as efficient as possible. It's unclear how much of Secret Wars has already been shot, but given how absurd the cast is for Doomsday, it would make sense to take advantage of the time you have with the actors. Presumably, this would also mean that the VFX teams and editors have had time to piece together parts of Secret Wars. These movies also rely heavily on pre-visualization, a practice that allows filmmakers to make a low-quality version digitally before they shoot. It's a way for filmmakers to, as the name implies, visualize these effects-heavy sequences that they may not be able to produce practically. It also allows them to build the shots out before they get to set, allowing them move quickly. In essence, there's a lot of visual framework for the post-production team to work with before filming begins. As of right now, we have no idea what Secret Wars will entail because we don't know how Doomsday ends. Doctor Doom will return and we will likely see the introduction of Battleworld, which is a fusion of all the different Marvel universes in one physical location. It's home to all kinds of mind-bending chaos, but the MCU always uses the comics as loose inspiration, so we'll have to see how it's adapted for the big screen. We also know of one new cast member for the film: Noah Jupe . It hasn't been confirmed who he is playing, but some have speculated that he could be another X-Men character or a grown-up version of Franklin Richards.",
+   "title_en": "Marvel Has Already Shot Scenes from Avengers: Secret Wars, Despite Production Not Starting Until Early Next Year",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
+   "title": "'I Don't Like the Community' — Rahul Kohli Says Angry Saros Fans Put Him Off of Acting in Video Games",
+   "published_at": "2026-12-14T22:23:01Z",
+   "excerpt": "Rahul Kohli isn’t keen on coming back to the gaming business, admitting that fans’ negative reactions to him starring in Saros put a bad taste in his mouth for future game performances.",
+   "content_text": "Rahul Kohli isn’t keen on coming back to the gaming business, admitting that fans’ negative reactions to him starring in Saros put a bad taste in his mouth for future game performances. 2026 was a big year for British actor Rahul Kohli. On top of being the lead in Housemarque’s Saros, he also played a significant supporting role in Prime Video’s Carrie , a series that received positive reviews from both fans and critics. However, his experience with Saros — or rather, the backlash he received after the game was released — wasn’t nearly as stellar. Speaking with fellow actor Troy Baker (Joel in The Last of Us , among many other prolific roles) on Polygon’s Point it Out , Kohli prefaced that he “loves the medium” of gaming and the freedom that working in motion capture stages affords him as a performer, but he also feels that the gaming community has been “hijacked” by toxic fans who harass developers and performers. “What I’m about to say is — I don’t know if it’s controversial, but I don’t like the community,” he said. “Sorry. I think it’s too much of a battleground. I think it’s unfortunately been hijacked. I think there’s a Venn diagram, like in TV and film there’s a little bit more forward-thinking, progressive [views]. Feels like whenever you put out a game, the audience already has knives out, and if you’re a minority or a woman, they’ve got chainsaws out. “It takes the fun out of it when you have to justify your existence. And here’s the thing: Here’s where I do differ from other people. The first thing someone’s gonna say, is they’re gonna say, ‘We don’t make art for them. You make it for yourself. You don’t make it for the audience.’ I don’t. I make it for the audience. I’ve always wanted to make things to entertain people. So, if I don’t want the people, what am I here for?” Baker offered his own insight on the topic, positing that those types of players aren’t engaging with the art and, therefore, are not the audience for which he and Kohli are performing. “I don’t care about the ones that aren’t listening, right?” Baker added. “I care about the ones that are. And Last of Us 2 taught me that. All the people that were like, ‘I won’t play it. I can’t. I can’t believe they did this. They went woke. They killed Joel. They would never do this,’ I was like, ‘Oh, you’re not the audience. I’m not even talking to you.’ It’s the people that are like, ‘Man, I’m really wrestling with this. I don’t know how I feel about it,’ well let’s lean in. And if I allow myself to fall in love with those people, then I can have a better relationship with them.” That being said, Kohli didn’t completely rule out the possibility of returning to mocap acting in games. When asked if he’d come back to the industry, he said, “Yeah, maybe. We’ll see. I mean, it’s not a big deal, I’m just saying—” “If you never do another game, you’ll be happy, but if the right thing comes along…,” Baker interjected. “Sure, and I have done something since, it just hasn’t been announced yet. It’s not a big deal, I’m just not jonesing to get back to making another game,” Kohli continued. He went on to say that he was “really proud” of Saros, and that his nomination for Best Performance at The Game Awards meant that Housemarque could get some recognition at the year’s biggest industry event. (That award ultimately went to Manni L. Perez for GTA 6 — a game that swept this year’s show with eight total awards.) Kohli isn’t alone in his experience with the gaming space. Deborah Ann Woll was similarly on the receiving end of backlash earlier this year when God of War Laufey was revealed, though she later said that she was “totally unbothered” by the trolls.",
+   "title_en": "'I Don't Like the Community' — Rahul Kohli Says Angry Saros Fans Put Him Off of Acting in Video Games",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/asus-rog-flow-z13-ultra-portable-gaming-laptop-deal-december-2026",
+   "title": "The Powerful and Ultra-Portable Asus ROG Flow Z13 Gaming Laptop Drops to as Low as $1,700",
+   "published_at": "2026-12-14T22:00:00Z",
+   "excerpt": "This 2.56 pound convertible is more powerful and versatile than any handheld gaming PC.",
+   "content_text": "During the final days of 2026, Amazon is offering some steep discounts on ASUS' powerful ultraportable gaming convertible. You can pick up a brand new Asus ROG Flow Z13 gaming laptop with 32GB of RAM starting at $1,699.99 with free shipping after a $400 off discount. The Asus Flow Z13 (in tablet mode) isn't much bigger or heavier than a handheld gaming PC, but it boasts way better gaming performance that rivals full-sized laptops. Save up to $400 Off the Asus ROG Flow Z13 Gaming Laptop IGN's Chris Coke reviewed the Asus ROG Flow Z13 and called it \"a fantastic 2-in-1 laptop-tablet for a particular kind of user\". Basically, if you want the best gaming performance out of a 3.5 pound (or lighter) form factor, this is the best you can get. This laptop weighs in at only 3.5 pounds with the keyboard and 2.65 pounds without. In tablet mode, that's about a pound heavier than the Xbox Ally X20 handheld. A premium laptop deserves premium build quality and the Flow Z13 doesn't disappoint with a blacked out CNC aluminum alloy chassis and Corning Gorilla Glass Victus screen protection. This particular configuration is equipped with a 13.4\" 2560x1600 180Hz IPS display, AMD Ryzen AI Max 390 CPU with AMD Radeon 8050S iGPU, 32GB of LPDDR5X-8000Mhz RAM, and a 1TB SSD. The Radeon 8050S iGPU is more powerful than the Ryzen Z2 Extreme found in the latest handheld gaming PCs. It performs similarly to the RTX 5050 mobile GPU, which is very impressive for an integrated GPU. More importantly, translated into real world performance, you'll be able to run most games at 1080p and medium settings. Upgrade to the Ryzen AI Max 395+ model for $2,100 If you're looking to maximize your laptop's gaming capabilities, then this Z13 Flow upgrade may be worth the $400 premium. The AMD Ryzen AI Max 395+ boasts 16 CPU cores compared to the 12 cores on the 390 as well as a 100MHz speed bump. The iGPU has also been bumped up from the Radeon 8050S to a Radeon 8060S. On average, you'll get about a 10%-15% frame rate boost. It's roughly comparable to an RTX 5060 laptop GPU and you'll be able to run pretty much any game at 1080p and high settings. Within this form factor, you'd be hard pressed to find a more competent gaming rig. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "The Powerful and Ultra-Portable Asus ROG Flow Z13 Gaming Laptop Drops to as Low as $1,700",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/mcu-boss-kevin-feige-open-to-james-gunn-returning-to-direct-more-marvel-movies",
+   "title": "MCU Boss Kevin Feige Open to James Gunn Returning to Direct More Marvel Movies",
+   "published_at": "2026-12-14T21:44:36Z",
+   "excerpt": "Marvel Studios boss Kevin Feige has said he's open to bringing James Gunn back to direct more Marvel movies after he exited DC Studios earlier this month.",
+   "content_text": "Marvel Studios boss Kevin Feige has said he's open to bringing James Gunn back to direct more Marvel movies after he exited DC Studios earlier this month. The MCU orchestrator gave a brief but certain response on the matter when speaking to New Rockstars . With much of Gunn's future in film up in the air, it's an update that will no doubt put Guardians of the Galaxy fans – and Marvel watchers in general – on the edge of their seats. \"Yeah, of course,\" Feige said when asked if he was open to Gunn returning to direct more Marvel movies. Feige admitted that there haven't been any discussions with the former DC executive, but the fact that he's open to the idea proves that we've come a long way. Gunn, of course, was a pillar of the MCU from the moment the first Guardians of the Galaxy movie premiered in 2014. Establishing both himself and characters like Star-Lord, Groot, Rocket, Drax, and more as mainstays in the overarching saga, he eventually returned to direct Guardians of the Galaxy Vol. 2 in 2017 – but then things went haywire. Disney and Marvel shocked the world when they announced that he had been fired from directing Guardians of the Galaxy Vol. 3 in July 2018. Mass outrage and at least one high-level petition later, the superhero filmmaker was eventually brought back into the fold, but not before DC got a hold of him. While Gunn did return for one final installment in his Guardians saga (as well as one holiday special ), a dramatic announcement made in 2022 revealed that he would be pivoting to lead the charge of DC Studios as co-CEO with Peter Safran. His run overseeing the cinematic universe yielded projects like Superman , which he also directed, as well as Lanterns, Supergirl, Clayface, and more. Then, in yet another shock twist, it was announced that both he and Safran would be leaving DC Studios just last month. The pieces are still falling into place, with Gunn at least confirmed to stay on as director on Superman sequel Man of Tomorrow and write at least one other DC project. After that, though, it's former Marvel executive Jeremy Latcham who will take over DC's film and TV ambitions. \"I'm excited to see great movies. That's all I'm ever excited [for],\" Feige said when asked for his opinion on Latcham's new role. \"I was excited when James made great movies. Anytime there are great movies being made, that makes me happy – and Jeremy knows how to do that. He's one of our closest collaborators and greatest friends, and I couldn't be happier for him.\" Gunn officially exited DC Studios as of November 30, so what's next is anyone's guess. Just because Feige is open to bringing him back into the MCU doesn't necessarily mean that he will return. After all, after more than a decade of focusing on superheroes, it wouldn't be a surprise to see Gunn take a shot at something else. Still, there's no doubt that Marvel fans would love to see him back doing another Guardians of the Galaxy movie, or maybe even something else in the cinematic universe. Star-Lord actor Chris Pratt is one of the many who wouldn't mind the opportunity to run it back . \"All I'll say is, I love James,\" he told Moviezine a few weeks ago. \"He directed all three [Guardians of the Galaxy movies], and that's pretty rare in those types of trilogies, to have the same director through all three. If he wanted to come back and bring it back, man. I would love that.\" We'll have to wait to see if Gunn and Feige reconnect. In the meantime, you can read IGN's 8/10 Guardians of the Galaxy Vol. 3 review . We said, \"The Guardians of the Galaxy deliver their swan song in Vol. 3 and it’s a rockin’ good time. Rocket's tragic origins, great action and effects, and James Gunn's soulful style send them out on an emotional high note.\" Photo by Stewart Cook/Warner Bros. via Getty Images.",
+   "title_en": "MCU Boss Kevin Feige Open to James Gunn Returning to Direct More Marvel Movies",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+   "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+   "published_at": "2026-12-14T21:42:22Z",
+   "excerpt": "Back in August, Xbox implemented its disc to digital program, which lets you claim a digital license of games you own a disc for. And now, some games published by Bandai Namco, like Elden Ring, support the feature.",
+   "content_text": "Back in August, Xbox implemented its disc to digital program , which lets you claim a digital license of games you own a disc for. And now, some games published by Bandai Namco, like Elden Ring, support the feature. Xbox VP of next generation Jason Ronald announced the update on Twitter, where he said Blood of Dawnwalker , Elden Ring , Dark Souls II , Dark Souls III , and Little Nightmares are all being added to the program. He also clarified that these games have been added, \"thanks to our friends at Bandai Namco and FromSoftware,\" pointing to a collaborative effort in bringing these games to the disc to digital initiative. According to Xbox collection database XCT.Live , most Bandai Namco and FromSoftware titles are either confirmed to be working or waiting for an update. However, there are a couple of games like Scarlet Nexus and Tales of Arise with a big red 'X' next to them, but I'd take that with a grain of salt. Really, if you have a physical copy of any Bandai Namco or FromSoftware game, you can check to see if it's compatible by entering the disc into your console, going to your library and seeing if it has the disc to digital badge next to it. Just like with any other game participating in the program, you can insert these discs into your console and play them normally, and you shold be granted the license. However, that license is still going to be attached to the disc, so if you give away or sell your physical copy of Elden Ring after claiming the digital version, it'll also disappear from your library. Still, it's likely that no matter what Project Helix ends up looking like, it probably won't support physical discs, so this program is a great way for you to make sure you can actually play your games when the next-generation hardware gets here. On the other hand, Sony seems to be taking the complete opposite approach to discs. The company announced back in July that it was going to end disc production. The company even doubled down last week, telling publishers they had to submit final disc orders before December 1, 2027. Even if discs end up not being supported on Project Helix, at least Microsoft is giving you some way to continue to play your games in the future.",
+   "title_en": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "Easing power grid congestion",
+   "published_at": "2026-12-11T14:59:34Z",
+   "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "content_text": "",
+   "title_en": "Easing power grid congestion",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "title": "Accurate, robust transcription for real-world audio",
+   "published_at": "2026-12-10T17:06:40Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Accurate, robust transcription for real-world audio",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "published_at": "2026-12-10T13:59:25Z",
+   "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "content_text": "",
+   "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "published_at": "2026-12-08T14:20:38Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Nano Banana 3 brings precise creative control to your images",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "published_at": "2026-12-01T17:01:46Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "published_at": "2026-12-01T16:58:29Z",
+   "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "content_text": "",
+   "title_en": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "published_at": "2026-11-24T13:07:53Z",
+   "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "content_text": "",
+   "title_en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "published_at": "2026-11-23T16:59:40Z",
+   "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "content_text": "",
+   "title_en": "Finding faster quantum algorithms with agents and formal verification",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "title": "Introducing Gemini 4 Neon",
+   "published_at": "2026-11-18T21:35:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Neon",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "published_at": "2026-11-18T21:35:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "title": "Genie 4 is now available",
+   "published_at": "2026-11-18T18:13:42Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Genie 4 is now available",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "title": "Introducing Gemini 4 Hydrogen",
+   "published_at": "2026-11-12T18:00:50Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Hydrogen",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "published_at": "2026-11-11T15:00:15Z",
+   "excerpt": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+   "content_text": "",
+   "title_en": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "title": "Gemini 4 Carbon is now available",
+   "published_at": "2026-11-10T16:03:47Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Carbon is now available",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "published_at": "2026-11-10T12:02:28Z",
+   "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+   "content_text": "",
+   "title_en": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "title": "Opening the datasets behind our AI weather models",
+   "published_at": "2026-11-10T11:13:04Z",
+   "excerpt": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+   "content_text": "",
+   "title_en": "Opening the datasets behind our AI weather models",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "published_at": "2026-11-09T19:51:47Z",
+   "excerpt": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+   "content_text": "",
+   "title_en": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "published_at": "2026-11-05T17:05:16Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "title": "Agentic cheminformatics with Google Antigravity",
+   "published_at": "2026-11-03T17:01:49Z",
+   "excerpt": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+   "content_text": "",
+   "title_en": "Agentic cheminformatics with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+   "title": "Speeding up planning decisions with AI",
+   "published_at": "2026-10-30T14:18:30Z",
+   "excerpt": "Google DeepMind and UK government work together to reduce planning assessment times",
+   "content_text": "",
+   "title_en": "Speeding up planning decisions with AI",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+   "title": "Gemini 4 Carbon: Our next frontier model",
+   "published_at": "2026-10-28T17:00:58Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Carbon: Our next frontier model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "title": "Genie 4: A new generation of world simulation",
+   "published_at": "2026-10-27T16:01:38Z",
+   "excerpt": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+   "content_text": "",
+   "title_en": "Genie 4: A new generation of world simulation",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+   "title": "Beyond tree cover: mapping the world’s forest types",
+   "published_at": "2026-10-22T14:30:24Z",
+   "excerpt": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+   "content_text": "",
+   "title_en": "Beyond tree cover: mapping the world’s forest types",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+   "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+   "published_at": "2026-10-15T16:08:03Z",
+   "excerpt": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+   "content_text": "",
+   "title_en": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+   "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+   "published_at": "2026-10-14T02:00:14Z",
+   "excerpt": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+   "content_text": "",
+   "title_en": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+   "title": "Developing Gemini 4 Argon responsibly and safely",
+   "published_at": "2026-10-13T19:43:07Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Developing Gemini 4 Argon responsibly and safely",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+   "title": "Gemini 4 Argon for Robotics",
+   "published_at": "2026-10-13T16:01:58Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon for Robotics",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+   "title": "Gemini 4 Argon: Built to solve your hardest problems",
+   "published_at": "2026-10-13T16:01:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon: Built to solve your hardest problems",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+   "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+   "published_at": "2026-10-06T19:57:04Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+   "title": "Gemini 4 Argon: our next era of frontier intelligence",
+   "published_at": "2026-09-30T20:01:45Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon: our next era of frontier intelligence",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+   "title": "Introducing SynthID Bio",
+   "published_at": "2026-09-30T15:03:07Z",
+   "excerpt": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+   "content_text": "",
+   "title_en": "Introducing SynthID Bio",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+   "title": "Introducing Gemini 3.8 Live with Live Avatar",
+   "published_at": "2026-09-24T16:20:39Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Live with Live Avatar",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
+   "title": "Advancing Private AI Compute with secure, server-side memory",
+   "published_at": "2026-09-23T16:00:57Z",
+   "excerpt": "Introducing private, server-side memory to Private AI Compute for personal AI.",
+   "content_text": "",
+   "title_en": "Advancing Private AI Compute with secure, server-side memory",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
+   "title": "Gemini 3.8 text-to-speech says hello",
+   "published_at": "2026-09-23T15:25:14Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 3.8 text-to-speech says hello",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
+   "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+   "published_at": "2026-09-15T17:05:57Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+   "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+   "published_at": "2026-09-08T14:00:15Z",
+   "excerpt": "AlphaGenome Atlas maps the molecular effects of 9 billion single-letter DNA variants across the human genome.",
+   "content_text": "",
+   "title_en": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
+   "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+   "published_at": "2026-09-03T15:02:08Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises/",
+   "title": "Proactive cyber defense for governments and enterprises",
+   "published_at": "2026-09-02T16:24:24Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Proactive cyber defense for governments and enterprises",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
+   "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+   "published_at": "2026-09-02T16:18:31Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/",
+   "title": "Introducing agentic video understanding with Gemini",
+   "published_at": "2026-09-01T17:08:51Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing agentic video understanding with Gemini",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/",
+   "title": "Gemini Omni 1.1 Flash lets you build with more control",
+   "published_at": "2026-08-27T16:11:32Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Omni 1.1 Flash lets you build with more control",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+   "title": "Piloting the world's first double-blind AI evaluations",
+   "published_at": "2026-08-27T12:59:16Z",
+   "excerpt": "Piloting the world's first double-blind AI evaluations",
+   "content_text": "",
+   "title_en": "Piloting the world's first double-blind AI evaluations",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/",
+   "title": "Intelligent transcription with Gemini 3.5 Transcribe",
+   "published_at": "2026-08-26T17:01:00Z",
+   "excerpt": "Now you can get more intelligent speech-to-text transcription with Gemini 3.5 Transcribe.",
+   "content_text": "",
+   "title_en": "Intelligent transcription with Gemini 3.5 Transcribe",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+   "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+   "published_at": "2026-08-21T11:59:48Z",
+   "excerpt": "Google DeepMind partners with game studios to prototype breakthrough AI gameplay.",
+   "content_text": "",
+   "title_en": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-7-flash/",
+   "title": "Introducing Gemini 3.7 Flash",
+   "published_at": "2026-08-13T17:04:18Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.7 Flash",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+   "title": "Putting sign language AI into users’ hands",
+   "published_at": "2026-08-12T14:01:59Z",
+   "excerpt": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
+   "content_text": "",
+   "title_en": "Putting sign language AI into users’ hands",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+   "published_at": "2026-08-06T15:06:15Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/",
+   "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+   "published_at": "2026-07-30T15:00:59Z",
+   "excerpt": "Gemini Robotics ER 2 helps robots reason, collaborate, and solve real-world tasks. It represents a step change in video understanding, tool orchestration, and multi-robot collaboration for robotic applications.",
+   "content_text": "",
+   "title_en": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
+   "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+   "published_at": "2026-07-29T16:02:10Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+   "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+   "published_at": "2026-07-28T13:21:37Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Robotics 2 brings whole body intelligence to robots",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission/",
+   "title": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+   "published_at": "2026-07-22T13:38:54Z",
+   "excerpt": "Google commits $40M in AI tokens and credits for the Genesis Mission",
+   "content_text": "",
+   "title_en": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber/",
+   "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+   "published_at": "2026-07-21T15:16:30Z",
+   "excerpt": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber/",
+   "title": "Introducing Gemini 3.5 Flash Cyber",
+   "published_at": "2026-07-17T15:00:11Z",
+   "excerpt": "Google introduces Gemini 3.5 Flash Cyber, a lightweight cybersecurity model to find and patch vulnerabilities.",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.5 Flash Cyber",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/our-approach-to-bioresilience/",
+   "title": "Our approach to bioresilience",
+   "published_at": "2026-07-16T09:30:42Z",
+   "excerpt": "Google DeepMind and Isomorphic Labs are sharing our joint approach to bioresilience and AI models.",
+   "content_text": "",
+   "title_en": "Our approach to bioresilience",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi/",
+   "title": "Empowering India’s next generation of innovators with ATL Saathi",
+   "published_at": "2026-07-13T12:37:28Z",
+   "excerpt": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
+   "content_text": "",
+   "title_en": "Empowering India’s next generation of innovators with ATL Saathi",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership/",
+   "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+   "published_at": "2026-07-03T14:25:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash/",
+   "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+   "published_at": "2026-06-30T16:02:40Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash/",
+   "title": "Introducing computer use in Gemini 3.5 Flash",
+   "published_at": "2026-06-24T16:30:01Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing computer use in Gemini 3.5 Flash",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning/",
+   "title": "Unlocking UK house-building with AI-accelerated planning",
+   "published_at": "2026-06-16T21:29:50Z",
+   "excerpt": "UK government partners with Google DeepMind to build a new AI-powered prototype aimed at faster housing decisions.",
+   "content_text": "",
+   "title_en": "Unlocking UK house-building with AI-accelerated planning",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
+   "title": "Securing the future of AI agents",
+   "published_at": "2026-06-16T15:46:31Z",
+   "excerpt": "Securing internal systems with an AI Control Roadmap, combining traditional safeguards and real-time monitoring.",
+   "content_text": "",
+   "title_en": "Securing the future of AI agents",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "published_at": "2026-12-15T15:47:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "published_at": "2026-12-15T15:13:08Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "published_at": "2026-12-15T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.2
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "published_at": "2026-12-11T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "published_at": "2026-12-11T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "title": "The Open Data Behind Nemotron Models",
+   "published_at": "2026-12-10T19:15:09Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "The Open Data Behind Nemotron Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "published_at": "2026-12-10T15:05:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Training the next Olmo with Google Cloud TPUs",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "published_at": "2026-12-10T09:18:08Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "title": "Phonon TTS now speaks 15 languages",
+   "published_at": "2026-12-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Phonon TTS now speaks 15 languages",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/color-speech",
+   "title": "Accelerating Color’s beta development with open models",
+   "published_at": "2026-12-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Accelerating Color’s beta development with open models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "published_at": "2026-12-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "published_at": "2026-12-09T19:14:53Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "published_at": "2026-12-09T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "title": "Post-quantum SSH on the Hub",
+   "published_at": "2026-12-08T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Post-quantum SSH on the Hub",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "title": "Harness Adapters for All, Now!",
+   "published_at": "2026-12-07T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Harness Adapters for All, Now!",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/qwen4",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "published_at": "2026-12-04T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "published_at": "2026-12-02T15:06:47Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "published_at": "2026-12-02T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Voice Code Bench joins the Open ASR Leaderboard",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "published_at": "2026-11-30T22:15:02Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "State of Open Source on Hugging Face: Fall 2026",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "published_at": "2026-11-30T15:10:01Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "title": "Edge AI in wonderland",
+   "published_at": "2026-11-30T11:16:32Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Edge AI in wonderland",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "title": "Evaluating agents entirely on the Hub",
+   "published_at": "2026-11-28T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Evaluating agents entirely on the Hub",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "published_at": "2026-11-27T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "published_at": "2026-11-26T11:37:17Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "published_at": "2026-11-26T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "published_at": "2026-11-25T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "title": "How to build and maintain an agentic evaluation",
+   "published_at": "2026-11-23T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "How to build and maintain an agentic evaluation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/inkling2mini",
+   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "published_at": "2026-11-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "published_at": "2026-11-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "published_at": "2026-11-18T19:54:56Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+   "title": "Why your fine-tuning job takes longer than the FLOPs say",
+   "published_at": "2026-11-18T18:53:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Why your fine-tuning job takes longer than the FLOPs say",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/moe-expert-streaming",
+   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "published_at": "2026-11-18T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/rumble-2-flash",
+   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "published_at": "2026-11-18T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/openrouter",
+   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "published_at": "2026-11-16T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+   "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "published_at": "2026-11-12T19:07:35Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/3d-lora-finetuning",
+   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "published_at": "2026-11-12T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/qvac/botpsy",
+   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "published_at": "2026-11-11T05:01:16Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/token-pooling",
+   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "published_at": "2026-11-11T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+   "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "published_at": "2026-11-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/decision",
+   "title": "Decision Models in Hugging Face",
+   "published_at": "2026-11-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Decision Models in Hugging Face",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+   "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "published_at": "2026-11-09T12:34:29Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "published_at": "2026-11-06T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/phonon-tts",
+   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "published_at": "2026-11-05T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+   "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+   "published_at": "2026-11-04T17:50:10Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+   "title": "Palette: teaching a small model to build decks in your design language",
+   "published_at": "2026-11-03T16:35:36Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Palette: teaching a small model to build decks in your design language",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/cwe-bench",
+   "title": "CWE-bench v2: More coverage, quality, and transparency",
+   "published_at": "2026-11-03T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "CWE-bench v2: More coverage, quality, and transparency",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/transformers-mic",
+   "title": "Transformers Model Integration Contracts",
+   "published_at": "2026-11-03T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Transformers Model Integration Contracts",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+   "title": "Granite Switch 4.1.1 — Update models like you update software",
+   "published_at": "2026-10-29T13:37:07Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Granite Switch 4.1.1 — Update models like you update software",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/announcing-project-protostar",
+   "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/mistral-large4",
+   "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/anydecisionmodel",
+   "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+   "title": "Build specialized multimodal models with LFM3",
+   "published_at": "2026-10-27T17:16:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Build specialized multimodal models with LFM3",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+   "title": "Does Your Model Run on AWS Trainium? Look It Up",
+   "published_at": "2026-10-23T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Does Your Model Run on AWS Trainium? Look It Up",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+   "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+   "published_at": "2026-10-22T22:24:34Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+   "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+   "published_at": "2026-10-21T17:35:36Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+   "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+   "published_at": "2026-10-21T16:04:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hf-torchtpu",
+   "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+   "published_at": "2026-10-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
+   "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+   "published_at": "2026-10-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/mps-pytorch-2-15",
+   "title": "MPS in PyTorch 2.15",
+   "published_at": "2026-10-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "MPS in PyTorch 2.15",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hf-torchneuron",
+   "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+   "published_at": "2026-10-19T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "published_at": "2026-12-11T17:00:02Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "10 years: From a landmark paper to one million AI eye screenings",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "published_at": "2026-12-08T22:34:04Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "published_at": "2026-12-04T16:05:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Commitment tuning: Training reasoning models without annotated rationales",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "published_at": "2026-12-03T17:11:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "published_at": "2026-11-30T19:25:53Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Bringing climate risk into focus with GenFocal",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "published_at": "2026-11-25T17:10:27Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Verifiable Social Reasoning for LLM Assistants",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "title": "Supercharging transformer residual connections",
+   "published_at": "2026-11-23T17:21:12Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Supercharging transformer residual connections",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+   "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "published_at": "2026-11-20T23:30:30Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+   "title": "A game you cannot win unless you have a quantum computer",
+   "published_at": "2026-11-19T20:03:00Z",
+   "excerpt": "Quantum",
+   "content_text": "",
+   "title_en": "A game you cannot win unless you have a quantum computer",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+   "title": "Advancing science & engineering with Antigravity’s /teamwork",
+   "published_at": "2026-11-13T20:47:18Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "Advancing science & engineering with Antigravity’s /teamwork",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+   "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "published_at": "2026-11-11T19:54:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
+   "title": "Exploring the world's languages with Language Explorer",
+   "published_at": "2026-11-09T20:29:39Z",
+   "excerpt": "Natural Language Processing",
+   "content_text": "",
+   "title_en": "Exploring the world's languages with Language Explorer",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+   "title": "Detecting signs of hypertension using wearable sensors",
+   "published_at": "2026-11-05T16:01:08Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Detecting signs of hypertension using wearable sensors",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+   "title": "Agile Deliberation: How AI helps humans define the gray areas",
+   "published_at": "2026-11-04T18:07:05Z",
+   "excerpt": "Data Mining & Modeling",
+   "content_text": "",
+   "title_en": "Agile Deliberation: How AI helps humans define the gray areas",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+   "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "published_at": "2026-10-27T17:35:00Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+   "title": "Bringing foundational models to the front lines of TB screening",
+   "published_at": "2026-10-23T18:51:33Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Bringing foundational models to the front lines of TB screening",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
+   "title": "Empowering frontline maternal care with AI-assisted ultrasound",
+   "published_at": "2026-10-21T16:23:53Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Empowering frontline maternal care with AI-assisted ultrasound",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+   "published_at": "2026-10-16T18:11:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
+   "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
+   "title": "Analyzing technical documents with Deep Review",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Analyzing technical documents with Deep Review",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
+   "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/does-better-work-always-mean-better-workers/",
+   "title": "Does better work always mean better workers?",
+   "published_at": "2026-10-07T20:19:57Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Does better work always mean better workers?",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
+   "title": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+   "published_at": "2026-10-06T15:05:11Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
+   "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+   "published_at": "2026-10-05T21:08:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
+   "title": "Toward provably private learning from federated data",
+   "published_at": "2026-10-02T14:57:41Z",
+   "excerpt": "Mobile Systems",
+   "content_text": "",
+   "title_en": "Toward provably private learning from federated data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
+   "title": "How Diffusion Controller unifies and simplifies AI image generation",
+   "published_at": "2026-09-29T18:38:27Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "How Diffusion Controller unifies and simplifies AI image generation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/coherent-long-form-video-generation/",
+   "title": "Automating coherent long-form video generation",
+   "published_at": "2026-09-24T19:40:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Automating coherent long-form video generation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
+   "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
+   "published_at": "2026-09-18T17:46:09Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "MilleMiglia: A realistic instance generator for middle-mile logistics",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/",
+   "title": "The future of practice: Enabling teachers to create learning interactives with generative UI",
+   "published_at": "2026-09-17T20:45:00Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "The future of practice: Enabling teachers to create learning interactives with generative UI",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/",
+   "title": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+   "published_at": "2026-09-15T20:00:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients/",
+   "title": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
+   "published_at": "2026-09-10T22:50:22Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations/",
+   "title": "Transfer learning for genomic prediction in underrepresented populations",
+   "published_at": "2026-09-03T18:20:31Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Transfer learning for genomic prediction in underrepresented populations",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
+   "title": "A connectomics milestone: Mapping the complete male fruit fly brain",
+   "published_at": "2026-09-03T16:00:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "A connectomics milestone: Mapping the complete male fruit fly brain",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/mapping-global-methane-emissions-from-space-with-deep-learning/",
+   "title": "Mapping global methane emissions from space with deep learning",
+   "published_at": "2026-09-01T18:40:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Mapping global methane emissions from space with deep learning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+   "title": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+   "published_at": "2026-08-31T17:19:00Z",
+   "excerpt": "Data Management",
+   "content_text": "",
+   "title_en": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/planetary-prediction-engine-automating-global-models-via-earth-ai/",
+   "title": "Planetary prediction engine: Automating global models via Earth AI",
+   "published_at": "2026-08-27T17:37:00Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Planetary prediction engine: Automating global models via Earth AI",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/glucofm-foundation-model-for-continuous-glucose-monitoring/",
+   "title": "GlucoFM: Foundation model for continuous glucose monitoring",
+   "published_at": "2026-08-26T18:42:43Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "GlucoFM: Foundation model for continuous glucose monitoring",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/agenthands-generating-interactive-hand-gestures-for-spatially-grounded-agent-conversations-in-xr/",
+   "title": "AgentHands: Generating interactive hand gestures for spatially grounded agent conversations in XR",
+   "published_at": "2026-08-25T19:10:59Z",
+   "excerpt": "Human-Computer Interaction and Visualization",
+   "content_text": "",
+   "title_en": "AgentHands: Generating interactive hand gestures for spatially grounded agent conversations in XR",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/an-ai-tool-for-prioritizing-candidate-biomarkers-from-wearable-sensor-data/",
+   "title": "An AI tool for prioritizing candidate biomarkers from wearable sensor data",
+   "published_at": "2026-08-21T17:02:24Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "An AI tool for prioritizing candidate biomarkers from wearable sensor data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place/",
+   "title": "How mobility gives language models a deeper understanding of place",
+   "published_at": "2026-08-21T10:54:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "How mobility gives language models a deeper understanding of place",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery/",
+   "title": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
+   "published_at": "2026-08-17T10:34:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality/",
+   "title": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+   "published_at": "2026-08-12T09:51:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/",
+   "title": "Advancing AMIE towards expert-level audio-visual clinical consultations",
+   "published_at": "2026-08-11T17:04:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Advancing AMIE towards expert-level audio-visual clinical consultations",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence/",
+   "title": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+   "published_at": "2026-07-30T20:36:36Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment/",
+   "title": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+   "published_at": "2026-07-22T21:32:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/",
+   "title": "Towards a quantum computer that learns from its errors",
+   "published_at": "2026-07-22T18:40:21Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "Towards a quantum computer that learns from its errors",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models/",
+   "title": "Towards demystifying the creativity of diffusion models",
+   "published_at": "2026-07-15T18:06:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Towards demystifying the creativity of diffusion models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data/",
+   "title": "SensorFM: Towards a general intelligence and interface for wearable health data",
+   "published_at": "2026-07-09T09:56:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "SensorFM: Towards a general intelligence and interface for wearable health data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion/",
+   "title": "The power of collaboration: How we can reduce traffic congestion",
+   "published_at": "2026-07-07T16:42:08Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "The power of collaboration: How we can reduce traffic congestion",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/expanding-our-heat-resilience-data-to-50-global-cities/",
+   "title": "Expanding our Heat Resilience data to 50+ global cities",
+   "published_at": "2026-06-30T17:03:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Expanding our Heat Resilience data to 50+ global cities",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/",
+   "title": "Introducing TabFM: A zero-shot foundation model for tabular data",
+   "published_at": "2026-06-30T10:26:00Z",
+   "excerpt": "Data Management",
+   "content_text": "",
+   "title_en": "Introducing TabFM: A zero-shot foundation model for tabular data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction/",
+   "title": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
+   "published_at": "2026-06-26T18:30:00Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/optimizing-cloud-economics-with-linear-elastic-caching/",
+   "title": "Optimizing cloud economics with linear elastic caching",
+   "published_at": "2026-06-25T10:03:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Optimizing cloud economics with linear elastic caching",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms/",
+   "title": "Thinking to recall: How reasoning unlocks parametric knowledge in LLMs",
+   "published_at": "2026-06-24T16:51:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Thinking to recall: How reasoning unlocks parametric knowledge in LLMs",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration/",
+   "title": "From pixels to planning: Earth AI for nature restoration",
+   "published_at": "2026-06-16T17:30:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "From pixels to planning: Earth AI for nature restoration",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/research-into-how-ai-can-help-users-understand-skin-conditions/",
+   "title": "Research into how AI can help users understand skin conditions",
+   "published_at": "2026-06-12T17:52:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Research into how AI can help users understand skin conditions",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-low-carbon-computing-platform-from-your-retired-phones/",
+   "title": "A low-carbon computing platform from your retired phones",
+   "published_at": "2026-06-12T17:37:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "A low-carbon computing platform from your retired phones",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/new-framework-for-auditing-machine-unlearning/",
+   "title": "New framework for auditing machine unlearning",
+   "published_at": "2026-06-10T17:34:55Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "New framework for auditing machine unlearning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/unlocking-dependable-responses-with-gemini-enterprise-agent-platforms-agentic-rag/",
+   "title": "Unlocking dependable responses with Gemini Enterprise Agent Platform’s Agentic RAG",
+   "published_at": "2026-06-05T11:26:00Z",
+   "excerpt": "Data Management",
+   "content_text": "",
+   "title_en": "Unlocking dependable responses with Gemini Enterprise Agent Platform’s Agentic RAG",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/towards-passive-heart-health-monitoring-via-smartphone-camera/",
+   "title": "Towards passive heart health monitoring via smartphone camera",
+   "published_at": "2026-06-04T19:47:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Towards passive heart health monitoring via smartphone camera",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  }
+ ]
+}
