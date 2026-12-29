@@ -1,0 +1,3040 @@
+{
+ "version": 1,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T04:21:39Z",
+ "mode": "collector",
+ "sources": [
+  {
+   "id": "ign",
+   "ok": true,
+   "count": 20,
+   "error": null
+  },
+  {
+   "id": "deepmind",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "hf_blog",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "google_research",
+   "ok": true,
+   "count": 60,
+   "error": null
+  },
+  {
+   "id": "importai",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  }
+ ],
+ "items": [
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+   "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+   "published_at": "2026-12-29T00:02:58Z",
+   "excerpt": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie.",
+   "content_text": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie. Richardson launched the lawsuit in New York last week, according to TMZ . The basis for the suit hinges on the allegation that Rockstar violated a deal with him by using his likeness to create one of GTA 6's most recognizable characters. Warning! Light spoilers for GTA 6 Chapter 3 follow. The character in question is Boobie Ike, a character described by the developers as a \"Vice City legend.\" Players are properly introduced to him in Chapter 3, where he is introduced as the owner of the Jack of Hearts strip club, but there's a good chance you've seen his face long before now. An important name during his section of the story, he can also be seen featured as one of the few faces gracing GTA 6's box art. You can find him on the middle right side of the art. Actor Mike Forbs is credited for playing Boobie in the final build that released to the public back in November, but fans know all too well that Rockstar spent a long, long time developing its big-budget return to Vice City. Richardson said he began working with the team in June 2022, working on things like motion capture, voice work, and other performances. In his lawsuit, he claimed that, while he was paid for his work, Rockstar took things one step further without his permission. He alleged the studio used \"identifiable facial, physical, and performance characteristics\" that were not included in the original negotiated terms. Richardson also said that he was told by a casting director that Rockstar had not based Boobie's look on his likeness and that his credit would not be updated in GTA 6. He is specifically suing the studio and related parties for breach of contract, unjust enrichment, and more. GTA 6 launched last month and has somehow found itself in a conversation that already feels eerily familiar. Actress Lindsay Lohan reportedly expressed interest in suing Rockstar for allegedly using her likeness in GTA 5 back in 2013 before committing to legal action in 2014 . A series of events later, that lawsuit was finally dismissed in 2016 . Now, with GTA 6, Richardson aims to take Rockstar back to court for similar reasons. For now, Rockstar has not publicly commented on the matter. For more, you can read about some of the toxicity Forbs has dealt with in the aftermath of the game's gargantuan launch . You can also read about the actor who thinks games are a waste of time , and you can check out the letter emergency physicians sent to Rockstar earlier this month. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more. Photo by Monica Schipper/Getty Images.",
+   "title_en": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 7.1
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
+   "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
+   "published_at": "2026-12-28T22:55:46Z",
+   "excerpt": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down.",
+   "content_text": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down. December 26, 2026, X/Twitter user @Ezjie2 announced they used generative artificial intelligence video platform Kling to spawn a lengthy animated adaptation of Demon Slayer's Sunrise Countdown arc (via Variety ). They said it took \"about five days\" and about $2,000 in credits to generate, resulting in a nearly hour-and-a-half-long movie that amassed 17.1 million views and 21K likes. Demon Slayer's official finale arc has existed in manga form for some time but has yet to be turned into an anime movie by production company Ufotable after the most recent chapter, Infinity Castle , came to theaters in 2025. The wait to see where Tanjiro, Zenitsu, and Inosuke's fight against Muzan Kibutsuji will take viewers has been long, but that's exactly where Ezjie found room to step in. \"Huge respect to Koyoharu Gotouge and ufotable,\" they said in a statement shared the day after posting the AI Demon Slayer movie. \"This is just a non-profit fan animation bringing the manga finale to life while we wait for the official movies, and I'll be in the theater day one like everyone else. Totally get that AI isn't everyone's cup of tea, if it's not for you just scroll past, no hard feelings at all. Thanks so much to everyone who enjoyed it!\" Ezjie saying AI is not everyone's cup of tea might be a bit of an understatement. GenAI has become an especially controversial topic in recent years, especially in the animation world . As the controversial tech has become more capable, the internet has been flooded with anime mashups with varying degrees of believability, but that hasn't stopped many from speaking out against it. \"'Huge respect'!?? LMFAOO WTF!!? It's actually f**king disrespectful to the company, VA’s, and artists who worked countless hours on this show entirely,\" one popular reply to the Demon Slayer AI movie said . \"Want to be clear this took no hard work to do, no talent, no effort AT ALL from your part. All THEIR hard work is down the drain.\" It didn't take long for Sony to take action by taking down the video across X and its YouTube upload. In its place is simply text that says \"This media has been disabled in response to a report by the copyright owner.\" Ezjie returned for a follow-up post to confirm that the video had been removed \"by the rights holder.\" They shared a statement regarding their feelings about the situation. \"Not gonna lie, it stings a bit after 5 nonstop days and a decent chunk of my own money went into it,\" they said. \"Still, I borrowed a world and characters that aren't mine, so that's completely on me. Honestly thought maybe a few hundred fans would see it, never expected it to blow up like that. \"I'm not delusional about why it got views either. People didn't watch because my AI edit was some masterpiece. They watched because Demon Slayer means that much to people, and because ufotable set the bar so high we're all dying to see the real finale. I'll be in line for the real movie just like everyone else.\" Responding to those celebrating the video takedown, Ezjie said \"fair enough\" and \"no hard feelings.\" They called it an \"expensive lesson, worth what it taught me.\" Instead of pulling from existing work, their next project will be \"my own story from scratch.\" \"At least next time, it'll actually belong to me,\" Ezjie added. Sony and Crunchyroll announced in July of 2024 that Demon Slayer's Infinity Castle arc would be told in the form of three movies. The first premiered last year and made a little less than $800 million at the box office (via Box Office Mojo ). Release dates for the following two parts have yet to be announced.",
+   "title_en": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.5
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+   "title": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
+   "published_at": "2026-12-28T22:53:17Z",
+   "excerpt": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested.",
+   "content_text": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested. When speaking on Barstool's Project Big Screen podcast , Eggers was told that fans want him to make an adaptation of one of these extremely gothic Souls-like games. Unfortunately, it's not something he has any familiarity with, and as a result, he doesn't have any interest in making it himself. \"It's not a world I know anything about, so I would feel like an imposter,\" he said. \"I think that I want to grow and stretch myself, and every film I make is a bit too difficult for me to make. I admire a Cronenberg or Miles Davis career trajectory in that they're always very much themselves. Cronenberg can make a movie that's about Freud and Jung, and you can still see it's the same guy that made Videodrome. And that's cool, but I also know who I am, and I know what I'm passionate about, and what I'm good at, and I also don't want to choose something that's outside the realm of reality for what my voice can accomplish. I think there are better people to do those adaptations.\" Fans have been clamoring for Eggers to take on one of these video game franchises for a while now, with many believing his specific style of storytelling is well-suited for Dark Souls or Bloodborne. Never really thought about it but eggers perhaps is the best director to make a souls game to become a movie that works. — Caio (@caiocwrs) December 10, 2026 Robert Eggers films and Dark Souls are both properties that are beloved for featuring gloomy little guys babbling eloquent gibberish. — Sam Sykes (@SamSykesSwears) June 26, 2026 Although Eggers is very much a great pick for the tone and aesthetic of adapting one of those worlds, it's also great that he recognizes that he may not be the guy for it because he has no personal investment. The various Souls games are extremely lore-heavy and require someone with a massive amount of passion to bring them to life. You can't get by on just spooky and gross vibes; you have to understand the world at a deeper level and also learn how to translate the feeling of playing the game to something more passive. Elden Ring and Bloodborne are already being adapted into feature films, though in completely different ways. Alex Garland is doing an epic live-action version of Elden Ring , which is set to hit theaters in 2028. We don't really know much about it, but Garland is a pretty talented writer/director, so it will definitely have some kind of visceral impact, one way or another. Bloodborne, on the other hand, is being adapted into an R-rated animated film with an original story set in the IP's universe. IGN spoke with Jacksepticeye , who is producing the Bloodborne film , earlier this fall and got an update on how that movie is coming along. He confirmed that a writer and director are locked in, while also sharing some insight into why they're choosing to make something that expands on the games rather than retelling the exact story. \"Whenever there's leeway in the story and there's latitude to tell different tales within universes, I think that's always most interesting,\" said Jacksepticeye at the time. \"I don't really ever want to take an IP and just redo the game story. I think we've seen that happen so many times. I'm not going to name names of things, but people already have adaptations in their brains, but it just never really works out. Something like Fallout or Resident Evil are really good examples recently of for all intents and purposes, this is that world.\" Robert Eggers' lastest movie, Werwulf , is in theaters now and is being hailed for being unapologetically dark, vile, and disgusting .",
+   "title_en": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.5
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/harry-potter-series-premiere-conjures-468-million-viewers-in-first-3-days-destroying-hbo-records",
+   "title": "Harry Potter Series Premiere Conjures 46.8 Million Viewers in First 3 Days, Destroying HBO Records",
+   "published_at": "2026-12-28T21:37:52Z",
+   "excerpt": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating the network's previous records in the process.",
+   "content_text": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating the network's previous records in the process. Warner Bros. announced the numbers for its new Philosopher's Stone remake show today. After debuting its first two episodes Christmas Day, last week, it has now proudly declared that Harry Potter secured the biggest series premiere in HBO and HBO Max history, both in terms of raw viewers and subscriber sign-ups. It wasn't a particularly close race, either, with HBO saying that Game of Thrones spinoff House of the Dragon is now in second place with a comparatively measly 28.8 million viewers in the first three days after its premiere in 2022. Following that were The Last of Us at 21.6 million and A Knight of the Seven Kingdoms at 11.1 million. The second episode of Harry Potter and the Philosopher's Stone stayed strong with 43.1 million global viewers. HBO Max has reported \"record\" subscription sign-ups since the Harry Potter series debuted last week. The company did not provide an exact number but said that there have been \"millions subscribing to the service over the weekend and setting a record for the most signups within 24 hours.\" The Daniel Radcliffe -led movies that premiered throughout the 2000s and early 2010s also received a bump in viewership as watchers revisited the Wizarding World, with the streamer recording the film series' best week ever after a 110% bump. Co-chair and chief content officer of Skydance Direct-to-Consumer Casey Bloys offered a statement on Harry Potter and the Philosopher's Stone's early success. He said, \"The embrace of this story across the world exceeded even our highest expectations.\" \"There is nothing special about Harry Potter - or so his Aunt Petunia tells him,\" the show's logline says. \"But when a mysterious letter of admission to Hogwarts School of Witchcraft and Wizardry arrives, it opens the door to a hidden world of magic, friendship and adventure. Yet behind Hogwarts’ enchanted walls lie dark secrets. Harry must find the courage to prove himself against the darkest wizard of all.\" HBO's Harry Potter has been a long time coming, and the road to its release has brimmed with controversy that's unlikely to let up any time soon. That's mostly due to original author J.K. Rowling, who, at least as of November 2024, was reported to have been \"fairly involved\" in the project . For years, she has come under fire for her previous and continued disparaging comments about transgender people and has been firmly established by many as a prominent anti-trans voice . Her words did enough to affect the LGBTQ community to elicit responses from former Harry Potter stars like Radcliffe . \"She was very involved in the process of selecting the writer and director, and I imagine she'll have opinions on casting,\" Bloys said in 2024. \"It hasn't affected the casting or hiring of writers and production staff. So we haven't felt an impact from that.\" The backlash Rowling has been engulfed in has followed new Harry Potter projects as they've emerged through the years. One recent example was 2023's Hogwarts Legacy video game, with its developers eventually responding to the outcry . Bloys commented on the transphobia controversy in 2023 , calling the debate a \"very online conversation,\" adding, \"our priority is what's on the screen.\" On review aggregator website Metacritic , the Harry Potter show currently has a 69 critic score and 6.5 user score. IGN gave Harry Potter and the Philosopher's Stone's premiere a 9/10 review , with the remaining episodes in its eight-episode season set to roll out from January 3 to February 7. The show stars Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, and Alastair Stout as Ron Weasley. The series was reportedly extremely expensive to produce , with Variety reporting that HBO spent around $200 million for Season 1 alone. For more, you can check out our chat with executive producer and director Mark Mylod .",
+   "title_en": "Harry Potter Series Premiere Conjures 46.8 Million Viewers in First 3 Days, Destroying HBO Records",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+   "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+   "published_at": "2026-12-28T20:45:00Z",
+   "excerpt": "Catch up on the complete first season of Avatar: Seven Havens.",
+   "content_text": "Paramount's Black Friday and Cyber Monday deal might be over, but there's a better deal available for people who intend to stay with the streaming service for the long haul. For a limited time, you can save 50% off a 12-month Paramount+ Premium subscription , now just $69.99, when you apply coupon code \" 712ZCSHH80Q \" during checkout. You're essentially paying just $5.83 per month. The Premium tier, which normally costs $13.99 per month, is ad-free and includes Showtime. Note that with Paramount+ codes, your mileage may vary (meaning it may not work for everyone). Check out what's coming to Paramount+ in December . 1 Year of Paramount+ Premium with Showtime for $69.99 This is a great opportunity to catch up on season one of Avatar: Seven Havens Avatar: Seven Havens recently finished airing all thirteen episodes of its first Book 1 season, with its finale Chapter 13: The Root Chakra\" released on October 30. IGN's Alex Zalben gave Avatar: Seven Havens a glowing review , although I'd suggest taking his word forit and watching the show first to avoid any spoilers. It streams exclusively on Paramount+. In fact, some of the IGN staff signed up just to watch this TV series alone. Paramount's 2026 fall lineup includes new seasons of Tulsa King and Dexter: Resurrection, as well as the second half of the final season of All the Queen's Men. For UFC fans, there will be two numbered events for the month of October: UFC 332: Silva vs. Wang on October 3 and UFC 333: Volkanovski vs. Evloev on October 24. Paramount+ is one of the better populated streaming services available, especially if you're on the ad-free plan. Several high-profile movies are currently streaming exclusively on Paramount+, including The Running Man , The Naked Gun , and Primate . Its extensive library of media has been bolstered with the addition of Showtime, making it a great service for those who enjoy movies, original shows, live sports, and news. Popular TV shows include Dexter: Resurrection , Marshals (a recent spinoff of Yellowstone), Landman, Star Trek: Strange New Worlds, Tulsa King, Halo, and Yellowjackets. If you're a UFC fan, then signing up for Paramount+ is a no-brainer. Dubbed \"the home of UFC\", your Paramount+ subscription gives you access to all UFC numbered events and Fight Nights on demand, from prelims to main cards. If you watch American football, then you'll be stoked to hear that the regular season starts up on September 9. Paramount doesn't stream very many pre-season games, but that should change during the regular season as more NFL games start airing on your local CBS network. The two free months won't get you through an entire football season, but hopefully there's another streaming deal floating around by then. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/asus-rog-pelta-wireless-gaming-headset-deal-december-2026",
+   "title": "Save 50% Off the ASUS ROG Pelta Wireless Gaming Headset With 50mm Drivers and Tri-Mode Connectivity",
+   "published_at": "2026-12-28T20:20:00Z",
+   "excerpt": "The best wireless gaming headset under $100.",
+   "content_text": "Treat yourself to a headset upgrade for the coming new year. Amazon is offering a massive 50% off discount on the excellent ASUS ROG Pelta wireless gaming headset , now just $64.99 with free shipping. This matches the best deal I saw during Black Friday and is the lowest price ever. This is one of the best gaming headsets you can get for under $100. Save 50% Off the ASUS ROG Pelta Wireless Gaming Headset IGN's Mark Knapp reviewed the ASUS ROG Pelta headphones and gave it an \"easy mid-range recommendation\" (note that at the time, these headphones were selling for close to $160). The ASUS ROG Pelta is compatible with most gaming platforms, including PlayStation 5, PC, Nintendo Switch, and mobile devices. Not surprisingly, it pairs well with handheld gaming PCs like the Xbox Ally X20. It's comfortable to wear even during multi-hour gaming marathons, thanks to its lightweight (309 gram) frame, plush mesh fabric ear cushions, and an adjustable suspension style headband. The ROG Pelta has all the features you should be looking for in a premium gaming headset. The 50mm titanium plated diaphragm drivers are bigger than most other gaming headsets which usually cap out at 40mm and offer clean, high-fidelity audio even at louder volumes. The detachable 10mm microphone has a super-wideband frequency range for enhanced voice clarity. Tri-mode connectivity means you can switch between 2.4GHz WiFi or Bluetooth with a flick of a switch, or plug in a USB-C cable for wired mode. And least but not least, the ASUS ROG Pelta will last up to 70 hours between charges. If you do happen to run out of juice at an inopportune moment, a quick 15 minute charge will give you an additional 3 hours of playtime so you can get back into the game tout suite. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "Save 50% Off the ASUS ROG Pelta Wireless Gaming Headset With 50mm Drivers and Tri-Mode Connectivity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/audible-holiday-sale-2026",
+   "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+   "published_at": "2026-12-28T19:45:00Z",
+   "excerpt": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
+   "content_text": "Audible's holiday deal is better than the one we saw during Black Friday and Cyber Mondayl . Starting now and running through December 28, both Amazon Prime and non-Prime members can sign up for four months of Audible Standard for $0.99 per month. In addition to the discounted membership, you also get an extra $20 in Audible credit. This deal is valid for new and previous (currently expired) subscribers, however your mileage may vary (we noticed that some this deal doesn't show up for some account). Afterwards your subscription will convert to $8.99/mo until you cancel. Audible Holiday Deal: 4 Months for $0.99/mo + $20 Audible Credit New and previous subscribers Amazon offers two Audible subscription tiers: Standard and Premium Plus. Standard is a lot less expensive - $8.95 per month compared to $14.95 per month. Standard also gets you access to nearly the same catalog of million plus audiobooks that Premium Plus does. Premium Plus does have an extra \"Plus\" catalog of about 150,000 books. The main difference, however, lies in the credits: Standard gets one free audiobook per month that you can read so long as you maintain your membership . Premium Plus gets you one free audiobook that you keep indefinitely. Unless you really want an audiobook to keep every month, then the Standard subscription is the better deal. Most of the popular audiobook series, including Dungeon Crawler Crawl, Hunger Games, The Stormlight Archive, and more, are available in the Standard collection. You'll save $72 on subscription fees per year not including this discount. Dungeon Crawler Carl audiobooks are on Audible IGN's Jacob Kienlen is a huge fan of the Dungeon Crawler Carl LitRPG series . He's written about many of the books and just recently the series' first ever graphic novel . The books are all currently available as audiobooks, all narrated by Jeff Hays, who is part of Soundbooth Theater. They also all happen to be free to listen to with an Audible membership. Catch up on the latest novel releases, audiobook style Audible is a subscription service that gives you access to over 1.1 million of the best audiobooks without ever having to purchase them. Several best-selling new and recent releases are available in an audiobook format and part of Audible's accessible library. Rebecca Yarros' The Empyrean Series romantasy novels have consistently hit the top of the New York Times' best seller list throughout all of 2025 and they're all available in audiobook format. Sunrise on the Reaping, the latest Hunger Games novel, is narrated by Jefferson White, who you may already know from Yellowstone where he played Jimmy Hudstrom. The audiobook has a listening time of about 12 hours and 48 minutes. If you're looking for something fast-paced and fun, you can also check out Matt Dinniman's popular Dungeon Crawler Carl series. It's currently the bestselling audiobook on Audible right now thanks to excellent narration from Jeff Hays. This new deal will get you the first three DCC audiobooks for only $0.99 . Ever prolific Stephen King released the Never Flinch crime novel in 2025. It's available as a nearly 15-hour long audiobook narrated by veteran Jessie Mueller. If you're a fan of fantasy , check out Brandon Sanderson's Wind and Truth , book five of the popular The Stormlight Archive series. It was released in December of 2024 and runs an epic 63 hours long. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/dexter-actor-michael-c-hall-says-season-4-finale-wouldve-been-a-perfect-ending-for-the-series",
+   "title": "Dexter Actor Michael C. Hall Says Season 4 Finale Would've Been a Perfect Ending for the Series",
+   "published_at": "2026-12-28T19:41:08Z",
+   "excerpt": "Dexter actor Michael C. Hall believes the Season 4 finale would've made for a perfect ending to the entire show.",
+   "content_text": "Spoilers for Dexter and Dexter: New Blood are contained in the article below. Dexter actor Michael C. Hall believes the Season 4 finale would've made for a perfect ending to the entire show. Speaking on the Happy Sad Confused podcast , Hall was asked if there was ever a point during Dexter's original run where he felt like they had essentially peaked and taken the story as far as it could go. He noted that the Season 4 finale may have been a great place to end the show and that would've allowed him to have two of the greatest TV finales ever, following the ending of Six Feet Under. \"If we had stopped after the fourth season, I think I would've been part of two of the greatest television finales ever. If we just ended like, 'Rita's dead, and his baby is born in blood too. The end, goodbye, sorry!' But we continued, and I think the character was reeling after that, and the show was, in a sense, too, because his identity had been fundamentally shaken. The only way we could've gotten where we are now is to have gone through everything he and we have gone through.\" Hall went on to note that he \"owns\" the finale of the original series, believing that the narrative conclusion that the writers came to was \"completely justifiable\" for Dexter's story. However, he believes the execution was \"lacking\" and that the audience isn't interested in seeing Dexter punished like that. That being said, he also recognizes that without the original show's ending, they wouldn't be able to tell stories like Dexter: Resurrection now, and he's glad people were willing to come back after being disappointed. This isn't the first time Hall has been open about his complicated feelings on the original show's finale, as he previously admitted it was unsatisfying . Truth be told, it'll be very interesting to see how Dexter's story does conclusively end one day. In 2013, the original series ended with Dexter sending himself into a self-imposed exile in the Pacific Northwest, removed from any kind of social life. His inner monologue is gone, his sister and wife are dead, and he's ultimately decided that his son would be better off without him. That was intended to be the end of Dexter Morgan, but the creative team reassembled in 2021 to do one last season called Dexter: New Blood . It was intended to give fans a more fulfilling, definitive ending , but it actually just made people even more upset. After a decade of abstinence, Dexter relapses into his murderous tendencies, which ultimately spirals into his downfall. The truth about him is exposed to the local police department and his son, leading to him being shot and killed... until Dexter: Resurrection revealed he was totally fine. Resurrection was another direct response to fans, who didn't want to see the titular character die at the hands of his son. So, how can this show end? Is it really feasible for him to ride off into the sunset? So long as he's killing people, audiences will want to see his story unfold on screen. He's cheated death twice now, so that also seems out of the question. Is prison a valid option? It's hard to say, given he's spent so many years evading police and always gets out of a jam. Ultimately, the fan base seems quite content with Dexter continuing to overcome the odds. They don't really seem to want him to face any kind of justice himself, which may create some problems when it comes to wrapping things up. The ending of Dexter Season 4 may have been the best place to end things, even if it would've been outrageously bleak. It would've been poetic, tragic, and left a hell of an impression on audiences. However, that ship has long sailed. As for how much longer Hall plans to play the character, he noted that he takes things one season at a time now, but the latest season of Resurrection, Season 2, leaves the door open for more adventures. The season finale airs this Friday on Paramount+.",
+   "title_en": "Dexter Actor Michael C. Hall Says Season 4 Finale Would've Been a Perfect Ending for the Series",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/xteink-x4-ebook-reader-deal-december-2026",
+   "title": "The XTEINK X4 Classic 4.3\" Pocket-Sized Ebook Reader Drops to Just $58 Shipped on Amazon",
+   "published_at": "2026-12-28T19:30:00Z",
+   "excerpt": "This tiny - yet usable - ereader measures only 0.19\" thin and weighs less than 3 ounces.",
+   "content_text": "Looking for a super pocketable ebook reader that can be taken anywhere? If the Amazon Kindle is too bulky for your needs, consider the much more discreet XTEINK X4 Classic ereader . For the final week of 2026, Amazon has dropped the price to just $57.74 with free shipping, a hefty 27% instant discount and the best deal I've seen this year. XTEINK X4 Classic 4.3\" Pocket-Sized Ebook Reader for $57.74 The XTEINK X4 Classic packs in a very usable 4.3\" e-ink display in a tiny package. The tablet measures 4.5\" long, 2.7\" wide, and a mere 0.19\" thin. It also weighs in at less than 3 ounces. In fact, it's even smaller than your smartphone. You can slip this into your pants pocket, but there's another nifty way to stow it. It features a magnetic back so you can snap it onto the back of your phone. If your phone doesn't have a magnetic back, you can used the included adhesive magnetic ring. The 4.3\" display is smaller than a Kindle, but still large enough to be usable without squinting. The e-ink display does a great job of replicating the look of text in a real book and it won't strain your eyes if you use it for hours at a time unlike a back-illuminated smartphone screen. It's also energy efficient and will last about 1-2 weeks between charges. Format-wise, it supports EPUB, TXT, MOBI, and PDF formats. You can load books onto it using the official app, the cloud, or a microSD card. The app can even convert ebooks from different formats into a format viewable on the device. Keep in mind, however, that Kindle ebooks aren't supported because they're locked behind DRM protection. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "The XTEINK X4 Classic 4.3\" Pocket-Sized Ebook Reader Drops to Just $58 Shipped on Amazon",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/lg-evo-c6-4k-oled-tv-deal-december-2026",
+   "title": "The 65\" LG Evo C6 4K OLED TV Drops Below $1,200 on Amazon, Better Than Black Friday Pricing",
+   "published_at": "2026-12-28T18:40:00Z",
+   "excerpt": "The best gaming TV.",
+   "content_text": "To cap off the end of 2026, LG's most popular OLED TVs is on sale, this time at its lowest price of the season. Amazon is currently offering the 65\" LG Evo C6 4K OLED TV for $1,198.26 with free shipping. That's about $100 cheaper than the best deal I saw during Black Friday. LG's C-series OLED TV has been our favorite TV for console gaming for many years thanks to its outstanding image quality, low input lag, and high refresh rate. 2026 65\" LG Evo C6 4K OLED TV Drops Below $2,000 The C6 is LG's current 2026 model in the LG's C-series OLED TV lineup. It improves upon the previous generation C5 with a newer processor (for AI and smart TV tasks), newer webOS 26 smart interface, and a refresh rate bump from 144Hz to 165Hz. Outside of that, they're quite similar with comparable image quality. This is also one of the best TVs you can get for streaming 4K HDR content in its intended glory. OLED TVs boast superior image quality compared to most other TVs thanks to their near-infinite black levels, near-infinite contrast ratio, and near-instantaneous response times . The C5 and C6 are equipped with LG's proprietary Evo panel, which is significantly brighter and offers a wider color gamut than traditional W-OLED TVs. The C6 is a perfect complement to current generation consoles like the PlayStation 5 and Xbox Series X. It features a native 120Hz panel that can be pushed to as high as 165Hz, HDMI 2.1 ports across all four inputs, adaptive sync with variable refresh rate (including support for NVIDIA G-Sync), and auto low latency mode. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "title_en": "The 65\" LG Evo C6 4K OLED TV Drops Below $1,200 on Amazon, Better Than Black Friday Pricing",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/bowflex-selecttech-adjustable-dumbbells-deal-december-2026",
+   "title": "BowFlex SelectTech Adjustable Dumbbells Drop Back Down to Their Black Friday Price",
+   "published_at": "2026-12-28T18:35:00Z",
+   "excerpt": "Get swole in 2027 without leaving home.",
+   "content_text": "It’s time to start making those resolutions, and if you’re looking to get fit in 2027, this deal is for you. The BowFlex SelectTech Adjustable Dumbbells are back at Black Friday pricing just in time for the new year. So, it will be easier than ever to get in a set at home. For just $328.98, you can pick up a pair of dumbbells from the brand that’s the gold standard for adjustable weights. Shipping is included, which is a great perk given that these are over 100 pounds combined. Save $71 on BowFlex SelectTech Adjustable Dumbbells Whether you’re lifting heavy during squats and lower-body workouts or lightening the load for upper-body work, the BowFlex Select Tech 552 are extremely versatile. Adjustable in 2.5- or 5-pound increments from 5 to 52.5 pounds, these dumbbells are essentially 15 different weights in one. Not only does this end up saving money, but it also saves space, too. You won’t have some big rack taking up a corner of a room. Instead, each one has about a 17-by-9-inch footprint with a base for storage. Adjusting the dumbbell’s weight is straightforward thanks to a handy side dial that securely locks your desired weight in place. That means you don’t need to deal with the hassle of swapping plates yourself, with the mechanism doing all the work for you. Made with metal, plastic, and rubber components, the BowFlex SelectTech is built to last and help protect your floors. The ergonomic handle also keeps the dumbbells in hand, even when things get a little sweaty. With these adjustable free weights, you can do countless different workouts. Add in a bench, a little cardio, and some bodyweight exercises, and then skip the gym membership altogether. Gyms are a nightmare to hit up in January anyway.",
+   "title_en": "BowFlex SelectTech Adjustable Dumbbells Drop Back Down to Their Black Friday Price",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+   "title": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
+   "published_at": "2026-12-28T18:28:19Z",
+   "excerpt": "PlayStation has just notified users of a privacy policy update that allows Sony to utilize their personal information for \"developing and training\" AI – but the changes were put into effect months ago.",
+   "content_text": "PlayStation has just notified users of a privacy policy update that allows Sony to utilize their personal information for \"developing and training\" AI – but the changes were put into effect months ago. PlayStation began sending users an email notifying them of a \"Global Privacy Policy Update\" last week, as first reported by Notebook Check . The message, which was also received by IGN, said the update was put into effect September 29, 2026, three months ago. \"We have also expanded and clarified some parts of the policy to better explain how we may use your personal information to operate our services, including to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities,\" the email stated. \"No action is needed from you for these changes to take effect.\" Users across social media platforms like Reddit quickly began reporting having received the email before reading PlayStation's full privacy policy for a better understanding of how Sony was using their personal information. Under the \"Services\" line about one third of the way through the page, you can find the line that's been shared around in the days after Christmas. In the document, Sony says it will use users' personal information \"to develop and enhance technologies: for example, we may use PI to develop and optimise user interfaces, game performance, or new technologies, including developing and training artificial intelligence and machine learning models.\" As reported by Kotaku , archival snapshots of the U.S. version of Sony's privacy policy show the page was updated to include the above text September 30, 2026. Aside from just now notifying users of the changes put into action months back, one of the many reasons this has caused a stir is that there is seemingly no option to opt out of the AI-specific changes. Users online have reported having trouble locating any kind of option to remove their personal information from this pool, with the \"Data You Provide\" section of PlayStation's privacy settings seemingly only having options for \"Full\" and \"Limited\" data used for its services. the ps5 is sooooo gonna be my last playstation, it’s not even funny — olu (@officiallyolu) December 24, 2026 Like so many others, the gaming industry has struggled to come to grips with the AI explosion of recent years. While some fight against the push while others adopt it with open arms, Sony has signaled interest in developing its AI tech for some time. In October, Sony filed a patent allowing AI to train NPCs based on data created by the player . Another more recent patent showed the company was interested in developing an AI denoiser . As 2026 comes to a close, gaming fans are looking back at a year that proved to be one of PlayStation's most controversial yet. Beyond the constant backlash it has received following its decision to kill physical discs for new games , one of the more recent examples of fan outcry has seen followers going after Sony for a new post about throwing away PS5 boxes .",
+   "title_en": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+   "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+   "published_at": "2026-12-28T18:14:43Z",
+   "excerpt": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\"",
+   "content_text": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\" In a recent interview with Vlad TV , White said he has no interest in playing games, even after having played multiple characters in video games. He played Blade in Midnight Suns , and now, he's Kordell in GTA 6. He noted that he feels like gaming is a waste of time, but isn't trying to talk down to anyone who enjoys gaming themselves. \"I don’t get it,\" he said. \"I don't understand. There's nothing about it that interests me as a grown man sitting there playing a game. Not to disparage other people, but to me that's like the definition of wasted time. I’ve got other things to do. Again, not judging, just for me, I don't see the benefit.\" Of course, White is 59 years old with three kids. He also has an incredibly prolific career, as he was in three movies this year alone. It's understandable if someone of that ilk doesn't have time to invest in an 80-hour video game. He also still seems to take pride in the game, as he boasted about GTA 6's commercial success , so he still recognizes its stature. The GTA community also isn't really unfamiliar with this kind of commentary, though. On top of this sentiment being echoed by non-gamers anytime a big Rockstar game starts to drum up mainstream attention, other actors in the franchise have also sort of downplayed the medium themselves. Steven Ogg, who plays Trevor in GTA 5, has been very vocal about having no interest in gaming and has referred to GTA as a \"cartoon,\" which some feel is reductive and meant to make it feel like it's just for children. He has been mocked by the community for deflecting toward his interest in classic literature, which some feel creates a degree of pretension. Ogg did seem to be more receptive to the series in the run-up to GTA 6's release, as he joined actor Ned Luke (who plays Michael in GTA 5) to play some of the game . He asked questions and generally seemed more engaged, showing a change of heart. Maybe White will have a similar change in mindset later, if he does eventually have the opportunity to play it. However, others have joked that his comments are actually perfectly in character and sound like something Kordell would say. @screentime Tbf that’s what Kordell would say https://t.co/1blDw6NHKC — Dylan Russell (@Druss235) December 28, 2026 We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
+   "title_en": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
+   "title": "What to Expect from PlayStation in 2027",
+   "published_at": "2026-12-28T17:00:00Z",
+   "excerpt": "God of War Laufey, Final Fantasy 7 Revelation, and every other game coming to PS5. Here's what to Expect from PlayStation in 2027.",
+   "content_text": "2027 can’t come soon enough for PlayStation, because it’s fair to say that 2026 wasn’t its finest year. The exclusives weren’t bad — Saros is a slick sci-fi shooter, and Wolverine is a solid, if not spectacular, slice of action — but perception is everything, and from that perspective it's hard to argue Sony hasn’t taken a hit. Yes, Phantom Blade Zero was a critically acclaimed console exclusive, and the majority of people enjoying GTA 6 have done so on a PS5 — no doubt bringing a financial boon the company’s way — but in terms of PlayStation Studios, things have been slow. The volume has been low, not helped by the ongoing closures of studios and project cancellations. Fairgames, the long-quiet team-based shooter from Haven Studios, has reportedly halted development, and Bluepoint Games, developers of the Shadow of the Colossus and Demon’s Souls remakes, also saw its doors shuttered. Then there’s Dark Outlaw Games, founded by ex-Call of Duty lead Jason Blundell, which was a studio for barely a year. It was closed before even getting to announce a game. But it’s hard to talk about PlayStation in 2026 without talking about two huge stories that dominated the headlines. In July, Sony sent shockwaves through the whole of the video game industry by announcing that after January 2028, no new PlayStation games would be released on discs. Despite the backlash from players, though, Sony has shown zero signs of reversing that decision as of yet. Then there was Hideo Kojima’s seismic move from Sony to Microsoft. After reportedly being deemed too expensive a risk for PlayStation, Xbox picked up his Metal Gear Solid spiritual successor, Physint. Only time will tell if Sony made the right decision to reject the former exclusive and cut ties with Kojima, but the initial optics – considering the Death Stranding creator’s long history with PlayStation and singular creative vision he brings to the medium – were by no means great. So, how will Sony look to turn things around in 2027? Well, a good place to start would be by releasing some great PS5 games. Let’s take a look at those, both exclusive and third-party. They’ll be the final ones you’ll be able to buy on a disc, after all. First-Party and Exclusives Let’s start with the PlayStation Studios games we actually have release dates for, even if that is only two of them. First up is Until Dawn 2 , slated for a January 28 launch. While the original “choose your own horror” was developed by Supermassive Games exclusively for PS4, Sony has taken its sequel in-house, with UK-based Firesprite Games taking the lead. A developer previously known for specialising in VR, with Horizon Call of the Mountain for the seemingly abandoned PS VR2 its most high-profile release, it will be interesting to see how close to the spirit of the 2015 hit this new offering will get. Set on a tropical island, a team of TV ghost hunters heads there to make their next show, only for (presumably) grisly murders to overshadow the production. It won’t be too long at all until we get to choose just how much blood will flow ourselves. The only other PS5 exclusive with a date attached to it is the much-anticipated God of War Laufey . Due on May 20, Kratos’ wife Faye is charging into the action this time around in a story that plays out alongside the 2018 reboot as she navigates her way through the afterlife realm called “The Everywhen”. We still don’t know too much, but the brief looks at gameplay we have had so far promise an evolution of the series’ combat, blending the quick-hit brutality of the early God of War games with the hard-hitting over-the-shoulder violence of the Norse saga. Plus, there’s a talking gelatinous cube called Phranque. How can that not be a good thing? If Sony Santa Monica’s recent track record is anything to go by, we’re in for an almighty fun time. Could 2027 be the year we finally get to play a new Naughty Dog game? It’s been over six years since The Last of Us Part 2, as the Uncharted developer continues work on Intergalactic: The Heretic Prophet . A sci-fi action-adventure that director Neil Druckmann has called the studio’s “most ambitious” game, it has remained elusive to our eyes since its 2024 reveal, but we’re still living in hope that we’ll get to see some gameplay, and play it for ourselves, in the next 12 months. As for other PlayStation Studios, well, we simply don’t have much more concrete information at this point in time. Insomniac is fresh from releasing Marvel’s Wolverine in September, but even given the developer’s prolific nature over the past decade, it would seem a stretch to expect Spider-Man 3 anytime before 2028. If we’re lucky, though, we may well hear something about it before then. A similar thing can be said for Guerrilla Games and its Horizon series. February 2027 will mark five years since Horizon Forbidden West, so one could safely assume production is well underway on the third part of the trilogy. That said, reportedly only a “tiny team” was working on it as late as this summer, so it could still be years off. We can hope for news of it in 2027, but a PS6 launch window release may be a safer bet. It’s been two years since Astro Bot claimed victory at The Game Awards, so can we expect to hear from the little guy again soon? Developer Team Asobi packed so many platforming ideas and PlayStation references into the 2024 game that you may just be wondering how they could possibly come up with enough new ones for a sequel. I’d certainly love the opportunity to play one. Whether we hear about that in 2027 is a completely different question, though. And what about Media Molecule ? Dreams was a fantastic thing, but unfortunately never managed to set the world alight. It will have been eight years since its release in April, and, although the studio was live supporting it for years after launch, surely 2027 is the year we see what the LittleBigPlanet creators have coming next. There are a couple of console exclusives that aren’t coming from in-house Sony studios, though. Those include Kena: Scars of Kosmora , the sequel from Ember Labs which was planned for 2026 but is now due to arrive on both PS5 and PC – we don’t have a release date locked in, but it’s coming at some point in 2027. One we do have an October 27 launch date for is Showa American Story , an action RPG set in an alternate 1980s America that has been heavily influenced by Japanese culture. From Chinese studio Nekcom, it has a distinct, frankly bonkers style to it that will land on PS5 and PC screens. Third-Party and Multiplatform Of course, while the stream of exclusives may look thin right now, multiplatform games are coming thick and fast in 2027. We even know the release dates for some after they moved out of the way of Grand Theft Auto 6 in late 2026. One of those is another vast open-world action-adventure called Ananta , which is arriving as soon as January 15. Developer Naked Rain is certainly trying to pack a lot of different gameplay experiences into this one, with social sim aspects mixed with Spider-Man swinging, Watch Dogs-like infiltrations, and GTA-adjacent character switching and vehicle variety. If more down-to-earth open-world driving is more your sort of thing, though, Forza Horizon 6 will finally be making its way to PS5 on January 26. We gave this beautiful representation of Japanese car culture a full 10 out of 10 review when it originally launched on Xbox and PC earlier in 2026, and if the previous entry is anything to go by, it will prove a big hit once it lands on PlayStation. Perhaps rolling green grasslands and vibrant cities aren’t your cup of tea, and you actually have a yearning for grim, dark, wet hellholes. Well, do I have the game for you. Metro 2039 is the latest entry in 4A Games’ celebrated series. An FPS that leans as much into survival horror as it does into more traditional campaign shooters, everything is pointing towards the February 4 release remaining one of 2027’s greatest games by the year’s end. Fable is another of February’s big hitters, as the long-dormant Microsoft series makes its way to a Sony console for the first time. Playground Games’ reboot of the classic fairy tale-inspired RPG is shaping up to be a charming return to Albion, full of complex world and social systems at its core. With Xbox aiming to return to a more exclusive-led strategy with its own studios’ games, it may well be the last of its kind to release on a PlayStation for the foreseeable future. February is also home to a couple of hotly anticipated remakes and reimaginings. Tomb Raider: Legacy of Atlantis is a retelling of Lara Croft’s first adventure, with Crystal Dynamics teaming up with Flying Wild Hog to bring new life to a genre-defining expedition full of puzzles and T-Rex encounters. Also receiving a new lick of paint is the entry that gave Atlus’ most popular RPG series a footing in the West. Persona 4 Revival is a monster-battling murder mystery set in small-town Japan that is looking even more stylish than ever before. If you’ve never played it before, I simply can’t recommend it enough. BioWare’s closure by EA may mean the prospect of a new Mass Effect is all but over, but there is hope to be found in a couple of sci-fi RPGs coming soon. April 7 sees Exodus arrive, and seeing as it's being developed by Archtype Entertainment, a studio formed by ex-BioWare devs, there is reason to be excited. A third-person shooter in which the fate of the galaxy hinges on your choices sounds familiar, but Exodus looks like far more than just an imitation of Mass Effect, with its own world full of alien races to explore and stories to tell. And that isn’t the only one. While The Expanse: Osiris Reborn does not yet have a release date locked in, Owlcat Games will be hoping its adaptation of the beloved novels and TV series will scratch that Mass Effect itch for many, too. Like February, April is set to be another busy month, especially if you’re into RPGs. That’s because just one day after Exodus, Final Fantasy 7 Revelation arrives. The final part of Square Enix’s remake trilogy brings all of the classic cast together as Vincent Valentine and Cid Highwind join the party to take their fight with Sephiroth through Rocket Town, Wutai, and beyond. With the Highwind airship to help them navigate a huge open world packed full of seemingly endless activities, it's certainly looking set to be one of 2027’s biggest games. With so many questions left to answer, it will need to be, too. How much of the original’s story will change? Will Aerith’s final fate be altered? How many hours will I lose to Queen’s Blood again? All will soon be answered on April 8. Later in the month, on April 27, Injustice 3 arrives from NetherRealm, as its Mortal Kombat-inspired DC fighter series gets another entry. If you fancy beating Batman to a pulp, this is the one for you. For more family-friendly fun, PlayStation platform mascot Spyro is returning to all consoles with Spyro: A Realm Beyond on April 2nd. Then there is everything that we don’t currently have release dates listed for, but we’re hoping will launch in 2027. Let’s zoom through these a little so 2028 doesn’t arrive by the time we’re done here. The Witcher 3: Wild Hunt — Songs of the Past is a story expansion for the all-timer RPG from CD Projekt Red that is releasing a remarkable 12 years after the base game’s original launch. Taking Geralt to the new land of Letten, he’s tasked with tracking down his long-time accomplice, Dandelion, who has, predictably, got himself in a bit of monster trouble. Perhaps you enjoy your RPGs with a splash more Disney magic to them? Well, Kingdom Hearts 4 is aiming for a 2027 release, but I’ll believe it when I see it. This time Sora, Donald, Goofy and the gang will be heading to places such as Coco’s land of the dead, Zootopia animal metropolis, and the best Disney ride of them all, The Haunted Mansion. We don’t know if any Marvel worlds will make it into KH4, but we do know a couple of superhero projects currently in development. Marvel 1943: Rise of Hydra was planned for a Spring 2026 launch, but got pushed back with no further word about the project since. Will 2027 be the year for the long-gestating Captain America and Black Panther narrative-led game? In stark contrast, we very recently got a first look at EA Motive’s Iron Man , which has set a 2027 release window. Zooming around Chicago and blasting people away in your own customised suit seems like a good time to me. Another year, another Resident Evil? Resident Evil Veronica is the latest survival horror remake on the way from Capcom. Alien Isolation 2 will give us another reason to hide from one of gaming’s most terrifying threats. Judas is finally on its way. No Law looks like an incredibly cool immersive sim first-person shooter from The Ascent developers Neon Giant. Stellar Blade: Blood Rain was only officially revealed this past summer, but it’s not outside the realms of possibility that we’ll be playing it in 2027. Gen Atlas is the latest action-adventure from Shadow of the Colossus creator Fumito Ueda. And of course, no upcoming games list is complete these days without a soulslike. If that’s your cup of tea, Lords of the Fallen 2 has you covered. Plus, we haven’t even spoken about GTA 6 . Yes, it's a 2026 game, but surely there’s more on the way from Rockstar in the coming months. Whether that be the “sideways expansion” the studio says the Leonida map has been built for in the form of story DLC or new activities. Or, the release of whatever its version of GTA Online looks like. The gaming event of the century may already have happened, but don’t be surprised to see Grand Theft Auto dominate the conversation for much of 2027, too. Hardware and Tech The PlayStation 5 will be turning seven years old, and if historic cadences are anything to go by when it comes to the lifecycle of gaming hardware, in a normal timeline we’d be semi expecting to see a PlayStation 6 this coming winter. But, with the cost of components soaring through the roof and the general state of the global tech industry where it is today, it would be simply outrageous to see a next generation of consoles arrive in 2027. No one is asking for it, and even fewer people would be able to justify affording it, so I’d say it’s rather unlikely we’ll be imminently moving on from the PS5 generation. That being said, rumours have been swirling around for a while now about PlayStation diving back into the world of handhelds. With Nintendo finding great success with the Switch and Switch 2, plus Xbox making its own strides in that particular hardware space, Sony might not want to miss out on the party. With an exclusive deal reportedly signed with AMD to access its next-gen graphics architecture, it could signal a big play to recapture the success of the PSP, following the relative disappointment of the PS Vita — even though I love that little thing. Could this new handheld come out in 2027? I don’t know. But I’d love to see it. And that’s everything we know is happening in the world of PlayStation in 2027, as well as a fair amount of guesswork and speculation. What are you most looking forward to playing on your PS5 over the next 12 months? Let us know in the comments.",
+   "title_en": "What to Expect from PlayStation in 2027",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/best-deals-for-december-28-2026",
+   "title": "Today’s Top Deals: MSI Claw 8 AI+ Handheld Gaming PC, 65\" LG OLED Evo C6 Smart TV, and BowFlex Dumbbells",
+   "published_at": "2026-12-28T16:30:00Z",
+   "excerpt": "Even with the holidays behind us, today’s savings are still pretty epic.",
+   "content_text": "While the holiday deal season may be in the rearview, you can still find surprising amounts of savings to take advantage of today. Whether you’re looking for a great handheld gaming PC at a solid discount or a new gaming TV at its lowest price yet, chances are good there’s something you’ll want to pick up today. You can even get brand-new Bose QuietComfort Earbuds for just $79 or BowFlex 552 SelectTech Dumbbells for $71 off. TL;DR - The Best Deals for December 28 Check out today’s top deals and read below to learn more. $250 Off the MSI Claw 8 AI+ The price of handheld gaming PCs just keeps going up, but for Best Buy’s Deal of the Day, you can pick up an MSI Claw 8 AI+ for just $1049.99, saving $250. The Intel Core Ultra 7-258V processor and discrete GPU should have no issue running games smoothly on the 8-inch 120Hz FHD display. It’s also equipped with 32GB of DDR5 RAM and a 1TB SSD. Sure, it’s not as powerful as the MSI Claw 8 EX AI+ , but it’s still an extremely capable handheld gaming PC. 65” LG OLED Evo C6 Drops to New Low Price The 65” LG OLED Evo C6 has dropped to its lowest price yet on Amazon. This 2026 upgrade to the LG C5, praised in IGN’s review , features an OLED panel that delivers near-perfect blacks, infinite contrast, stunning highlights, and vibrant colors. It's no slouch for gaming either, with a 165Hz refresh rate in 4K, VRR support, and more on its HDMI 2.1 ports. If you want a great TV that does it all, the LG C6 is it. Save $65 on The Ghost in the Shell Legacy Edition Manga Box Set The Ghost in the Shell Legacy Edition Manga Box Set has dropped to its lowest price ever on Amazon, saving over $65. The original Japanese cyberpunk comic series by Masamune Shirow has its edited pages restored, plus the Deluxe Edition localizations of The Ghost in the Shell 1.5: Human Error Processor and The Ghost in the Shell 2.0: Man-Machine Interface are also included. Each series is bound in hardcover and comes in a premium slipcase with new illustrations from Shirow. That’s not all, as 11 exclusive posters and a set of multicolored Fuchikoma robot stickers come with this box set. Get $71 Off BowFlex 552 SelectTech Dumbbells Making a New Year’s resolution to get fit? A pair of BowFlex 552 SelectTech Dumbbells is down to $328.98 at Amazon and Best Buy, matching Black Friday pricing. These versatile dumbbells adjust from 5 to 52.5 pounds by just turning a dial, making it easy to do a variety of exercises. Not only is the set well-built and ergonomically designed, but it also saves tons of space by replacing all your separate weights. Bose QuietComfort Earbuds for $79 The Bose QuietComfort Earbuds are down to just $79, with the final $50 discount taken at checkout. That’s $100 in savings on quality earbuds with high-end features. To start, you get active noise cancellation to help block sounds in noisy environments. 8.5 hours of battery life on a single charge is solid for earbuds, and Bluetooth multipoint means seamlessly swapping between listening on different devices. For fit, the earbuds come with multiple eartip and stability band sizes, and the Bose app makes customizing audio easy. However, the earbuds sound great straight out of the box. 4 Months of Crunchyroll for $3.99/Mo During Crunchyroll’s year-end sale , you can get four months of the anime streaming platform for as low as $3.99 per month. That’s down from $9.99 per month. It's the Fan tier subscription, but you’ll still enjoy ad-free access to the entire anime library, including simulcasts. Offline viewing is also supported. With a pretty stacked Winter lineup featuring new seasons of Shangri-La Frontier, Mashle: Magic and Muscles, One Punch Man, and MarriageToxin, and more, this subscription is a great way to fill those long winter nights. Other membership tiers are also discounted for those who want to stream on multiple devices at once. MTG x Star Trek Bundle Hits New Low Price The MTG x Star Trek Bundle has dropped to a new low price on Amazon, and the retail giant sells and ships it for added peace of mind. In the box, you'll find nine boosters, 30 land cards (including 10 full-art), 1 alt-art Traditional Foil card, an oversized spindown life counter, and more. It’s ideal for casual deck building with this awesome crossover set that dropped in November. Get 69% Off a Belkin 108W GaN 4-Port Desktop Charging Station Want more ports for your desktop or charging setup? Belkin’s 108W GaN 4-Port Charging Station is incredibly cheap on the Amazon-owned Woot, with free shipping for Prime members. For just $27.99, you get four ports, two USB-C and two USB-A, with a maximum total output of 108W. The GaN tech also ensures safe, efficient charging, and the long 6.6-foot extended power cord is handy, letting you reach far beyond the outlet. Yooka-RePlaylee for PS5 Is $24.99 A disc of Yooka-RePlaylee for PS5 is just $24.99. This remake of the 3D platformer Yooka-Laylee is a really fun time, despite the less-than-stellar review it received on IGN . And for $25, it’s a steal. You’ll get an enhanced, completely rebuilt version that fixes many of the issues users had with the 2017 game.",
+   "title_en": "Today’s Top Deals: MSI Claw 8 AI+ Handheld Gaming PC, 65\" LG OLED Evo C6 Smart TV, and BowFlex Dumbbells",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/we-really-wanted-the-feeling-of-having-swords-clash-how-capcoms-swordplay-masters-used-160-hours-of-motion-capture-footage-to-create-onimusha-way-of-the-swords-hero",
+   "title": "‘We Really Wanted the Feeling of Having Swords Clash’ – How Capcom’s Swordplay Masters Used 160 Hours of Motion Capture Footage To Create Onimusha: Way of the Sword’s Hero",
+   "published_at": "2026-12-28T15:00:00Z",
+   "excerpt": "Capcom used 160 hours of motion capture footage to ensure Onimusha: Way of the Sword's combat really felt like \"having swords clash\".",
+   "content_text": "Humans, they’re pretty cool. We can build monuments, master niche skills, send rockets into space and make damn good video games. On that last one, some of the best of the past few years have come out of Japanese developer Capcom, which has been on a generational run of late with the emergent and constantly surprising open world of Dragon’s Dogma 2 , the slick action-horror of Resident Evil Requiem , and the fancy swordplay and effortless style of Onimusha: Way of the Sword . Well, it seems effortless from the outside. Actors and professional sword masters swung fake weapons at each other for around 160 hours to capture the frenetic, weighty combat of Onimusha: Way of the Sword. They battled and sweated underneath tight lycra from 10am to 6pm for 20 working days, pulling off every possible permutation of Onimusha’s sword swings, parries, deflects, grab counters, and Issen slashes. That’s the level of dedication it takes to create one of the most satisfying and cool combat systems ever made. “We really wanted to sell the feeling of having the swords clash,” director Satoru Nihei told me via a translator. “One of the things that we hit upon really early on was that we needed to create animations that would really sell that idea and that concept. So we went into motion capture and captured all of those individually. A lot of variations, a lot of patterns. If we did get back animations that resembled ones we had previously, we would retake those.” While Onimusha is primarily built around sword duels, Capcom had to take into account the various creatures and hulking giants protagonist Musashi Miyamoto fights. The animators took the recordings from the motion capture sessions and added flourishes, such as Mushashi sinking into the ground when he parries an attack from a colossal enemy, cementing the weight of the strike. Initially, the team used ordinary tools for the job: light weapon props usually made of plastic, foam, or a mix of the two. But the swings didn’t come across as authentic enough — especially when trying to depict the raw power of an enemy such as Benkei, a 10-foot-tall warrior monk clad in heavy armor and wielding a naginata the size of an ordinary man. “So we actually got heavy weapons,” Nihei explained. “I think the performers were probably a little shocked that we went that far. But in order to reach the level or quality that we wanted for that animation, it felt like it was essential to do. There's no sharp edge to those, but they do have quite a bit of heft to them. Obviously, it's very tiring for an actor to be wielding those kinds of props, but they were very receptive and cooperative with helping us to capture those, and the results in the end worked out.” We actually got heavy weapons. I think the performers were probably a little shocked that we went that far. The telemetry from these motion capture sessions was piped into a screen showing a live feed, giving a rough idea of what it looked like on the character models. Capcom owns its own motion capture studio so was able to iterate in real-time and speed up the information exchange between motion capture and animation. Onimusha has some of the best, most expressive facial animation in video games. Capcom also does full performance capture in its motion capture volume, where every movement of the actor is pulled, from facial twitches to the shuffle of their feet as they circle an enemy. Musashi’s facial tics — from his self-satisfied grin to his minor eyebrow raises — really get his character across. You get a sense of the man from his micro expressions and how he moves, in a way I haven’t seen in a game before. “[We would] capture the full body movements, [but also] the breathing, the way they hold themselves,” Nihei said. “It was very important. That added a lot to the character and performances. And even if those other aspects were perfect, if the facial animations or the facial expressions weren't quite right, we would just retake them until we got exactly what we had in mind. “For this particular title, the story was very important, and we really wanted to elevate the story. So having actors who could do those kinds of performances was very important for us. We had very rigorous auditions. We sat down, director, art director, and members from the team would attend those and really make sure that we picked people that could not just perform the actions and motions that we wanted from the body, but also deliver those very convincing performances. So that's maybe the secret to how we managed to get such good facial animations and performances out of the cast.” While Takeki Matsuura did the motion capture for swordplay, Japanese actor Shinji Kasahara introduced “rough edges” to Musashi’s character when development focus shifted from combat to story, depicting a “more human” relatable side of the swordsman. It was perfect and gave the developers something they didn’t know they were even looking for, but Musashi in cutscenes and Musashi in gameplay were almost two different people because of this unexpected quirk in the actor’s performance. “We looked back at the action and were like, ‘Okay, we need to bring some of that into [combat] so that we have this nice kind of merging there where it's balanced between those two sides,” Nihei explained. “So we went back and we reshot some of the actions for Musashi.” One example of this is how Musashi sheathes his sword. Rather than gracefully sliding it in like most samurai, he slams the blade into its sheathe and there’s a satisfying click as the guard hits the stopper. Other little flourishes — like how he almost loses balance and hops on one leg after a heavy swing, or how he rolls his shoulder to reset his Haori coat — fleshes him out even more. “That was something that we were very conscious of after we [captured] the performance side of things, and then having that combination where we have those elements of his personality in both the combat and the cutscenes, I think really helped cement him as a character,” Nihei said. It’s a masterclass in building a character through physicality. Every one of Musashi’s little idiosyncrasies, inside and outside of combat, give him a real humanity, despite the godlike powers bestowed on him by the demon gauntlet fused to his wrist. Yet another win for humans, all our nuances and wrinkles, in a world increasingly obsessed with generative AI . From the master swordsmen swinging heavy props for 160 hours to the lead actor injecting the game with his mannerisms, the human soul at the center of Onimusha: Way of the Sword is what makes it special.",
+   "title_en": "‘We Really Wanted the Feeling of Having Swords Clash’ – How Capcom’s Swordplay Masters Used 160 Hours of Motion Capture Footage To Create Onimusha: Way of the Sword’s Hero",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-doesnt-need-to-go-even-bigger-to-stay-amazing",
+   "title": "Spider-Man: Beyond the Spider-Verse Doesn’t Need to Go Even Bigger to Stay Amazing",
+   "published_at": "2026-12-28T14:00:00Z",
+   "excerpt": "Spider-Man: Beyond the Spider-Verse doesn’t need to go even bigger to stay amazing: The long-awaited film could make this a truly standout Spider-Man trilogy.",
+   "content_text": "Spider-Man had a truly, well, amazing success in 2026 with Spider-Man: Brand New Day, and now, as we look ahead to what’s in store for 2027, the beloved animated movie incarnation of the wall-crawler is headed back to the big screen. We may have had to wait a bit longer — okay, a lot longer — than we would have liked, but Miles Morales’ animated trilogy will get its conclusion soon with next summer’s Spider-Man: Beyond the Spider-Verse . The series kicked off in 2018 with Spider-Man: Into the Spider-Verse, a highly acclaimed box office success that went on to win the Academy Award for Best Animated Feature. That was followed by more critical acclaim and a big jump in box office, from nearly $400 million for the first to nearly $700 million with 2023’s even more gorgeously animated Spider-Man: Across the Spider-Verse. More 2027 Previews How the Heck Did Bad Lieutenant Become a 34-Year-Old Franchise? The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods? Will The Mummy: Book of the Dead Revive the Romantic Blockbuster? Star Wars: 2027 Is the Make-or-Break Moment for the Franchise Saving What’s Left of the DCU Looks Like a Job For Superman Can The Magician’s Nephew Do for Narnia What Barbie Did for Toy Movies? Avengers: Secret Wars - Can It (and Should It) Still Come Out in 2027? The Legend of Zelda: Will Link Talk, Ganondorf's Heel Turn, and More of Our Biggest Questions About the 2027 Movie Guiding the entire series have been producers Lord & Miller (The Lego Movie, Project Hail Mary), with Phil Lord and Rodney Rothman writing the first film, then Lord, Chris Miller, and David Callaham writing Across the Spider-Verse. The Lord/Miller/Callaham trio return as writers for Beyond the Spider-Verse, which is directed by Bob Persichetti and Justin K. Thompson. There are plenty of reasons to think this will be a trilogy that sticks the landing, given that there’s something of an all-stars group behind the scenes, as Persichetti previously directed Into the Spider-Verse alongside Peter Ramsey and Rodney Rothman, while Thompson directed Across the Spider-Verse with Joaquim Dos Santos and Kemp Powers. Beyond the Spider-Verse is also being touted as the first-ever animated movie formatted completely for IMAX screens, which is exciting considering how visually remarkable these films have been. Among the voice cast, the series mainstays are back, including Shameik Moore as Miles Morales, Hailee Steinfeld as Gwen Stacy, Jake Johnson as Peter B. Parker, Kimiko Glenn as Peni Parker, Brian Tyree Henry as Jefferson Morales, Lauren Vélez as Rio Morales, Oscar Isaac as Miguel O'Hara, and Greta Lee as Lyla, along with Across the Spider-Verse additions Jason Schwartzman as the Spot, Karan Soni as Spider-Man India, Daniel Kaluuya as Spider-Punk, and Jharrel Jerome as Miles G. Morales / The Prowler. Also back this time are several voice actors from the first film not present in Across the Spider-Verse (or at least not there long enough to speak on-screen), including Nicolas Cage as Spider-Man Noir, John Mulaney as Spider-Ham, Marvin Jones III as Tombstone, and Liev Schreiber as Kingpin. Oh, and he might not be playing Blade, but Mahershala Ali still has a Marvel role, as he returns as the alternate universe version of Miles’ uncle, Aaron Davis. If the otherwise adored Across the Spider-Verse faced any consistent criticism, it was for its abrupt cliffhanger ending, which left off with Miles Morales realizing his attempt to return home had instead brought him to the wrong universe. There, he was captured by his own counterpart, who, rather than becoming Spider-Man, had taken on the villainous guise of the Prowler. Meanwhile, with Spot’s attack on Miles’ actual universe imminent, Gwen Stacy assembled a group of trusted allies who were willing to go against the wishes of Spider-Society leader Miguel O’Hara. Miles himself had previously disobeyed Miguel and fled from him when he learned Miguel intended to let Miles’ dad be killed by the Spot as a necessary “canon event.” Beyond the Spider-Verse was originally scheduled to open in March 2024, less than a year after Across the Spider-Verse. That would have made the wait after that cliffhanger far less excruciating for fans, but at the same time, it always seemed widely unrealistic given the complicated nature of crafting these films and their incredible animation, and that it took five years to complete just the one sequel. That being the case, the fact that we’re getting this third movie four years after the second one doesn’t seem so bad, right? But okay, it did take quite a while and multiple release date shifts all the same. An intriguing lead-in decision was made recently when it turned out the post-credit scene for the live-action Spider-Man: Brand New Day — depicting the Spider-Man tracker app, created by Ned Leeds in that mega-blockbuster, moving off of Earth, declaring it has found Spider-Man — was in fact a tease for Beyond the Spider-Verse and not Avengers: Doomsday or the next Tom Holland solo Spider-Man movie as originally assumed. Was this just a bit of fun Sony had, handing off their live-action Spidey to their animated one? Or does it actually indicate some sort of crossover between the MCU and Spider-Verse films? I’m going to bet that if there’s any sort of more notable MCU crossover in Beyond, it won’t take up a ton of screentime and be more of the cameo variety again. That wouldn’t be out of nowhere, given that Beyond the Spider-Verse had several small connections to the MCU as Miles traveled through the Spider-Society’s Spider-HQ, including Miguel referencing Doctor Strange’s actions in Spider-Man: No Way Home; using archival footage of Andrew Garfield’s Peter Parker (granted, taken from The Amazing Spider-Man, but Garfield’s Spidey is officially MCU canon too now); and featuring a fun cameo from Donald Glover as an imprisoned live-action version of Aaron Davis / The Prowler, paying off Glover’s role as Aaron in Spider-Man: Homecoming. There was also that moment where Spot popped into Sony's mostly ill-fated “Spider-Man Universe without Spider-Man” and met Venom’s Mrs. Chen — and lest we forget, Venom did briefly visit the MCU too. Still, I’m going to bet that if there’s any sort of more notable MCU crossover in Beyond the Spider-Verse, it won’t take up a ton of screentime and be more of the cameo variety again. Sure, anything is possible, but if the entire second half of the movie turned into some crazy team-up between animated Miles and live-action Tom Holland Peter Parker, that would probably be getting too untethered from the core of these films… as wild as they are. Across the Spider-Verse made the understandable move for a big superhero sequel of expanding the story and going bigger, and did so in a very successful manner. Miles left his own universe, going from meeting a handful of other Spider-Man variants in his first adventure to a whole society of them, including plenty of notably out-there variations. And with Spot’s threat and the canon event concept introduced, Miles’ entire universe — and indeed, the multiverse at large — could face imminent destruction (yep, again !) if Miles follows his heart and saves his father. Those are stakes aplenty already, even as the first trailer, recent quotes from Lord and Miller, and the entire approach to the series so far indicates the intention to maintain the impressive emotional grounding the Spider-Verse films have always had, thanks to keeping the focus on who Miles is as a young man and the strong bond he has with his family. As the trailer shows, this is a “picking right up where we left off” sequel, which makes sense given that Across the Spider-Verse did feel like one half of this story. Going bigger can only get you so far, but Lord & Miller and their collaborators have proven they know just the amount of easter egg-type fun they can sneak in for fans, intermixed with this franchise’s exciting, visually dynamic action set pieces, while still not losing sight of the elements that make viewers care so much for Miles, including getting us to love his parents like he does and invest in his friendship (or more?!) with Gwen. Going back to the crossover possibilities, as the only Marvel-based movie opening between the fifth and sixth Avengers movies — albeit one completely made by Sony — there’s been fan speculation that Beyond the Spider-Verse could include some sort of hand-off or lead-in to Secret Wars; personally, I’d rather they didn’t do that. This is a series that’s been so wonderfully crafted so far, with such a specific vibe of its own, and while it makes sense to acknowledge its connections to other Marvel lore — maybe Doctor Doom can get a mention this time? — there’s no need to tie them that closely together, especially as this trilogy wraps up. Doing so would feel like it undermines getting a proper conclusion to Miles’ story and the journey these films took him on, even as we presume there might be some light set-up for the animated spin-offs for Spider-Punk and Gwen that we know are in development. Spider-Man: Beyond the Spider-Verse opens June 18, 2027.",
+   "title_en": "Spider-Man: Beyond the Spider-Verse Doesn’t Need to Go Even Bigger to Stay Amazing",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+   "title": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+   "published_at": "2026-12-28T08:13:52Z",
+   "excerpt": "PlayStation is being publicly mocked yet again after one of its official accounts told players it's OK to throw away their PS5 console's box despite Sony's own return policy suggesting the opposite.",
+   "content_text": "PlayStation is being publicly mocked yet again after one of its official accounts told players it's OK to throw away their PS5 console's box despite Sony's own return policy suggesting the opposite. The latest Sony snafu began when the PlayStation UK X/Twitter account shared a new post early December 26. With just one sentence, it said, \"PSA: It's OK to throw away the cardboard box your PS5 came in.\" What was likely meant to be a harmless, gift-themed social media post published in time for the Christmas season quickly went awry. Fans wasted no time in letting the official PlayStation account know that it was not, in fact, OK to toss a newly opened PS5 box, at least if you're the cautious type. With 2.2 million views and one glaring community note at the time of this piece's publication, its most popular reply is a screenshot of Sony's own hardware return page . \"Any products returned must be sent back with the original packaging and include any manuals, cables, and accessories,\" the page says. \"For more details, please see the returns refund policy.\" That aforementioned community note alerts users to the same context, saying, \"PlayStation UK's hardware returns policy requires original packaging for returns under its 30-day goodwill policy.\" It means that, should someone have opened a new PS5 on Christmas morning (or ever, really) they may want to leave the box laying around for at least a few more weeks to make sure they're satisfied with their purchase. That's, of course, the opposite advice PlayStation's otherwise innocuous post offered, which is why seemingly thousands of followers from across social media replied and quoted the post in the days that followed. To make matters worse for Sony, many of the now viral replies have used the opportunity to take a jab at the company. PSA: PLEASE DONT RETURN YOUR CONSOLES PLEASEEEEEEE — caco (@cacozone) December 26, 2026 https://t.co/bQ79cJMYec — nilah (@nxcarts) December 26, 2026 @PlayStationUK https://t.co/P5t14etoLa — Moon Roll (@moonroll) December 26, 2026 \"The irony of making a comment on throwing physical stuff away,\" one reply said . \"Why do they keep saying things that can be turned against them to extent?\" As brutal as the online takedown of PlayStation UK's PS5 box post has been, this is really only the latest example of the internet lashing out against Sony's gaming strategy. There's a good chance you've already heard about its decision to kill physical disc production for new games starting January 2028 . Announced in July of this year, the fallout has seen the company relentlessly attacked across all social media channels , regardless of whether posts have anything to do with game distribution . You'll see many similar responses to the new post in question. Although many are mostly just having fun with their chance to make a joke at PlayStation's expense, the fight to keep physical gaming alive is a very real thing for many others. \"Yeah, ever since July 1st we know you are all about throwaway stuff now,\" a reply from X user and game preservation account @DoesItPlay1 said . \"Customer experience, legacy, reputation, good will from fans. Throw all that s**t out to squeeze more money out of people despite still generating profit from physical games. Way to go.\" As far as physical discs go, Sony's late-July response to the backlash suggested it will not reverse course on its decision . Regarding PlayStation UK's controversial PS5 box post, it's unclear if the company has any plans to amend or delete the message. The official German PlayStation account faced similar negative reaction for one of its posts just last week and ended up removing it altogether . For more, you can read about how physical media sales reached strong numbers in the last few weeks .",
+   "title_en": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+   "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+   "published_at": "2026-12-27T23:28:33Z",
+   "excerpt": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+   "content_text": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\" The organization, which represents 38,000 members, published a public letter December 15, 2026, saying it was \"alarmed and dismayed by the depiction of violence against health care workers and patients\" in a GTA 6 hospital. In an attempt to \"urge Rockstar Games to stand with us,\" president and emergency physician Dr. Ryan A. Stanton directly addressed studio founder and president Sam Houser when asking to have the content in question pulled. The ACEP outlined three ways it has asked the GTA 6 developers to take action. These include removing missions and scenarios that \"encourage violence within hospitals or against health care workers,\" altering hospitals to be safe zones where violence is not permitted, and \"publicly acknowledging the epidemic of workplace violence against health care workers and expressing support for their safety.\" It added that, for the health care workers it believes are affected by this kind of violence, \"this is not a game.\" \"Every day, emergency physicians, nurses, and other health care professionals face threats and physical assaults while fulfilling our commitment to care for anyone, at any time,\" the letter continued. \"At a time when we are fighting to protect our workforce and patients, the normalization and trivialization of violence within hospitals for entertainment is unacceptable. This is not a broader debate about violence in video games. This is about corporate responsibility and respect for those who serve as our nation's health care safety net. \"ACEP stands ready to meet with Rockstar Games to discuss these concerns and how your company can leverage its considerable platform to be part of the solution. Hospitals should be places of healing, not targets of violence. No health care professional should have to risk their own life to save someone else's.\" Warning! Spoilers for GTA 6 Chapter 1 follow. Which GTA 6 mission incurred the wrath of the ACEP was not specifically mentioned in Stanton's letter, but we have at least one guess. The closing moments of the game's first chapter see players take control of both Jason and Lucia in a mission set in Vice City Hospital called 'Discharge Time.' It's here that Jason is being treated for some serious injuries before Lucia shows up to check him out early, but it doesn't take long before a hail of bullets flies in their direction. GTA 6 features a robust morality-based system that keeps track of player behavior as the story unravels. Killing civilians, among many other things, is one way many to get Jason and Lucia's Criminal Profile to trend in a more negative direction, with relationships with other character up to be affected depending on how careful you are. Theoretically, Rockstar could give in to the ACEP's demands, though adding hospitals to its list of safe zones and reworking Discharge Time would likely be an enormously complicated and costly task. \"According to the U.S. Bureau of Labor Statistics, health care and social assistance had the highest rate of significant nonfatal workplace violence injuries of any private industry sector in 2021–2022, accounting for nearly 73% of these injuries and occurring at nearly five times the private industry average,\" an early portion of the letter said. \"Our nation's emergency departments are on the front lines of this epidemic. A 2024 ACEP poll found that 91% of emergency physicians reported that they or a colleague had been threatened or attacked in the preceding year, with 71% reporting that violence was increasing.\" Attempts to link Grand Theft Auto to real violence are nothing new for Rockstar. Miami-Dade Sheriff Rosie Cordero-Stutz and Commissioner Juan Carlos Bermudez argued against celebrating GTA in Miami , which the fictional location of Vice City is based on, before an extensive but discreet marketing campaign was approved just days later . Fox News host Rachel Campos-Duffy said during a Fox & Friends broadcast that she was \"not thinking [GTA 6] is a good thing for our culture and society.\" The Atlanta Police Department asked citizens not to \"confuse virtual entertainment with real-life decisions\" back in November. Whether Rockstar will respond to the ACEP's requests remains to be seen. In the meantime, GTA 6 has continued to be a cultural juggernaut. It released for PlayStation 5 and Xbox Series X/S November 19 and was quickly crowned the biggest entertainment launch of all time . Updated figures in December suggested that it had continued to sell well and would stay a popular game in the months and years ahead . Last week, musician Travis Scott enlisted Lucia actress Manni L. Perez to reprise her role for a live-action music video . We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
+   "title_en": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "ign",
+   "domain": "game",
+   "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+   "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+   "published_at": "2026-12-27T21:42:41Z",
+   "excerpt": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
+   "content_text": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link. Gaming and music fans unexpectedly came together today when both communities realized that the 'Say So' singer-songwriter had taken to X/Twitter to publicly call out the Final Fantasy studio. She unraveled a series of three posts aimed at Square Enix, directly tagging it in each. \"Your website is so garbage,\" Doja Cat said in one post. \"Y'all are f**kin' scamming and it's pathetic,\" she said in another. \"ur soooooo embarrassing wow give me my f**kin account NOW,\" she added . What exactly had happened at the time of her original posts is unclear, but many believe Doja Cat had somehow been locked out of Final Fantasy 14 , a game she's played on her dojacattington Twitch channel in the past. Although she's recently spent most of her time live playing Blizzard Entertainment's Overwatch, no one enjoys being locked out of their personal accounts, so it didn't take long for the pop-rap star's community of followers to spring into action. \"Thank you for using your platform to let them know!! Finally they might listen,\" one fan replied regarding Square Enix's website. \"Fix this or this will be your final fantasy,\" another said , tagging the company. \"Don't make Doja pissed,\" someone else replied . Then, about 12 hours later, Doja Cat returned to X to share an update. Instead of saying she was able to get in contact with Square Enix, she actually issued a brief apology to the company. She explained that it wasn't its fault that she was locked out of her account but instead that she had gotten \"phished by a phony Square Enix link.\" i got phished by a phony squareenix link 😞 sorry @SquareEnix it’s not ur fault. i’ll make sure stuff is legit next time 😟 — DOJA CAT (@DojaCat) December 27, 2026 \"Sorry, @Square Enix,\" she said. \"It's not ur fault. I'll make sure stuff is legit next time.\" Despite admitting that her anger may have been a bit misdirected, fans are still replying to her to ask that she continue asking for the company to fix its website. Meanwhile, she's instead directed her posts to music-focused media company Genius. \"Everybody on lunch break at Genius Industries eating a bowl of ants rn,\" Doja Cat said . Doja Cat has become somewhat of a gaming icon in the last few years. Aside from her documented history as a Twitch streamer, she's also appeared as one of the many, many skins in Fortnite . More recently, she's taken aim at GTA 6 developer Rockstar Games after she was excluded from its latest release. She also recently joined 007 First Light for a new playable mission , and PlayStation brought her in for a new PlayStation 5 ad . Photo by Gilbert Flores/Variety via Getty Images.",
+   "title_en": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "published_at": "2026-12-27T14:50:31Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "title": "Bringing real-time security oversight to AI agents",
+   "published_at": "2026-12-22T14:02:46Z",
+   "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "content_text": "",
+   "title_en": "Bringing real-time security oversight to AI agents",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "published_at": "2026-12-16T20:03:38Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "published_at": "2026-12-16T16:00:35Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Advancing frontier cyber defense with Gemini Titanium",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "published_at": "2026-12-15T18:01:30Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Lyria 4: Evolving music generation into co-production",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "published_at": "2026-12-15T17:53:30Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "How Gemini 4 is helping scientists accelerate their research",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "published_at": "2026-12-15T09:55:26Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Decision 2: A frontier decision model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "Easing power grid congestion",
+   "published_at": "2026-12-11T14:59:34Z",
+   "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "content_text": "",
+   "title_en": "Easing power grid congestion",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "title": "Accurate, robust transcription for real-world audio",
+   "published_at": "2026-12-10T17:06:40Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Accurate, robust transcription for real-world audio",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "published_at": "2026-12-10T13:59:25Z",
+   "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "content_text": "",
+   "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "title": "Introducing Gemini Helium",
+   "published_at": "2026-12-08T14:20:38Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini Helium",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "published_at": "2026-12-08T14:20:38Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Nano Banana 3 brings precise creative control to your images",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "published_at": "2026-12-01T17:01:46Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "published_at": "2026-12-01T16:58:29Z",
+   "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "content_text": "",
+   "title_en": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "published_at": "2026-11-24T13:07:53Z",
+   "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "content_text": "",
+   "title_en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "published_at": "2026-11-23T16:59:40Z",
+   "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "content_text": "",
+   "title_en": "Finding faster quantum algorithms with agents and formal verification",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "title": "Introducing Gemini 4 Neon",
+   "published_at": "2026-11-18T21:35:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Neon",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "published_at": "2026-11-18T21:35:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "title": "Genie 4 is now available",
+   "published_at": "2026-11-18T18:13:42Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Genie 4 is now available",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "title": "Introducing Gemini 4 Hydrogen",
+   "published_at": "2026-11-12T18:00:50Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 4 Hydrogen",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "published_at": "2026-11-11T15:00:15Z",
+   "excerpt": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+   "content_text": "",
+   "title_en": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "title": "Gemini 4 Carbon is now available",
+   "published_at": "2026-11-10T16:03:47Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Carbon is now available",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "published_at": "2026-11-10T12:02:28Z",
+   "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+   "content_text": "",
+   "title_en": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "title": "Opening the datasets behind our AI weather models",
+   "published_at": "2026-11-10T11:13:04Z",
+   "excerpt": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+   "content_text": "",
+   "title_en": "Opening the datasets behind our AI weather models",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "published_at": "2026-11-09T19:51:47Z",
+   "excerpt": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+   "content_text": "",
+   "title_en": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "published_at": "2026-11-05T17:05:16Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "title": "Agentic cheminformatics with Google Antigravity",
+   "published_at": "2026-11-03T17:01:49Z",
+   "excerpt": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+   "content_text": "",
+   "title_en": "Agentic cheminformatics with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+   "title": "Speeding up planning decisions with AI",
+   "published_at": "2026-10-30T14:18:30Z",
+   "excerpt": "Google DeepMind and UK government work together to reduce planning assessment times",
+   "content_text": "",
+   "title_en": "Speeding up planning decisions with AI",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+   "title": "Gemini 4 Carbon: Our next frontier model",
+   "published_at": "2026-10-28T17:00:58Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Carbon: Our next frontier model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "title": "Genie 4: A new generation of world simulation",
+   "published_at": "2026-10-27T16:01:38Z",
+   "excerpt": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+   "content_text": "",
+   "title_en": "Genie 4: A new generation of world simulation",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+   "title": "Beyond tree cover: mapping the world’s forest types",
+   "published_at": "2026-10-22T14:30:24Z",
+   "excerpt": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+   "content_text": "",
+   "title_en": "Beyond tree cover: mapping the world’s forest types",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+   "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+   "published_at": "2026-10-15T16:08:03Z",
+   "excerpt": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+   "content_text": "",
+   "title_en": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+   "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+   "published_at": "2026-10-14T02:00:14Z",
+   "excerpt": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+   "content_text": "",
+   "title_en": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+   "title": "Developing Gemini 4 Argon responsibly and safely",
+   "published_at": "2026-10-13T19:43:07Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Developing Gemini 4 Argon responsibly and safely",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+   "title": "Gemini 4 Argon for Robotics",
+   "published_at": "2026-10-13T16:01:58Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon for Robotics",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+   "title": "Gemini 4 Argon: Built to solve your hardest problems",
+   "published_at": "2026-10-13T16:01:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon: Built to solve your hardest problems",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+   "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+   "published_at": "2026-10-06T19:57:04Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.6
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+   "title": "Gemini 4 Argon: our next era of frontier intelligence",
+   "published_at": "2026-09-30T20:01:45Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 4 Argon: our next era of frontier intelligence",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+   "title": "Introducing SynthID Bio",
+   "published_at": "2026-09-30T15:03:07Z",
+   "excerpt": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+   "content_text": "",
+   "title_en": "Introducing SynthID Bio",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+   "title": "Introducing Gemini 3.8 Live with Live Avatar",
+   "published_at": "2026-09-24T16:20:39Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Live with Live Avatar",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
+   "title": "Advancing Private AI Compute with secure, server-side memory",
+   "published_at": "2026-09-23T16:00:57Z",
+   "excerpt": "Introducing private, server-side memory to Private AI Compute for personal AI.",
+   "content_text": "",
+   "title_en": "Advancing Private AI Compute with secure, server-side memory",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
+   "title": "Gemini 3.8 text-to-speech says hello",
+   "published_at": "2026-09-23T15:25:14Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini 3.8 text-to-speech says hello",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
+   "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+   "published_at": "2026-09-15T17:05:57Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+   "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+   "published_at": "2026-09-08T14:00:15Z",
+   "excerpt": "AlphaGenome Atlas maps the molecular effects of 9 billion single-letter DNA variants across the human genome.",
+   "content_text": "",
+   "title_en": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
+   "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+   "published_at": "2026-09-03T15:02:08Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises/",
+   "title": "Proactive cyber defense for governments and enterprises",
+   "published_at": "2026-09-02T16:24:24Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Proactive cyber defense for governments and enterprises",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
+   "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+   "published_at": "2026-09-02T16:18:31Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/",
+   "title": "Introducing agentic video understanding with Gemini",
+   "published_at": "2026-09-01T17:08:51Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing agentic video understanding with Gemini",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/",
+   "title": "Gemini Omni 1.1 Flash lets you build with more control",
+   "published_at": "2026-08-27T16:11:32Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Omni 1.1 Flash lets you build with more control",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+   "title": "Piloting the world's first double-blind AI evaluations",
+   "published_at": "2026-08-27T12:59:16Z",
+   "excerpt": "Piloting the world's first double-blind AI evaluations",
+   "content_text": "",
+   "title_en": "Piloting the world's first double-blind AI evaluations",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/",
+   "title": "Intelligent transcription with Gemini 3.5 Transcribe",
+   "published_at": "2026-08-26T17:01:00Z",
+   "excerpt": "Now you can get more intelligent speech-to-text transcription with Gemini 3.5 Transcribe.",
+   "content_text": "",
+   "title_en": "Intelligent transcription with Gemini 3.5 Transcribe",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+   "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+   "published_at": "2026-08-21T11:59:48Z",
+   "excerpt": "Google DeepMind partners with game studios to prototype breakthrough AI gameplay.",
+   "content_text": "",
+   "title_en": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-7-flash/",
+   "title": "Introducing Gemini 3.7 Flash",
+   "published_at": "2026-08-13T17:04:18Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.7 Flash",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+   "title": "Putting sign language AI into users’ hands",
+   "published_at": "2026-08-12T14:01:59Z",
+   "excerpt": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
+   "content_text": "",
+   "title_en": "Putting sign language AI into users’ hands",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+   "published_at": "2026-08-06T15:06:15Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/",
+   "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+   "published_at": "2026-07-30T15:00:59Z",
+   "excerpt": "Gemini Robotics ER 2 helps robots reason, collaborate, and solve real-world tasks. It represents a step change in video understanding, tool orchestration, and multi-robot collaboration for robotic applications.",
+   "content_text": "",
+   "title_en": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
+   "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+   "published_at": "2026-07-29T16:02:10Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+   "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+   "published_at": "2026-07-28T13:21:37Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Gemini Robotics 2 brings whole body intelligence to robots",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission/",
+   "title": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+   "published_at": "2026-07-22T13:38:54Z",
+   "excerpt": "Google commits $40M in AI tokens and credits for the Genesis Mission",
+   "content_text": "",
+   "title_en": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "deepmind",
+   "domain": "ai",
+   "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber/",
+   "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+   "published_at": "2026-07-21T15:16:30Z",
+   "excerpt": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
+   "content_text": "",
+   "title_en": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+   "lang": "en",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "published_at": "2026-12-21T18:12:39Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "published_at": "2026-12-21T17:08:49Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "published_at": "2026-12-18T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "published_at": "2026-12-17T19:24:18Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "published_at": "2026-12-17T17:52:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "published_at": "2026-12-17T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "published_at": "2026-12-17T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "SmolSwarm: learning to collaborate through self-distillation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "title": "Hugging Face Memo Series",
+   "published_at": "2026-12-16T12:20:44Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hugging Face Memo Series",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "published_at": "2026-12-16T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "published_at": "2026-12-15T15:47:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "published_at": "2026-12-15T15:13:08Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "published_at": "2026-12-15T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "published_at": "2026-12-15T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "published_at": "2026-12-11T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "published_at": "2026-12-11T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "published_at": "2026-12-10T09:18:08Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "title": "Phonon TTS now speaks 15 languages",
+   "published_at": "2026-12-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Phonon TTS now speaks 15 languages",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/color-speech",
+   "title": "Accelerating Color’s beta development with open models",
+   "published_at": "2026-12-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Accelerating Color’s beta development with open models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "published_at": "2026-12-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "published_at": "2026-12-09T19:14:53Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "published_at": "2026-12-09T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "title": "Post-quantum SSH on the Hub",
+   "published_at": "2026-12-08T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Post-quantum SSH on the Hub",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "title": "Harness Adapters for All, Now!",
+   "published_at": "2026-12-07T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Harness Adapters for All, Now!",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/qwen4",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "published_at": "2026-12-04T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "published_at": "2026-12-02T15:06:47Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "published_at": "2026-12-02T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Voice Code Bench joins the Open ASR Leaderboard",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "published_at": "2026-11-30T22:15:02Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "State of Open Source on Hugging Face: Fall 2026",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "published_at": "2026-11-30T15:10:01Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "title": "Edge AI in wonderland",
+   "published_at": "2026-11-30T11:16:32Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Edge AI in wonderland",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "title": "Evaluating agents entirely on the Hub",
+   "published_at": "2026-11-28T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Evaluating agents entirely on the Hub",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "published_at": "2026-11-27T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "published_at": "2026-11-26T11:37:17Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "published_at": "2026-11-26T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "published_at": "2026-11-25T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "title": "How to build and maintain an agentic evaluation",
+   "published_at": "2026-11-23T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "How to build and maintain an agentic evaluation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/inkling2mini",
+   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "published_at": "2026-11-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "published_at": "2026-11-20T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "published_at": "2026-11-18T19:54:56Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+   "title": "Why your fine-tuning job takes longer than the FLOPs say",
+   "published_at": "2026-11-18T18:53:43Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Why your fine-tuning job takes longer than the FLOPs say",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/moe-expert-streaming",
+   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "published_at": "2026-11-18T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/rumble-2-flash",
+   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "published_at": "2026-11-18T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/openrouter",
+   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "published_at": "2026-11-16T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+   "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "published_at": "2026-11-12T19:07:35Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/3d-lora-finetuning",
+   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "published_at": "2026-11-12T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/qvac/botpsy",
+   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "published_at": "2026-11-11T05:01:16Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/token-pooling",
+   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "published_at": "2026-11-11T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+   "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "published_at": "2026-11-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/decision",
+   "title": "Decision Models in Hugging Face",
+   "published_at": "2026-11-10T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Decision Models in Hugging Face",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+   "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "published_at": "2026-11-09T12:34:29Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "published_at": "2026-11-06T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/phonon-tts",
+   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "published_at": "2026-11-05T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+   "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+   "published_at": "2026-11-04T17:50:10Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+   "title": "Palette: teaching a small model to build decks in your design language",
+   "published_at": "2026-11-03T16:35:36Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Palette: teaching a small model to build decks in your design language",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/cwe-bench",
+   "title": "CWE-bench v2: More coverage, quality, and transparency",
+   "published_at": "2026-11-03T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "CWE-bench v2: More coverage, quality, and transparency",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/transformers-mic",
+   "title": "Transformers Model Integration Contracts",
+   "published_at": "2026-11-03T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Transformers Model Integration Contracts",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+   "title": "Granite Switch 4.1.1 — Update models like you update software",
+   "published_at": "2026-10-29T13:37:07Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Granite Switch 4.1.1 — Update models like you update software",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/announcing-project-protostar",
+   "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/mistral-large4",
+   "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.1
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/anydecisionmodel",
+   "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "published_at": "2026-10-29T00:00:00Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.7
+   }
+  },
+  {
+   "source_id": "hf_blog",
+   "domain": "ai",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+   "title": "Build specialized multimodal models with LFM3",
+   "published_at": "2026-10-27T17:16:52Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Build specialized multimodal models with LFM3",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.3
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "published_at": "2026-12-23T15:21:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Transforming raw NMR spectra into precise molecular structures",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "published_at": "2026-12-22T15:57:40Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "Embedding-free topic discovery in Google Shopping",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "published_at": "2026-12-18T22:05:00Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "title": "Mathematical proof discovery with Gemini",
+   "published_at": "2026-12-18T19:40:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Mathematical proof discovery with Gemini",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "published_at": "2026-12-18T16:53:57Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "title": "Building planetary resilience against disease outbreaks",
+   "published_at": "2026-12-16T21:50:44Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Building planetary resilience against disease outbreaks",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "published_at": "2026-12-15T20:59:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "published_at": "2026-12-11T17:00:02Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "10 years: From a landmark paper to one million AI eye screenings",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "published_at": "2026-12-08T22:34:04Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "published_at": "2026-12-04T16:05:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Commitment tuning: Training reasoning models without annotated rationales",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 6.0
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "published_at": "2026-12-03T17:11:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "published_at": "2026-11-30T19:25:53Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Bringing climate risk into focus with GenFocal",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "published_at": "2026-11-25T17:10:27Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Verifiable Social Reasoning for LLM Assistants",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "title": "Supercharging transformer residual connections",
+   "published_at": "2026-11-23T17:21:12Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Supercharging transformer residual connections",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+   "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "published_at": "2026-11-20T23:30:30Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+   "title": "A game you cannot win unless you have a quantum computer",
+   "published_at": "2026-11-19T20:03:00Z",
+   "excerpt": "Quantum",
+   "content_text": "",
+   "title_en": "A game you cannot win unless you have a quantum computer",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+   "title": "Advancing science & engineering with Antigravity’s /teamwork",
+   "published_at": "2026-11-13T20:47:18Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "Advancing science & engineering with Antigravity’s /teamwork",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+   "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "published_at": "2026-11-11T19:54:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
+   "title": "Exploring the world's languages with Language Explorer",
+   "published_at": "2026-11-09T20:29:39Z",
+   "excerpt": "Natural Language Processing",
+   "content_text": "",
+   "title_en": "Exploring the world's languages with Language Explorer",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+   "title": "Detecting signs of hypertension using wearable sensors",
+   "published_at": "2026-11-05T16:01:08Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Detecting signs of hypertension using wearable sensors",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+   "title": "Agile Deliberation: How AI helps humans define the gray areas",
+   "published_at": "2026-11-04T18:07:05Z",
+   "excerpt": "Data Mining & Modeling",
+   "content_text": "",
+   "title_en": "Agile Deliberation: How AI helps humans define the gray areas",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+   "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "published_at": "2026-10-27T17:35:00Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+   "title": "Bringing foundational models to the front lines of TB screening",
+   "published_at": "2026-10-23T18:51:33Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Bringing foundational models to the front lines of TB screening",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
+   "title": "Empowering frontline maternal care with AI-assisted ultrasound",
+   "published_at": "2026-10-21T16:23:53Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Empowering frontline maternal care with AI-assisted ultrasound",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+   "published_at": "2026-10-16T18:11:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
+   "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
+   "title": "Analyzing technical documents with Deep Review",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Analyzing technical documents with Deep Review",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
+   "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+   "published_at": "2026-10-14T16:14:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/does-better-work-always-mean-better-workers/",
+   "title": "Does better work always mean better workers?",
+   "published_at": "2026-10-07T20:19:57Z",
+   "excerpt": "",
+   "content_text": "",
+   "title_en": "Does better work always mean better workers?",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
+   "title": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+   "published_at": "2026-10-06T15:05:11Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
+   "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+   "published_at": "2026-10-05T21:08:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
+   "title": "Toward provably private learning from federated data",
+   "published_at": "2026-10-02T14:57:41Z",
+   "excerpt": "Mobile Systems",
+   "content_text": "",
+   "title_en": "Toward provably private learning from federated data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
+   "title": "How Diffusion Controller unifies and simplifies AI image generation",
+   "published_at": "2026-09-29T18:38:27Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "How Diffusion Controller unifies and simplifies AI image generation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/coherent-long-form-video-generation/",
+   "title": "Automating coherent long-form video generation",
+   "published_at": "2026-09-24T19:40:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Automating coherent long-form video generation",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
+   "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
+   "published_at": "2026-09-18T17:46:09Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "MilleMiglia: A realistic instance generator for middle-mile logistics",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/",
+   "title": "The future of practice: Enabling teachers to create learning interactives with generative UI",
+   "published_at": "2026-09-17T20:45:00Z",
+   "excerpt": "Education Innovation",
+   "content_text": "",
+   "title_en": "The future of practice: Enabling teachers to create learning interactives with generative UI",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/",
+   "title": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+   "published_at": "2026-09-15T20:00:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients/",
+   "title": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
+   "published_at": "2026-09-10T22:50:22Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations/",
+   "title": "Transfer learning for genomic prediction in underrepresented populations",
+   "published_at": "2026-09-03T18:20:31Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Transfer learning for genomic prediction in underrepresented populations",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
+   "title": "A connectomics milestone: Mapping the complete male fruit fly brain",
+   "published_at": "2026-09-03T16:00:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "A connectomics milestone: Mapping the complete male fruit fly brain",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/mapping-global-methane-emissions-from-space-with-deep-learning/",
+   "title": "Mapping global methane emissions from space with deep learning",
+   "published_at": "2026-09-01T18:40:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Mapping global methane emissions from space with deep learning",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+   "title": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+   "published_at": "2026-08-31T17:19:00Z",
+   "excerpt": "Data Management",
+   "content_text": "",
+   "title_en": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/planetary-prediction-engine-automating-global-models-via-earth-ai/",
+   "title": "Planetary prediction engine: Automating global models via Earth AI",
+   "published_at": "2026-08-27T17:37:00Z",
+   "excerpt": "Earth AI",
+   "content_text": "",
+   "title_en": "Planetary prediction engine: Automating global models via Earth AI",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/glucofm-foundation-model-for-continuous-glucose-monitoring/",
+   "title": "GlucoFM: Foundation model for continuous glucose monitoring",
+   "published_at": "2026-08-26T18:42:43Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "GlucoFM: Foundation model for continuous glucose monitoring",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/agenthands-generating-interactive-hand-gestures-for-spatially-grounded-agent-conversations-in-xr/",
+   "title": "AgentHands: Generating interactive hand gestures for spatially grounded agent conversations in XR",
+   "published_at": "2026-08-25T19:10:59Z",
+   "excerpt": "Human-Computer Interaction and Visualization",
+   "content_text": "",
+   "title_en": "AgentHands: Generating interactive hand gestures for spatially grounded agent conversations in XR",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/an-ai-tool-for-prioritizing-candidate-biomarkers-from-wearable-sensor-data/",
+   "title": "An AI tool for prioritizing candidate biomarkers from wearable sensor data",
+   "published_at": "2026-08-21T17:02:24Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "An AI tool for prioritizing candidate biomarkers from wearable sensor data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place/",
+   "title": "How mobility gives language models a deeper understanding of place",
+   "published_at": "2026-08-21T10:54:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "How mobility gives language models a deeper understanding of place",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery/",
+   "title": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
+   "published_at": "2026-08-17T10:34:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality/",
+   "title": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+   "published_at": "2026-08-12T09:51:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/",
+   "title": "Advancing AMIE towards expert-level audio-visual clinical consultations",
+   "published_at": "2026-08-11T17:04:00Z",
+   "excerpt": "Health & Bioscience",
+   "content_text": "",
+   "title_en": "Advancing AMIE towards expert-level audio-visual clinical consultations",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence/",
+   "title": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+   "published_at": "2026-07-30T20:36:36Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment/",
+   "title": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+   "published_at": "2026-07-22T21:32:00Z",
+   "excerpt": "General Science",
+   "content_text": "",
+   "title_en": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/",
+   "title": "Towards a quantum computer that learns from its errors",
+   "published_at": "2026-07-22T18:40:21Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "Towards a quantum computer that learns from its errors",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models/",
+   "title": "Towards demystifying the creativity of diffusion models",
+   "published_at": "2026-07-15T18:06:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Towards demystifying the creativity of diffusion models",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data/",
+   "title": "SensorFM: Towards a general intelligence and interface for wearable health data",
+   "published_at": "2026-07-09T09:56:00Z",
+   "excerpt": "Generative AI",
+   "content_text": "",
+   "title_en": "SensorFM: Towards a general intelligence and interface for wearable health data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion/",
+   "title": "The power of collaboration: How we can reduce traffic congestion",
+   "published_at": "2026-07-07T16:42:08Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "The power of collaboration: How we can reduce traffic congestion",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/expanding-our-heat-resilience-data-to-50-global-cities/",
+   "title": "Expanding our Heat Resilience data to 50+ global cities",
+   "published_at": "2026-06-30T17:03:00Z",
+   "excerpt": "Climate & Sustainability",
+   "content_text": "",
+   "title_en": "Expanding our Heat Resilience data to 50+ global cities",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/",
+   "title": "Introducing TabFM: A zero-shot foundation model for tabular data",
+   "published_at": "2026-06-30T10:26:00Z",
+   "excerpt": "Data Management",
+   "content_text": "",
+   "title_en": "Introducing TabFM: A zero-shot foundation model for tabular data",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction/",
+   "title": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
+   "published_at": "2026-06-26T18:30:00Z",
+   "excerpt": "Machine Intelligence",
+   "content_text": "",
+   "title_en": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 5.4
+   }
+  },
+  {
+   "source_id": "google_research",
+   "domain": "ai",
+   "url": "https://research.google/blog/optimizing-cloud-economics-with-linear-elastic-caching/",
+   "title": "Optimizing cloud economics with linear elastic caching",
+   "published_at": "2026-06-25T10:03:00Z",
+   "excerpt": "Algorithms & Theory",
+   "content_text": "",
+   "title_en": "Optimizing cloud economics with linear elastic caching",
+   "lang": "en-us",
+   "fetched_at": null,
+   "extra": {
+    "score": 4.8
+   }
+  }
+ ]
+}
